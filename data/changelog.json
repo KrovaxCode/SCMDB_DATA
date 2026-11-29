@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.0.83",
+    "date": "2026-11-29T00:00:00Z",
+    "changes": [
+      {
+        "type": "fix",
+        "text": "🔍 Rank filter: missions without a rank requirement, like the one-time claim intro missions, no longer disappear as soon as you set a rank range. They count as open from the first rank. Thanks TBBle."
+      }
+    ]
+  },
+  {
     "version": "1.0.82",
     "date": "2026-11-26T00:00:00Z",
     "changes": [

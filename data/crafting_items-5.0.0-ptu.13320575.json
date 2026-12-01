@@ -1,11 +1,11 @@
 {
-  "version": "5.0.0-ptu.13284307",
+  "version": "5.0.0-ptu.13320575",
   "meta": {
-    "totalItems": 1691,
+    "totalItems": 1692,
     "weapons": 292,
     "armor": 938,
     "shipcomponents": 380,
-    "unknown": 81,
+    "unknown": 82,
     "unresolved": 1,
     "withLootSources": 296
   },
@@ -12371,7 +12371,7 @@
       "tags": "AMRS LaserCannon flightReady weaponMountUsable",
       "manufacturer": "Amon & Reese Co.",
       "manufacturerCode": "AMRS",
-      "mass": 360.0,
+      "mass": 120.0,
       "combatRange": {
         "ideal": 30.0,
         "max": 50.0,
@@ -47165,6 +47165,20 @@
       "quantumFuelRate": 5.0,
       "name": "Siren",
       "cgItemType": "QuantumDrive"
+    },
+    {
+      "entityClass": "62c5b91c-fd3e-4a9b-8ee6-a35e59cf82c3",
+      "itemType": "unknown",
+      "attachType": "WeaponAttachment",
+      "attachSubType": "Magazine",
+      "size": 1,
+      "grade": 1,
+      "tags": "lbco_rifle_energy_01",
+      "manufacturer": "LBCO",
+      "manufacturerCode": "LBCO",
+      "mass": 1.05,
+      "name": "Skarnov Rifle Battery (30 cap)",
+      "cgItemType": "WeaponAttachment"
     },
     {
       "entityClass": "92fc134c-4d10-48fb-b439-aec44e36fe4e",

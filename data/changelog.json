@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.0.84",
+    "date": "2026-12-01T00:00:00Z",
+    "changes": [
+      {
+        "type": "data",
+        "text": "🧪 New PTU build — 5.0.0-ptu.13284307 → 5.0.0-ptu.13320575. United Resource Workers now seem to offer Adagio's \"Salvager Needed\" jobs at their guild terminal too: nine new variants that pay URW guild XP, but without the blueprint reward of the regular versions. Foxwell Enforcement's \"Ship Under Attack\" contracts in Pyro now appear to take place around asteroid mining bases and asteroid clusters instead of near the planets. In \"Eliminate Vanduul Ship\" the target and its reinforcements now come as six ships instead of four, and the Scythe no longer shows up. A few outlaw fuel and courier missions drop some ships from their opponent lists, such as the Drake Herald and the Origin 315p. The Shattered Blade bounty now shows the Skarnov Rifle Battery as its second blueprint reward. Three more Nyx blueprint rewards point to blueprints that don't seem to exist in the game files yet and show up as \"Unknown Item\"."
+      }
+    ]
+  },
+  {
     "version": "1.0.83",
     "date": "2026-11-29T00:00:00Z",
     "changes": [

@@ -1,8 +1,8 @@
 {
-  "version": "5.0.0-ptu.13284307",
+  "version": "5.0.0-ptu.13320575",
   "meta": {
-    "totalBlueprints": 1692,
-    "totalProducts": 1681,
+    "totalBlueprints": 1693,
+    "totalProducts": 1682,
     "totalResources": 28,
     "totalItems": 14
   },
@@ -1426,6 +1426,47 @@
         }
       ],
       "productName": "Yubarev Pistol Battery (10 cap)",
+      "manufacturer": "LBCO"
+    },
+    {
+      "guid": "f784e808-1962-4751-9abb-a0d681e6a618",
+      "tag": "BP_CRAFT_lbco_rifle_energy_01_mag",
+      "productEntityClass": "62c5b91c-fd3e-4a9b-8ee6-a35e59cf82c3",
+      "gear": "fpsgear",
+      "type": "ammo",
+      "subtype": "electron",
+      "tiers": [
+        {
+          "craftTimeSeconds": 10,
+          "slots": [
+            {
+              "name": "Magazine",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.02,
+                  "minQuality": 0,
+                  "resourceName": "Hephaestanite"
+                }
+              ],
+              "modifiers": null
+            },
+            {
+              "name": "Charge Chamber",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.01,
+                  "minQuality": 0,
+                  "resourceName": "Gold"
+                }
+              ],
+              "modifiers": null
+            }
+          ]
+        }
+      ],
+      "productName": "Skarnov Rifle Battery (30 cap)",
       "manufacturer": "LBCO"
     },
     {

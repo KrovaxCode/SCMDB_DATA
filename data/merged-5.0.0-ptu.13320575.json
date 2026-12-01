@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0-ptu.13284307",
+  "version": "5.0.0-ptu.13320575",
   "scopes": {
     "d31bd373-35ab-4ea4-b0a7-0ccc867ef082": {
       "scopeName": "FactionReputation",
@@ -3099,55 +3099,6 @@
       "planet": "Monox",
       "moon": null
     },
-    "eb05c6d7978e": {
-      "name": "PYAM-FARSTAT-1-2",
-      "type": "Station",
-      "system": "Pyro",
-      "planet": null,
-      "moon": null
-    },
-    "09d3b026731a": {
-      "name": "PYAM-FARSTAT-1-2 Clinic",
-      "type": "Default",
-      "system": "Pyro",
-      "planet": null,
-      "moon": null
-    },
-    "2ee622de3a7b": {
-      "name": "@RR_P1_L4",
-      "type": "Station",
-      "system": "Pyro",
-      "planet": null,
-      "moon": null
-    },
-    "3f9ec63db1a8": {
-      "name": "PYAM-FARSTAT-1-5",
-      "type": "Station",
-      "system": "Pyro",
-      "planet": null,
-      "moon": null
-    },
-    "0dd289dcb62a": {
-      "name": "PYAM-FARSTAT-1-5 Clinic",
-      "type": "Default",
-      "system": "Pyro",
-      "planet": null,
-      "moon": null
-    },
-    "6238062e83c5": {
-      "name": "PYAM-FARSTAT-2-3",
-      "type": "Station",
-      "system": "Pyro",
-      "planet": null,
-      "moon": null
-    },
-    "cc5234b89bb9": {
-      "name": "PYAM-FARSTAT-2-3 Clinic",
-      "type": "Default",
-      "system": "Pyro",
-      "planet": null,
-      "moon": null
-    },
     "cde576f80584": {
       "name": "Starfarer wreck site",
       "type": "Destination",
@@ -5799,6 +5750,55 @@
       "type": "Destination",
       "system": "Pyro",
       "planet": "Pyro II",
+      "moon": null
+    },
+    "eb05c6d7978e": {
+      "name": "PYAM-FARSTAT-1-2",
+      "type": "Station",
+      "system": "Pyro",
+      "planet": null,
+      "moon": null
+    },
+    "09d3b026731a": {
+      "name": "PYAM-FARSTAT-1-2 Clinic",
+      "type": "Default",
+      "system": "Pyro",
+      "planet": null,
+      "moon": null
+    },
+    "2ee622de3a7b": {
+      "name": "@RR_P1_L4",
+      "type": "Station",
+      "system": "Pyro",
+      "planet": null,
+      "moon": null
+    },
+    "3f9ec63db1a8": {
+      "name": "PYAM-FARSTAT-1-5",
+      "type": "Station",
+      "system": "Pyro",
+      "planet": null,
+      "moon": null
+    },
+    "0dd289dcb62a": {
+      "name": "PYAM-FARSTAT-1-5 Clinic",
+      "type": "Default",
+      "system": "Pyro",
+      "planet": null,
+      "moon": null
+    },
+    "6238062e83c5": {
+      "name": "PYAM-FARSTAT-2-3",
+      "type": "Station",
+      "system": "Pyro",
+      "planet": null,
+      "moon": null
+    },
+    "cc5234b89bb9": {
+      "name": "PYAM-FARSTAT-2-3 Clinic",
+      "type": "Default",
+      "system": "Pyro",
+      "planet": null,
       "moon": null
     },
     "098981afb41f": {
@@ -8478,13 +8478,41 @@
       "name": "SLAM",
       "nameKey": "items_commodities_slam"
     },
-    "d41840ffa07b": {
-      "name": "Shield Generator (S1)",
-      "nameKey": "Salvage_Ship_Component_Shield_Generator_S1_Name"
+    "01f4e6749f96": {
+      "name": "Power Plant, Industrial Grade (S2)",
+      "nameKey": "Salvage_Ship_Component_Power_Plant_S2_Ind_G_Name"
+    },
+    "71b611ff0886": {
+      "name": "Cooler, Industrial Grade (S2)",
+      "nameKey": "Salvage_Ship_Component_Cooler_S2_Ind_G_Name"
+    },
+    "97c65acc3d1c": {
+      "name": "Shield Generator, Industrial Grade (S2)",
+      "nameKey": "Salvage_Ship_Component_Shield_Generator_S2_Ind_G_Name"
+    },
+    "6f485fd39d77": {
+      "name": "Quantum Drive, Industrial (S2)",
+      "nameKey": "Salvage_Ship_Component_Quantum_Drive_S2_Name"
+    },
+    "5e50cc9d91ae": {
+      "name": "Ship Mining Laser",
+      "nameKey": "Salvage_Ship_Component_Ship_Mining_Laser_Name"
+    },
+    "87bcb51d8298": {
+      "name": "Ship Salvage Head",
+      "nameKey": "Salvage_Ship_Component_Ship_Salvage_Head_Name"
     },
     "5d347c7f2088": {
       "name": "Power Plant (S1)",
       "nameKey": "Salvage_Ship_Component_Power_Plant_S1_Name"
+    },
+    "d41840ffa07b": {
+      "name": "Shield Generator (S1)",
+      "nameKey": "Salvage_Ship_Component_Shield_Generator_S1_Name"
+    },
+    "1d480a078e56": {
+      "name": "Ship Weapon (S3 or S4)",
+      "nameKey": "Salvage_Ship_Component_Ship_Weapon_S3_S4_Name"
     },
     "b841ac10870d": {
       "name": "Cooler (S1)",
@@ -8497,18 +8525,6 @@
     "3fa7c2759e74": {
       "name": "Ship Weapon (S1 or S2)",
       "nameKey": "Salvage_Ship_Component_Ship_Weapon_S1_S2_Name"
-    },
-    "5e50cc9d91ae": {
-      "name": "Ship Mining Laser",
-      "nameKey": "Salvage_Ship_Component_Ship_Mining_Laser_Name"
-    },
-    "87bcb51d8298": {
-      "name": "Ship Salvage Head",
-      "nameKey": "Salvage_Ship_Component_Ship_Salvage_Head_Name"
-    },
-    "1d480a078e56": {
-      "name": "Ship Weapon (S3 or S4)",
-      "nameKey": "Salvage_Ship_Component_Ship_Weapon_S3_S4_Name"
     },
     "a1a2d1a793b7": {
       "name": "Ship Missile",
@@ -8541,22 +8557,6 @@
     "137a16291290": {
       "name": "Shield Generator, Military Grade (S2)",
       "nameKey": "Salvage_Ship_Component_Shield_Generator_S2_Mil_G_Name"
-    },
-    "01f4e6749f96": {
-      "name": "Power Plant, Industrial Grade (S2)",
-      "nameKey": "Salvage_Ship_Component_Power_Plant_S2_Ind_G_Name"
-    },
-    "71b611ff0886": {
-      "name": "Cooler, Industrial Grade (S2)",
-      "nameKey": "Salvage_Ship_Component_Cooler_S2_Ind_G_Name"
-    },
-    "97c65acc3d1c": {
-      "name": "Shield Generator, Industrial Grade (S2)",
-      "nameKey": "Salvage_Ship_Component_Shield_Generator_S2_Ind_G_Name"
-    },
-    "6f485fd39d77": {
-      "name": "Quantum Drive, Industrial (S2)",
-      "nameKey": "Salvage_Ship_Component_Quantum_Drive_S2_Name"
     },
     "69c834c27867": {
       "name": "Power Plant, Competition Grade (S2)",
@@ -14501,6 +14501,22 @@
           "name": "Hellion \"Goodnite\" Pistol"
         },
         {
+          "blueprintRecord": "239defef-6b7f-4755-95af-7b3a7a4f6f25",
+          "weight": 1
+        },
+        {
+          "blueprintRecord": "cd8737db-9887-453d-bfdc-799c6f956455",
+          "weight": 1
+        },
+        {
+          "blueprintRecord": "b831abca-60ec-42e7-84a7-b394190e19e9",
+          "weight": 1
+        },
+        {
+          "blueprintRecord": "77f83427-a4a0-433f-89df-c6b9655b6dbc",
+          "weight": 1
+        },
+        {
           "blueprintRecord": "62b6f4f4-d88f-4769-8449-ca132b95a036",
           "weight": 1,
           "entityClass": "f8c2296c-d000-42d0-9b69-a7259689119a",
@@ -14543,6 +14559,22 @@
           "name": "Model-K2 \"Dark Gray\" Rifle"
         },
         {
+          "blueprintRecord": "deac8e25-1872-4bc2-94e1-f5c9ac871e07",
+          "weight": 1
+        },
+        {
+          "blueprintRecord": "83c88ff5-eff3-4e65-9ae6-382149a41525",
+          "weight": 1
+        },
+        {
+          "blueprintRecord": "5fa63ad1-cbb6-4e31-a3c4-2aeaa78dcb63",
+          "weight": 1
+        },
+        {
+          "blueprintRecord": "b76bf754-5eb2-4ef2-9fa8-acbab425096b",
+          "weight": 1
+        },
+        {
           "blueprintRecord": "abd61602-b3c4-4016-9e2d-4feed7680bdc",
           "weight": 1,
           "entityClass": "7624b16b-96ba-4c51-ae7a-a2d34f266626",
@@ -14577,6 +14609,26 @@
           "weight": 1,
           "entityClass": "c1a93154-135d-4cee-807e-7ceca1adbe35",
           "name": "Verdict \"Memoir\" LMG"
+        },
+        {
+          "blueprintRecord": "5b721cdc-3dd3-4c41-b62f-fde876c5f157",
+          "weight": 1
+        },
+        {
+          "blueprintRecord": "29307895-203a-44d3-9779-d08da0cd7d62",
+          "weight": 1
+        },
+        {
+          "blueprintRecord": "6d8fac86-eec1-48bc-873e-b12e2ab5593d",
+          "weight": 1
+        },
+        {
+          "blueprintRecord": "e75454ce-e448-45f0-abc3-d5c7cff972c9",
+          "weight": 1
+        },
+        {
+          "blueprintRecord": "40b1687c-fe05-404a-8d39-b4dd06732a1b",
+          "weight": 1
         },
         {
           "blueprintRecord": "00a9ef92-74ff-495a-b1ce-183572802882",
@@ -15139,6 +15191,18 @@
           "weight": 1,
           "entityClass": "9fd5d7b0-0a54-40b5-a36e-dca802cd3aaa",
           "name": "M5A Cannon Raider Camo"
+        }
+      ],
+      "source": "vanduulincursion"
+    },
+    "f4e8255c-4543-4520-b941-51947637516c": {
+      "name": "BP_REWARD_lbco_rifle_energy_01_mag",
+      "blueprints": [
+        {
+          "blueprintRecord": "f784e808-1962-4751-9abb-a0d681e6a618",
+          "weight": 1,
+          "entityClass": "62c5b91c-fd3e-4a9b-8ee6-a35e59cf82c3",
+          "name": "Skarnov Rifle Battery (30 cap)"
         }
       ],
       "source": "vanduulincursion"
@@ -15928,21 +15992,18 @@
       "RSI Constellation Mk IV Andromeda",
       "RSI Mantis"
     ],
-    "fee6833eb0e6": [
+    "b2630569ee3d": [
       "Aegis Avenger Stalker",
-      "Aegis Avenger Titan Renegade",
       "C.O. Mustang Alpha",
       "C.O. Mustang Beta",
       "C.O. Mustang Delta",
       "Drake Cutter",
       "Drake Cutter Rambler",
       "Drake Cutter Scout",
-      "Drake Herald",
       "MISC Reliant Tana",
       "Origin 100i",
       "Origin 125a",
-      "Origin 135c",
-      "Origin 315p"
+      "Origin 135c"
     ],
     "0bfbd147c4d0": [
       "Aegis Avenger Stalker",
@@ -19922,7 +19983,11 @@
       "RSI Zeus Mk II CL",
       "RSI Zeus Mk II ES"
     ],
-    "d800de3ae9f6": [
+    "6dec49020a46": [
+      "Vanduul Stinger"
+    ],
+    "bc124d4f6158": [
+      "@vehicle_NameVNCL_King_Hunter",
       "Esperia Blade",
       "Esperia Glaive",
       "Esperia Stinger",
@@ -19930,8 +19995,17 @@
       "Vanduul Glaive",
       "Vanduul Stinger"
     ],
-    "bc124d4f6158": [
-      "@vehicle_NameVNCL_King_Hunter",
+    "0f2d3efaecc1": [
+      "Esperia Stinger"
+    ],
+    "2f955f8146fb": [
+      "Esperia Blade",
+      "Esperia Glaive",
+      "Vanduul Blade",
+      "Vanduul Glaive",
+      "Vanduul Stinger"
+    ],
+    "d800de3ae9f6": [
       "Esperia Blade",
       "Esperia Glaive",
       "Esperia Stinger",
@@ -20174,9 +20248,6 @@
       "Vanduul Stinger",
       "Wreckage"
     ],
-    "0f2d3efaecc1": [
-      "Esperia Stinger"
-    ],
     "b65390206690": [
       "Esperia Stinger",
       "Vanduul Stinger"
@@ -20351,29 +20422,20 @@
       "Vanduul Glaive",
       "Vanduul Scythe"
     ],
-    "ad7a652c03ef": [
+    "ac9bb47dc8fb": [
       "Aegis Avenger Titan",
       "Aegis Avenger Warlock",
       "Aegis Gladius",
-      "Aegis Gladius Valiant",
-      "Aegis Retaliator",
       "Aegis Sabre",
       "Aegis Sabre Comet",
       "Aegis Sabre Firebird",
       "Aegis Sabre Raven",
-      "Aegis Vanguard Hoplite",
-      "Aegis Vanguard Sentinel",
       "Anvil Hawk",
       "Banu Defender",
       "C.O. Nomad",
-      "Drake Buccaneer",
-      "Esperia Prowler",
       "MISC Reliant Kore",
       "Origin 300i",
-      "Origin 325a",
-      "Origin 400i",
-      "Origin 600i",
-      "RSI Constellation Mk IV Taurus"
+      "Origin 325a"
     ],
     "397634edcfb5": [
       "Origin 890 Jump"
@@ -25943,18 +26005,6 @@
     ],
     [
       {
-        "factionGuid": "aa5f0bf8-f36f-423a-b9dd-73084139db23",
-        "scopeGuid": "4c086729-2be5-4c08-870f-2bfe1f170083",
-        "amount": 2000
-      },
-      {
-        "factionGuid": "aa5f0bf8-f36f-423a-b9dd-73084139db23",
-        "scopeGuid": "f340b011-c40c-4229-b9c1-ce6a3eb1df77",
-        "amount": 50
-      }
-    ],
-    [
-      {
         "factionGuid": "05a0680e-ca54-4f31-8acd-359ed035c5d5",
         "scopeGuid": "2388f501-10f0-4d99-87be-1d949fd62236",
         "amount": 200
@@ -25963,6 +26013,18 @@
         "factionGuid": "5f6a61ef-e9a4-427d-9358-2b38efe43d11",
         "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
         "amount": 200
+      }
+    ],
+    [
+      {
+        "factionGuid": "aa5f0bf8-f36f-423a-b9dd-73084139db23",
+        "scopeGuid": "4c086729-2be5-4c08-870f-2bfe1f170083",
+        "amount": 2000
+      },
+      {
+        "factionGuid": "aa5f0bf8-f36f-423a-b9dd-73084139db23",
+        "scopeGuid": "f340b011-c40c-4229-b9c1-ce6a3eb1df77",
+        "amount": 50
       }
     ],
     [
@@ -33070,7 +33132,7 @@
       "missionType": "Maintenance",
       "missionTypeKey": "@mobiglas_ui_Maintenance",
       "title": "A Few Mining Extractors Need Some Batteries",
-      "description": "Hello,\\n\\nWe just got a call from a very unsettled gentleman whose mining extractors have run out of juice. Being the well-stocked and connected company we are, we have <EM4>three plasma canisters</EM4> that are ready for pick up in <EM4>[PICKUPLOCATION]</EM4> and are just looking for an eager sort to pick them up and plug them in at <EM4>[LOCATION]</EM4>. Make sure you bring a <EM4>handheld tractor beam</EM4> to move them. Be a real pain otherwise.\\n\\nTa,\\nHal Grimsby\\nContracts Manager\\n\\nCORNERSTONE MAINTENANCE\\n\"Building on the Foundations of our Past.\"",
+      "description": "Hello,\\n\\nWe just got a call from a very unsettled <EM4>[LOCATION]</EM4> supervisor whose mining extractors have run out of juice. Being the well-stocked and connected company we are, we have <EM4>three plasma canisters</EM4> that are ready for pick up at <EM4>[PICKUPLOCATION]</EM4> and are just looking for an eager sort to pick them up and plug them in. Make sure you bring a <EM4>handheld tractor beam</EM4> to move them. Be a real pain otherwise.\\n\\nTa,\\nHal Grimsby\\nContracts Manager\\n\\nCORNERSTONE MAINTENANCE\\n\"Building on the Foundations of our Past.\"",
       "factionGuid": "05a0680e-ca54-4f31-8acd-359ed035c5d5",
       "contractorName": "Cornerstone Developments",
       "contractorNameKey": "@Cornerstone_RepUI_Name",
@@ -54927,7 +54989,7 @@
       "missionType": "Mercenary",
       "missionTypeKey": "@mobiglas_ui_Mercenary",
       "title": "Break Outlaw Supply Chain",
-      "description": "Northrock is looking for experienced contractors to orchestrate the destruction of a cache of supplies at <EM4>[LOCATION]</EM4>. The cache is stored at a waypoint being operated by pirates responsible for the escalation of raids against a long-term client. Deep scan intelligence indicates that the base has substantial defensive capabilities, including a well-armed and highly-motivated garrison force, so a measure of resistance should be expected.\\n\\nThe destruction of this link in the hostiles' supply chain is expected to have a serious effect on their ability to disrupt our client's haulage operations and is considered a high-priority operation. \\n\\nGood luck out there,\\nAdrienne Du-Boisson\\nLogistics Officer\\nNorthrock Service Group",
+      "description": "Northrock is looking for experienced contractors to orchestrate the destruction of a cache of supplies at <EM4>[LOCATION]</EM4>. The cache is stored at a waypoint being operated by pirates responsible for the escalation of raids against a long-term client. Deep scan intelligence indicates that the base has substantial defensive capabilities, including a well-armed and highly-motivated garrison force, so a measure of resistance should be expected.\\n\\nThe destruction of this link in the hostiles' supply chain is expected to have a serious effect on their ability to disrupt our client's haulage operations and is considered a high-priority operation. \\n\\nGood luck out there,\\nAdrienne Du-Buisson\\nLogistics Officer\\nNorthrock Service Group",
       "factionGuid": "d84f1767-e406-448a-a413-9a526350c83f",
       "contractorName": "Northrock Service Group",
       "contractorNameKey": "@northrock_from_001",
@@ -93474,7 +93536,7 @@
       "missionType": "Mercenary",
       "missionTypeKey": "@mobiglas_ui_Mercenary",
       "title": "Destroy Outlaw Fuel Tanks",
-      "description": "Deep-scan intelligence has identified <EM4>[LOCATION]</EM4> as a refueling waypoint used by the outlaws that have been harrassing a client's cargo vessels across the system. We have just negotiated a contract to render the site inoperative via the destruction of the fuel tanks there.\\n\\nThe hostile forces give every impression of being well-equipped and highly-motivated, so there’s a better than 50/50 chance that you’ll have to neutralize any reinforcements to complete the mission. So, make sure you are well prepared and don't get blindsided.\\n\\nGood luck out there,\\nAdrienne Du-Boisson\\nLogistics Officer\\nNorthrock Service Group",
+      "description": "Deep-scan intelligence has identified <EM4>[LOCATION]</EM4> as a refueling waypoint used by the outlaws that have been harrassing a client's cargo vessels across the system. We have just negotiated a contract to render the site inoperative via the destruction of the fuel tanks there.\\n\\nThe hostile forces give every impression of being well-equipped and highly-motivated, so there’s a better than 50/50 chance that you’ll have to neutralize any reinforcements to complete the mission. So, make sure you are well prepared and don't get blindsided.\\n\\nGood luck out there,\\nAdrienne Du-Buisson\\nLogistics Officer\\nNorthrock Service Group",
       "factionGuid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
       "contractorName": "Northrock Service Group",
       "contractorNameKey": "@northrock_from_001",
@@ -93515,7 +93577,7 @@
           "groups": [
             {
               "role": "Killship_MissionTargets",
-              "poolId": "fee6833eb0e6",
+              "poolId": "b2630569ee3d",
               "waves": [
                 {
                   "name": null,
@@ -93523,7 +93585,7 @@
                   "maxShips": 2,
                   "slots": [
                     {
-                      "poolId": "fee6833eb0e6",
+                      "poolId": "b2630569ee3d",
                       "minCount": 2,
                       "maxCount": 2
                     }
@@ -93579,7 +93641,7 @@
       "missionType": "Mercenary",
       "missionTypeKey": "@mobiglas_ui_Mercenary",
       "title": "Destroy Outlaw Supply Depot",
-      "description": "A client has been struggling against a recent dramatic increase in outlaws targeting their shipping routes so they've contracted us to terminally compromise their attack capabilities. If they can’t re-supply, they can’t intercept vessels loaded with valuable cargo.\\n\\nTherefore, a demolition run has been authorized against <EM4>[LOCATION]</EM4> to reduce the supplies stored their to ash however you best see fit.\\n\\nGood luck out there,\\nAdrienne Du-Boisson\\nLogistics Officer\\nNorthrock Service Group",
+      "description": "A client has been struggling against a recent dramatic increase in outlaws targeting their shipping routes so they've contracted us to terminally compromise their attack capabilities. If they can’t re-supply, they can’t intercept vessels loaded with valuable cargo.\\n\\nTherefore, a demolition run has been authorized against <EM4>[LOCATION]</EM4> to reduce the supplies stored their to ash however you best see fit.\\n\\nGood luck out there,\\nAdrienne Du-Buisson\\nLogistics Officer\\nNorthrock Service Group",
       "factionGuid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
       "contractorName": "Northrock Service Group",
       "contractorNameKey": "@northrock_from_001",
@@ -99518,7 +99580,7 @@
       "missionType": "Mercenary",
       "missionTypeKey": "@mobiglas_ui_Mercenary",
       "title": "Eliminate Pirate Fuel Cache",
-      "description": "A group of commercial haulers has reached out to Northrock to help curtail the pirates that have been harassing their shipping routes by destroying their fuel cache at a nearby waypoint. The cache in question is understood to be well-defended, including fighter cover. \\n\\nTherefore, Northrock is looking for experienced contractors with combat-rated ships to execute a demolition run at <EM4>[LOCATION]</EM4> and destroy the specificed fuel reserves. Be prepared to encounter determined resistance. A full load-out and backup are recommended, but do not lose sight of the fact that the destruction of the cache is the main objective.\\n\\nGood luck out there,\\nAdrienne Du-Boisson\\nLogistics Officer\\nNorthrock Service Group",
+      "description": "A group of commercial haulers has reached out to Northrock to help curtail the pirates that have been harassing their shipping routes by destroying their fuel cache at a nearby waypoint. The cache in question is understood to be well-defended, including fighter cover. \\n\\nTherefore, Northrock is looking for experienced contractors with combat-rated ships to execute a demolition run at <EM4>[LOCATION]</EM4> and destroy the specificed fuel reserves. Be prepared to encounter determined resistance. A full load-out and backup are recommended, but do not lose sight of the fact that the destruction of the cache is the main objective.\\n\\nGood luck out there,\\nAdrienne Du-Buisson\\nLogistics Officer\\nNorthrock Service Group",
       "factionGuid": "d84f1767-e406-448a-a413-9a526350c83f",
       "contractorName": "Northrock Service Group",
       "contractorNameKey": "@northrock_from_001",
@@ -99565,7 +99627,7 @@
           "groups": [
             {
               "role": "Killship_MissionTargets",
-              "poolId": "ad7a652c03ef",
+              "poolId": "ac9bb47dc8fb",
               "waves": [
                 {
                   "name": null,
@@ -99573,7 +99635,7 @@
                   "maxShips": 2,
                   "slots": [
                     {
-                      "poolId": "ad7a652c03ef",
+                      "poolId": "ac9bb47dc8fb",
                       "minCount": 2,
                       "maxCount": 2
                     }
@@ -99702,22 +99764,22 @@
           "groups": [
             {
               "role": "MissionTargets",
-              "poolId": "82476a48bac9",
+              "poolId": "d800de3ae9f6",
               "waves": [
                 {
                   "name": "Target and Reinforcement",
-                  "minShips": 4,
-                  "maxShips": 4,
+                  "minShips": 6,
+                  "maxShips": 6,
                   "slots": [
                     {
-                      "poolId": "b2cea3353acd",
+                      "poolId": "0f2d3efaecc1",
                       "minCount": 1,
                       "maxCount": 1
                     },
                     {
-                      "poolId": "82476a48bac9",
-                      "minCount": 3,
-                      "maxCount": 3
+                      "poolId": "2f955f8146fb",
+                      "minCount": 5,
+                      "maxCount": 5
                     }
                   ]
                 }
@@ -99727,8 +99789,8 @@
           ],
           "waveDelay": null,
           "numberOfWaves": null,
-          "totalMinShips": 4,
-          "totalMaxShips": 4
+          "totalMinShips": 6,
+          "totalMaxShips": 6
         }
       },
       "propertyValues": null,
@@ -125370,7 +125432,7 @@
       "missionType": "Maintenance",
       "missionTypeKey": "@mobiglas_ui_Maintenance",
       "title": "Help with a Mining Extractor",
-      "description": "Alright,\\n\\nIf anyone is in the vicinity of <EM4>[LOCATION]</EM4>, we could do with a helping hand. Some folks reported a mining extractor struggling to power on. Now thankfully, sounds like it's just a battery issue, so no big repairs needed this time.\\n\\nIf you're keen, pick up a fresh canister at <EM4>[PICKUPLOCATION]</EM4> and install it in the extractor. Make sure you've got a <EM4>handheld tractor beam</EM4> handy too. Battery's a big'n.\\n\\nTa,\\nHal Grimsby\\nContracts Manager\\n\\nCORNERSTONE MAINTENANCE\\n\"Building on the Foundations of our Past.\"",
+      "description": "Alright,\\n\\nHoping you might be willing to check out a problem for us as we could do with a helping hand. Some <EM4>[LOCATION]</EM4> folks reported a mining extractor struggling to power on. Now thankfully, sounds like it's just a battery issue, so no big repairs needed this time.\\n\\nIf you're keen, pick up a fresh canister at <EM4>[PICKUPLOCATION]</EM4> and install it in the extractor. Make sure you've got a <EM4>handheld tractor beam</EM4> handy too. Battery's a big'n.\\n\\nTa,\\nHal Grimsby\\nContracts Manager\\n\\nCORNERSTONE MAINTENANCE\\n\"Building on the Foundations of our Past.\"",
       "factionGuid": "05a0680e-ca54-4f31-8acd-359ed035c5d5",
       "contractorName": "Cornerstone Developments",
       "contractorNameKey": "@Cornerstone_RepUI_Name",
@@ -146453,7 +146515,7 @@
       "missionType": "Mercenary",
       "missionTypeKey": "@mobiglas_ui_Mercenary",
       "title": "Large Scale Demolition Run",
-      "description": "Northrock has been commissioned to arrange for the destruction of supplies being held at <EM4>[LOCATION]</EM4>. The base is a well-known resupply point for a number of pirate gangs that have been attacking commercial convoys with impunity. This has led a consortium of haulage companies reaching out to Northrock for a solution to this situation.\\n\\nNorthrock is, therefore, seeking experience operatives combat-rated vessels with a full load of ordnance. Deep scans indicate the installation containing the cache enjoys a well-equipped and motivated defense force. It might be worth considering arranging for backup when assessing this contract.\\n\\nGood luck,\\nAdrienne Du-Boisson\\nLogistics Officer\\nNorthrock Service Group",
+      "description": "Northrock has been commissioned to arrange for the destruction of supplies being held at <EM4>[LOCATION]</EM4>. The base is a well-known resupply point for a number of pirate gangs that have been attacking commercial convoys with impunity. This has led a consortium of haulage companies reaching out to Northrock for a solution to this situation.\\n\\nNorthrock is, therefore, seeking experience operatives combat-rated vessels with a full load of ordnance. Deep scans indicate the installation containing the cache enjoys a well-equipped and motivated defense force. It might be worth considering arranging for backup when assessing this contract.\\n\\nGood luck,\\nAdrienne Du-Buisson\\nLogistics Officer\\nNorthrock Service Group",
       "factionGuid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
       "contractorName": "Northrock Service Group",
       "contractorNameKey": "@northrock_from_001",
@@ -165238,7 +165300,7 @@
       "missionType": "Mercenary",
       "missionTypeKey": "@mobiglas_ui_Mercenary",
       "title": "Major Cache Strike",
-      "description": "Northrock is looking for experienced operators with combat-rated ships and access to backup to fulfill a large scale demolition contract. A substantial cache offering resupply services to any outlaw gang willing to pay their prices has been located at <EM4>[LOCATION]</EM4> and marked for destruction.\\n\\nThe base housing the cache is sufficiently large and well equipped for us to recommend that any operators ensure backup is available before taking the contract and be prepared to encounter stiff resistance, including fighter support and ground reinforcements. The hostiles who operate the base will not stand by and let you incinerate their profits.\\n\\nGood luck out there,\\nAdrienne Du-Boisson\\nLogistics Officer\\nNorthrock Service Group",
+      "description": "Northrock is looking for experienced operators with combat-rated ships and access to backup to fulfill a large scale demolition contract. A substantial cache offering resupply services to any outlaw gang willing to pay their prices has been located at <EM4>[LOCATION]</EM4> and marked for destruction.\\n\\nThe base housing the cache is sufficiently large and well equipped for us to recommend that any operators ensure backup is available before taking the contract and be prepared to encounter stiff resistance, including fighter support and ground reinforcements. The hostiles who operate the base will not stand by and let you incinerate their profits.\\n\\nGood luck out there,\\nAdrienne Du-Buisson\\nLogistics Officer\\nNorthrock Service Group",
       "factionGuid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
       "contractorName": "Northrock Service Group",
       "contractorNameKey": "@northrock_from_001",
@@ -193080,7 +193142,7 @@
       "missionType": "Maintenance",
       "missionTypeKey": "@mobiglas_ui_Maintenance",
       "title": "Need A Few Batteries Hooked Up to Relays",
-      "description": "Alright,\\n\\nIf you're looking for some work, I just got a call from a small surveillance company who've had issues with their relays and need someone to come take a look. From the way they described it, sounds to me like some battery replacements'll do the trick.\\n\\nThe job'll need you to head to <EM4>[PICKUPLOCATION]</EM4> on the way to pick up <EM4>three or so replacement plasma canisters</EM4> (they're quite hefty, so do bring a <EM4>handheld tractor beam</EM4> with you), then fly around to the relays in question and hook 'em up. Nice and simple-like.\\n\\nTa,\\nHal Grimsby\\nContracts Manager\\n\\nCORNERSTONE MAINTENANCE\\n\"Building on the Foundations of our Past.\"",
+      "description": "Alright,\\n\\nIf you're looking for some work, I just got a call from a small survey company who've had issues with their relays and need someone to come take a look. From the way they described it, sounds to me like some battery replacements'll do the trick.\\n\\nThe job'll need you to head to <EM4>[PICKUPLOCATION]</EM4> on the way to pick up <EM4>three or so replacement plasma canisters</EM4> (they're quite hefty, so do bring a <EM4>handheld tractor beam</EM4> with you), then fly around to the relays in question and hook 'em up. Nice and simple-like.\\n\\nTa,\\nHal Grimsby\\nContracts Manager\\n\\nCORNERSTONE MAINTENANCE\\n\"Building on the Foundations of our Past.\"",
       "factionGuid": "05a0680e-ca54-4f31-8acd-359ed035c5d5",
       "contractorName": "Cornerstone Developments",
       "contractorNameKey": "@Cornerstone_RepUI_Name",
@@ -196251,18 +196313,18 @@
               "waves": [
                 {
                   "name": "Target and Reinforcement",
-                  "minShips": 2,
-                  "maxShips": 2,
+                  "minShips": 4,
+                  "maxShips": 4,
                   "slots": [
                     {
-                      "poolId": "d800de3ae9f6",
+                      "poolId": "6dec49020a46",
                       "minCount": 1,
                       "maxCount": 1
                     },
                     {
                       "poolId": "bc124d4f6158",
-                      "minCount": 1,
-                      "maxCount": 1
+                      "minCount": 3,
+                      "maxCount": 3
                     }
                   ]
                 }
@@ -196272,8 +196334,8 @@
           ],
           "waveDelay": null,
           "numberOfWaves": null,
-          "totalMinShips": 2,
-          "totalMaxShips": 2
+          "totalMinShips": 4,
+          "totalMaxShips": 4
         }
       },
       "propertyValues": null,
@@ -199343,11 +199405,106 @@
       "illegal": false,
       "timeToComplete": 20,
       "locations": [
-        "ae943691e11e",
-        "fdf2dd62b6ce",
-        "2095e9ce55be",
-        "8a6be4a948fa",
-        "f2dd5bcb3e31",
+        "2b0d3029a1e1",
+        "739a414c9317",
+        "b645314e875f",
+        "6eb60cc29dc8",
+        "1f69f43be34a",
+        "de579470922b",
+        "23058bc8109f",
+        "845bf7a56741",
+        "817134cd893a",
+        "b033619f676a",
+        "27cbbd833121",
+        "0b649a86027d",
+        "540850ef02ea",
+        "8b6b1be6a2bf",
+        "c529fc11e1ff",
+        "b6b4583e99b6",
+        "e6c2ee5ed946",
+        "c874b166455a",
+        "055fb424096e",
+        "e81eb900acae",
+        "8403ed22302d",
+        "d748865ab73d",
+        "6c54f5e6354f",
+        "c1317e73f4b9",
+        "fa63e38d413b",
+        "d81db27e0b73",
+        "10a2b2a98a76",
+        "47a1178da466",
+        "f34aa4a6727f",
+        "434b73881761",
+        "db6dc2b41642",
+        "f97502750aaa",
+        "dada1e5e9bac",
+        "d52bf94f2aa5",
+        "17dbbaa0dc4c",
+        "7885cd7dee7b",
+        "a5fb0455296a",
+        "a8f7a331db69",
+        "fa4736059d3a",
+        "c15b0d309d71",
+        "0b029b4a145d",
+        "cf494bcb157b",
+        "de579470922b",
+        "ef080755ffaa",
+        "e64b0197f753",
+        "7a93116b9a0c",
+        "d328f8f2c9d1",
+        "ae3ea620e3ab",
+        "48375766aa83",
+        "57f62a877020",
+        "005435506b43",
+        "4739bbe73968",
+        "20eabde93754",
+        "6ebc3ac815b7",
+        "900147574d18",
+        "3aa26a983e91",
+        "4058996bcf91",
+        "dcf74435c3c4",
+        "3a056c2fee1a",
+        "9b40121147d9",
+        "ce65c7ca665e",
+        "cb5d965fbf1a",
+        "5aa30262c62d",
+        "f5ad053eeef8",
+        "f54ea4197aaf",
+        "2b1e0a1809ca",
+        "e61e33d946be",
+        "a58611e13eb0",
+        "fe5dbd786e80",
+        "37642e018fbc",
+        "923414978cb1",
+        "974709d7189f",
+        "1f27fb0c91ac",
+        "de579470922b",
+        "bce45e9a499a",
+        "0af9c3888f02",
+        "a4e5ba028d78",
+        "545290440918",
+        "eaf218f87822",
+        "8c58b69489aa",
+        "7052592a193e",
+        "16bf346a6f1b",
+        "107aa36b773a",
+        "ede83f1ff44f",
+        "872723d40055",
+        "d2da64db0497",
+        "29653b46286c",
+        "a7df3998ac8f",
+        "2d2876935dd4",
+        "0b5760508f70",
+        "1205ee46e37c",
+        "a73ff1560e9c",
+        "fef49910f10f",
+        "7abdde247f7f",
+        "0171ca1494d1",
+        "dfdcc01fa632",
+        "4c18ab0273c6",
+        "94b733610862",
+        "faeeb9fd0d25",
+        "4ade8d4cea83",
         "d98be76a2d65",
         "e3613b0e03ea",
         "ae943691e11e",
@@ -199356,15 +199513,31 @@
         "dd1d9574988c",
         "8a6be4a948fa",
         "f2dd5bcb3e31",
-        "eb05c6d7978e",
-        "09d3b026731a",
-        "2ee622de3a7b",
-        "3f9ec63db1a8",
-        "0dd289dcb62a",
-        "6238062e83c5",
-        "cc5234b89bb9",
         "1031d1c3fd1c",
-        "e1cc9206c90b"
+        "e1cc9206c90b",
+        "2560c0692324",
+        "70bbcb834007",
+        "e865decfb890",
+        "6e9983a50bf5",
+        "0a35ab4f2f9c",
+        "654572d92820",
+        "671881bc5e5f",
+        "734187a92356",
+        "61ff5d4d940c",
+        "3bea8dfc6df9",
+        "82dd6905d19f",
+        "ffce094ee02b",
+        "36bd61c4de03",
+        "2b0a9130bf2d",
+        "e2576e1c954b",
+        "bb2b2ec487c7",
+        "aaf8326871d5",
+        "99625b28af25",
+        "0b601241629d",
+        "8c8acae1dfba",
+        "799f719e00eb",
+        "4003afc3ae50",
+        "9b2f41b36fc1"
       ],
       "destinations": null,
       "locationSets": null,
@@ -199377,28 +199550,503 @@
         "locationProperty": {
           "resolvedLocations": [
             {
-              "name": "Pyro I",
-              "navIcon": "Planet",
+              "name": "PYAM-EXHANG-0-1",
+              "navIcon": "Default",
               "system": "Pyro"
             },
             {
-              "name": "Monox",
-              "navIcon": "Planet",
+              "name": "RAB-WHISKEY",
+              "navIcon": "Default",
               "system": "Pyro"
             },
             {
-              "name": "Bloom",
-              "navIcon": "Planet",
+              "name": "RAB-CHARLIE",
+              "navIcon": "Default",
               "system": "Pyro"
             },
             {
-              "name": "Pyro V",
-              "navIcon": "Planet",
+              "name": "RAB-YORK",
+              "navIcon": "Default",
               "system": "Pyro"
             },
             {
-              "name": "Terminus",
-              "navIcon": "Planet",
+              "name": "RAB-GULF",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Asteroid Mining Base",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LEST",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-JONG",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-KNAP",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-OXID",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-PALL",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-HELM",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-BASK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-BUCK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LUNE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-GRAY",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MAGE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-GADE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-WARB",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-HORN",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-KIFF",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MUGG",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-PEKE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-TACK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-AXIL",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-DARI",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-YEAD",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster BGR-560",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster CAJ-445",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster JWY-925",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-DELTA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-LAMDA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-OVER",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-ECHO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-POINT",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-SIERRA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-HELIO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-VICTORY",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-ZETA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-XENO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-QUAGMIRE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-JAK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Asteroid Mining Base",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-NARY",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-JUTE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-TYRO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SPAW",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MURK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-OLLA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-KYUS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-DORY",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-RODE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-VERD",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-FLAG",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-RINE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-ALME",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-OAKS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-NONG",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LANX",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SIJO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-ARID",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-BORS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LYES",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-HADE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster FSN-704",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster GRP-839",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster KKE-717",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster RSC-340",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster WDH-387",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster YKA-011",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-ION",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-LYNX",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-COOK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Asteroid Mining Base",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-UMUS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MEFF",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SOWL",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-PIZE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-QINS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-RAWN",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LOWN",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-CRUE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MARA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-CHAM",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-RAIK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-KELT",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MOSK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-JADE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-NENE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-DIRK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-PLEX",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-TIGS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-HARK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SEER",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SAIC",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster DLO-486",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster EMM-567",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster HJS-232",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster LHB-976",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster MNK-833",
+              "navIcon": "Default",
               "system": "Pyro"
             }
           ]
@@ -199414,11 +200062,13 @@
             "name": "Pyro"
           },
           {
-            "name": "Pyro1"
+            "name": "RegionA"
           }
         ]
       },
-      "pyroRegion": null,
+      "pyroRegion": [
+        "A"
+      ],
       "rewardUEC": 88500,
       "buyIn": null,
       "minStanding": {
@@ -199498,11 +200148,9 @@
       },
       "propertyValues": null,
       "subContractIds": [
-        "9c06e31c-f41b-4fc4-9e4b-13b8bbdd6944",
-        "9a746c07-305f-4155-9070-5950f091b408",
-        "740fbae2-e5a4-4d72-a497-3b0b09740bf7",
-        "53381d30-5905-4414-986a-12ac39de45d0",
-        "93bc9893-26b9-474c-b1a6-a7c50f5a2dca"
+        "15aa2f22-6c2c-4e75-990c-7120b8092018",
+        "e5ce281f-6df2-4b59-87f3-1843b5aee70d",
+        "d69dd233-7043-4972-863c-71d369ff9c7d"
       ],
       "parentDebugName": null,
       "parentId": null,
@@ -199536,17 +200184,13 @@
         "FoxwellEnforcement_Pyro_DefendShipNamed_M",
         "FoxwellEnforcement_Pyro_DefendShipNamed_M_0",
         "FoxwellEnforcement_Pyro_DefendShipNamed_M_1",
-        "FoxwellEnforcement_Pyro_DefendShipNamed_M_2",
-        "FoxwellEnforcement_Pyro_DefendShipNamed_M_3",
-        "FoxwellEnforcement_Pyro_DefendShipNamed_M_4"
+        "FoxwellEnforcement_Pyro_DefendShipNamed_M_2"
       ],
       "contractDefinitionIds": [
         "0d2baa66-a46a-4d03-8c8f-c242343565c4",
-        "9c06e31c-f41b-4fc4-9e4b-13b8bbdd6944",
-        "9a746c07-305f-4155-9070-5950f091b408",
-        "740fbae2-e5a4-4d72-a497-3b0b09740bf7",
-        "53381d30-5905-4414-986a-12ac39de45d0",
-        "93bc9893-26b9-474c-b1a6-a7c50f5a2dca"
+        "15aa2f22-6c2c-4e75-990c-7120b8092018",
+        "e5ce281f-6df2-4b59-87f3-1843b5aee70d",
+        "d69dd233-7043-4972-863c-71d369ff9c7d"
       ],
       "onceOnly": false,
       "maxPlayersPerInstance": 1,
@@ -213395,7 +214039,7 @@
       "missionType": "Mercenary",
       "missionTypeKey": "@mobiglas_ui_Mercenary",
       "title": "Outlaw Supply Raid",
-      "description": "We have identified that <EM4>[LOCATION]</EM4> is being used as a supply waypoint by an outlaw force that have been harrassing a client's cargo vessels across the system. Northrock has negotiated a contract to raid the site and destroy their vital stores there.\\n\\nOngoing surveillance has revealed that the base is well-defended by a substantial garrison force, with fighter cover and ground reinforcements available at short notice. \\n\\nYou should be prepared to experience solid pushback from the base defense but, if you are fully-equipped and bring enough backup, this should not prevent your successful completion of the contract. Just make sure you're full-equipped and don't get blindsided.\\n\\nGood luck,\\nAdrienne Du-Boisson\\nLogistics Officer\\nNorthrock Service Group",
+      "description": "We have identified that <EM4>[LOCATION]</EM4> is being used as a supply waypoint by an outlaw force that have been harrassing a client's cargo vessels across the system. Northrock has negotiated a contract to raid the site and destroy their vital stores there.\\n\\nOngoing surveillance has revealed that the base is well-defended by a substantial garrison force, with fighter cover and ground reinforcements available at short notice. \\n\\nYou should be prepared to experience solid pushback from the base defense but, if you are fully-equipped and bring enough backup, this should not prevent your successful completion of the contract. Just make sure you're full-equipped and don't get blindsided.\\n\\nGood luck,\\nAdrienne Du-Buisson\\nLogistics Officer\\nNorthrock Service Group",
       "factionGuid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
       "contractorName": "Northrock Service Group",
       "contractorNameKey": "@northrock_from_001",
@@ -219897,7 +220541,7 @@
       "missionType": "Maintenance",
       "missionTypeKey": "@mobiglas_ui_Maintenance",
       "title": "Planetary Relay Needs Some Power",
-      "description": "Alright,\\n\\nGot a nice, straightforward one up for grabs today. Some of the folks out by <EM4>[LOCATION]</EM4> had a relay of theirs kick the proverbial bucket - or at least its battery did.\\n\\nAll you'll need to do is pick up the replacement waiting for you in <EM4>[PICKUPLOCATION]</EM4>, bring it on out to <EM4>[LOCATION]</EM4> and plug that sucker in. No big fixes required. Make sure you do have a <EM4>handheld tractor beam</EM4> though.\\n\\nTa,\\nHal Grimsby\\nContracts Manager\\n\\nCORNERSTONE MAINTENANCE\\n\"Building on the Foundations of our Past.\"",
+      "description": "Alright,\\n\\nGot a nice, straightforward one up for grabs today. Some <EM4>[LOCATION]</EM4> folks had a relay of theirs kick the proverbial bucket - or at least its battery did.\\n\\nAll you'll need to do is pick up the replacement waiting for you in <EM4>[PICKUPLOCATION]</EM4>, bring it on out to them and plug that sucker in. No big fixes required. Make sure you do have a <EM4>handheld tractor beam</EM4> though.\\n\\nTa,\\nHal Grimsby\\nContracts Manager\\n\\nCORNERSTONE MAINTENANCE\\n\"Building on the Foundations of our Past.\"",
       "factionGuid": "05a0680e-ca54-4f31-8acd-359ed035c5d5",
       "contractorName": "Cornerstone Developments",
       "contractorNameKey": "@Cornerstone_RepUI_Name",
@@ -245271,11 +245915,106 @@
       "illegal": false,
       "timeToComplete": 25,
       "locations": [
-        "ae943691e11e",
-        "fdf2dd62b6ce",
-        "2095e9ce55be",
-        "8a6be4a948fa",
-        "f2dd5bcb3e31",
+        "2b0d3029a1e1",
+        "739a414c9317",
+        "b645314e875f",
+        "6eb60cc29dc8",
+        "1f69f43be34a",
+        "de579470922b",
+        "23058bc8109f",
+        "845bf7a56741",
+        "817134cd893a",
+        "b033619f676a",
+        "27cbbd833121",
+        "0b649a86027d",
+        "540850ef02ea",
+        "8b6b1be6a2bf",
+        "c529fc11e1ff",
+        "b6b4583e99b6",
+        "e6c2ee5ed946",
+        "c874b166455a",
+        "055fb424096e",
+        "e81eb900acae",
+        "8403ed22302d",
+        "d748865ab73d",
+        "6c54f5e6354f",
+        "c1317e73f4b9",
+        "fa63e38d413b",
+        "d81db27e0b73",
+        "10a2b2a98a76",
+        "47a1178da466",
+        "f34aa4a6727f",
+        "434b73881761",
+        "db6dc2b41642",
+        "f97502750aaa",
+        "dada1e5e9bac",
+        "d52bf94f2aa5",
+        "17dbbaa0dc4c",
+        "7885cd7dee7b",
+        "a5fb0455296a",
+        "a8f7a331db69",
+        "fa4736059d3a",
+        "c15b0d309d71",
+        "0b029b4a145d",
+        "cf494bcb157b",
+        "de579470922b",
+        "ef080755ffaa",
+        "e64b0197f753",
+        "7a93116b9a0c",
+        "d328f8f2c9d1",
+        "ae3ea620e3ab",
+        "48375766aa83",
+        "57f62a877020",
+        "005435506b43",
+        "4739bbe73968",
+        "20eabde93754",
+        "6ebc3ac815b7",
+        "900147574d18",
+        "3aa26a983e91",
+        "4058996bcf91",
+        "dcf74435c3c4",
+        "3a056c2fee1a",
+        "9b40121147d9",
+        "ce65c7ca665e",
+        "cb5d965fbf1a",
+        "5aa30262c62d",
+        "f5ad053eeef8",
+        "f54ea4197aaf",
+        "2b1e0a1809ca",
+        "e61e33d946be",
+        "a58611e13eb0",
+        "fe5dbd786e80",
+        "37642e018fbc",
+        "923414978cb1",
+        "974709d7189f",
+        "1f27fb0c91ac",
+        "de579470922b",
+        "bce45e9a499a",
+        "0af9c3888f02",
+        "a4e5ba028d78",
+        "545290440918",
+        "eaf218f87822",
+        "8c58b69489aa",
+        "7052592a193e",
+        "16bf346a6f1b",
+        "107aa36b773a",
+        "ede83f1ff44f",
+        "872723d40055",
+        "d2da64db0497",
+        "29653b46286c",
+        "a7df3998ac8f",
+        "2d2876935dd4",
+        "0b5760508f70",
+        "1205ee46e37c",
+        "a73ff1560e9c",
+        "fef49910f10f",
+        "7abdde247f7f",
+        "0171ca1494d1",
+        "dfdcc01fa632",
+        "4c18ab0273c6",
+        "94b733610862",
+        "faeeb9fd0d25",
+        "4ade8d4cea83",
         "d98be76a2d65",
         "e3613b0e03ea",
         "ae943691e11e",
@@ -245284,15 +246023,31 @@
         "dd1d9574988c",
         "8a6be4a948fa",
         "f2dd5bcb3e31",
-        "eb05c6d7978e",
-        "09d3b026731a",
-        "2ee622de3a7b",
-        "3f9ec63db1a8",
-        "0dd289dcb62a",
-        "6238062e83c5",
-        "cc5234b89bb9",
         "1031d1c3fd1c",
-        "e1cc9206c90b"
+        "e1cc9206c90b",
+        "2560c0692324",
+        "70bbcb834007",
+        "e865decfb890",
+        "6e9983a50bf5",
+        "0a35ab4f2f9c",
+        "654572d92820",
+        "671881bc5e5f",
+        "734187a92356",
+        "61ff5d4d940c",
+        "3bea8dfc6df9",
+        "82dd6905d19f",
+        "ffce094ee02b",
+        "36bd61c4de03",
+        "2b0a9130bf2d",
+        "e2576e1c954b",
+        "bb2b2ec487c7",
+        "aaf8326871d5",
+        "99625b28af25",
+        "0b601241629d",
+        "8c8acae1dfba",
+        "799f719e00eb",
+        "4003afc3ae50",
+        "9b2f41b36fc1"
       ],
       "destinations": null,
       "locationSets": null,
@@ -245305,28 +246060,503 @@
         "locationProperty": {
           "resolvedLocations": [
             {
-              "name": "Pyro I",
-              "navIcon": "Planet",
+              "name": "PYAM-EXHANG-0-1",
+              "navIcon": "Default",
               "system": "Pyro"
             },
             {
-              "name": "Monox",
-              "navIcon": "Planet",
+              "name": "RAB-WHISKEY",
+              "navIcon": "Default",
               "system": "Pyro"
             },
             {
-              "name": "Bloom",
-              "navIcon": "Planet",
+              "name": "RAB-CHARLIE",
+              "navIcon": "Default",
               "system": "Pyro"
             },
             {
-              "name": "Pyro V",
-              "navIcon": "Planet",
+              "name": "RAB-YORK",
+              "navIcon": "Default",
               "system": "Pyro"
             },
             {
-              "name": "Terminus",
-              "navIcon": "Planet",
+              "name": "RAB-GULF",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Asteroid Mining Base",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LEST",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-JONG",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-KNAP",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-OXID",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-PALL",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-HELM",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-BASK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-BUCK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LUNE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-GRAY",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MAGE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-GADE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-WARB",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-HORN",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-KIFF",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MUGG",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-PEKE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-TACK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-AXIL",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-DARI",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-YEAD",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster BGR-560",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster CAJ-445",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster JWY-925",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-DELTA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-LAMDA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-OVER",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-ECHO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-POINT",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-SIERRA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-HELIO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-VICTORY",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-ZETA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-XENO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-QUAGMIRE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-JAK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Asteroid Mining Base",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-NARY",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-JUTE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-TYRO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SPAW",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MURK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-OLLA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-KYUS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-DORY",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-RODE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-VERD",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-FLAG",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-RINE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-ALME",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-OAKS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-NONG",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LANX",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SIJO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-ARID",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-BORS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LYES",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-HADE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster FSN-704",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster GRP-839",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster KKE-717",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster RSC-340",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster WDH-387",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster YKA-011",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-ION",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-LYNX",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-COOK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Asteroid Mining Base",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-UMUS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MEFF",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SOWL",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-PIZE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-QINS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-RAWN",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LOWN",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-CRUE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MARA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-CHAM",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-RAIK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-KELT",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MOSK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-JADE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-NENE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-DIRK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-PLEX",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-TIGS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-HARK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SEER",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SAIC",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster DLO-486",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster EMM-567",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster HJS-232",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster LHB-976",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster MNK-833",
+              "navIcon": "Default",
               "system": "Pyro"
             }
           ]
@@ -245342,11 +246572,13 @@
             "name": "Pyro"
           },
           {
-            "name": "Pyro1"
+            "name": "RegionA"
           }
         ]
       },
-      "pyroRegion": null,
+      "pyroRegion": [
+        "A"
+      ],
       "rewardUEC": 149750,
       "buyIn": null,
       "minStanding": {
@@ -245426,11 +246658,9 @@
       },
       "propertyValues": null,
       "subContractIds": [
-        "aa4f1ca8-28a4-4b88-af70-97daaeed49e5",
-        "a099a8fa-2d5e-43fd-b355-1ac8e2a489c9",
-        "0ec814c8-9c89-487e-9784-3887e4ce1c03",
-        "841d153b-62de-4b72-8cc7-0ea017758cf8",
-        "9a29b2de-8611-4e58-ab4f-10171722f8d9"
+        "1fbd64ec-79ad-4a5a-9519-987c0692fd64",
+        "93a8c9a5-8008-4e17-a803-e1fbf72e09d3",
+        "01937b98-6fc5-462c-adf1-61f5afdff961"
       ],
       "parentDebugName": null,
       "parentId": null,
@@ -245464,17 +246694,13 @@
         "FoxwellEnforcement_Pyro_DefendShipNamed_H",
         "FoxwellEnforcement_Pyro_DefendShipNamed_H_0",
         "FoxwellEnforcement_Pyro_DefendShipNamed_H_1",
-        "FoxwellEnforcement_Pyro_DefendShipNamed_H_2",
-        "FoxwellEnforcement_Pyro_DefendShipNamed_H_3",
-        "FoxwellEnforcement_Pyro_DefendShipNamed_H_4"
+        "FoxwellEnforcement_Pyro_DefendShipNamed_H_2"
       ],
       "contractDefinitionIds": [
         "116b5a65-a258-41d9-82a1-7c407eb13699",
-        "aa4f1ca8-28a4-4b88-af70-97daaeed49e5",
-        "a099a8fa-2d5e-43fd-b355-1ac8e2a489c9",
-        "0ec814c8-9c89-487e-9784-3887e4ce1c03",
-        "841d153b-62de-4b72-8cc7-0ea017758cf8",
-        "9a29b2de-8611-4e58-ab4f-10171722f8d9"
+        "1fbd64ec-79ad-4a5a-9519-987c0692fd64",
+        "93a8c9a5-8008-4e17-a803-e1fbf72e09d3",
+        "01937b98-6fc5-462c-adf1-61f5afdff961"
       ],
       "onceOnly": false,
       "maxPlayersPerInstance": 1,
@@ -279520,6 +280746,111 @@
       "factionRewardsIndex": 57
     },
     {
+      "id": "34d5afa0-085e-473b-b6be-9051906d3477",
+      "debugName": "CB_URW_G_Adagio_SSalvage_15SCU_RMC_2_S02_QDrive_2_S02_PowerP_4_MLaser_4_SHead",
+      "category": "career",
+      "missionType": "Salvage",
+      "missionTypeKey": "@mobiglas_ui_Salvage",
+      "title": "Salvager Needed (Lrg. Special Order of RMC / UCM / Components)",
+      "description": "Adagio Holdings\\nA Proud Equal Opportunity Employer\\n\\n> About the job <\\nTo help satisfy a recent special order, we are seeking contractors to help source Recycled Material Composite (RMC), unrefined Construction Materials (Rubble, Pieces, or Salvage), and components by stripping and fracturing abandoned ships; removing the requested parts by hand with a <EM4>tractor beam</EM4>.  \\n\\nWe recommend searching for wreckage at Lagrange points, maybe in one of Nyx's asteroid belts, or you could purchase a salvage claim from us in your Contract Manager. We advise extra caution since there have been Vanduul sightings in the system, especially with how long it might take for you to track down this specific order.  \\n\\nOnce acquired, deliver the materials to the freight elevator located at <EM4>[DESTINATION]</EM4>.\\n\\nFor advice on salvaging, consult <EM4>A Salvager's Guide to Material Collection</EM4> in your mobiGlas journal.\\n\\n> Requirements <\\n     - Any class/size of salvage ship\\n     - A handheld tractor beam\\n\\n> Disclaimer <\\nContractors are responsible for ensuring that they are collecting materials from vehicles that are considered fair salvage under the pursuant UEE laws. Adagio Holdings is in no way liable for any crimes or misdemeanors committed by contractors and will offer no compensation or reparation for any persons affected by these actions.",
+      "factionGuid": "05a0680e-ca54-4f31-8acd-359ed035c5d5",
+      "contractorName": "Adagio Holdings",
+      "contractorNameKey": "@SalvageContractor_From",
+      "canBeShared": null,
+      "illegal": null,
+      "timeToComplete": 62,
+      "locations": null,
+      "destinations": null,
+      "locationSets": null,
+      "prerequisites": {},
+      "pyroRegion": null,
+      "rewardUEC": 393750,
+      "buyIn": null,
+      "minStanding": {
+        "guid": "f97544c1-66a4-4aff-af1a-4da20f114f72",
+        "name": "Veteran Contractor",
+        "minReputation": 15000,
+        "nameKey": "RepScope_Contractor_Rank4",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "maxStanding": {
+        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
+        "name": "Elite Contractor",
+        "minReputation": 95250,
+        "nameKey": "RepScope_Contractor_Rank6",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "shipEncounters": null,
+      "propertyValues": null,
+      "subContractIds": null,
+      "parentDebugName": null,
+      "parentId": null,
+      "subContractIndex": null,
+      "titleKey": "@Adagio_Industrial_Component_Salvage_Levski_H_Title_001",
+      "descriptionKey": "@Adagio_Industrial_Component_Salvage_Levski_H_Desc_001",
+      "availableSystems": null,
+      "haulingOrders": [
+        {
+          "minSCU": 15,
+          "maxSCU": 15,
+          "maxContainerSize": -1,
+          "resource": "1e2bbcaa8724"
+        },
+        {
+          "minAmount": 2,
+          "maxAmount": 2,
+          "resource": "6f485fd39d77"
+        },
+        {
+          "minAmount": 2,
+          "maxAmount": 2,
+          "resource": "01f4e6749f96"
+        },
+        {
+          "minAmount": 4,
+          "maxAmount": 4,
+          "resource": "5e50cc9d91ae"
+        },
+        {
+          "minAmount": 4,
+          "maxAmount": 4,
+          "resource": "87bcb51d8298"
+        }
+      ],
+      "tokenSubstitutions": {
+        "ReputationRank": "@RepScope_Contractor_Rank4"
+      },
+      "descriptionLocKey": "Adagio_Industrial_Component_Salvage_Levski_H_Desc_001",
+      "titleLocKey": "Adagio_Industrial_Component_Salvage_Levski_H_Title_001",
+      "missionTypeInferred": true,
+      "board": {
+        "id": "a43ffcb8-023f-41e1-8392-4830752a4d92",
+        "scope": "PlanetaryBody",
+        "reach": "Global",
+        "reachKey": "@ContractScope_PlanetryBody"
+      },
+      "onceOnly": false,
+      "maxPlayersPerInstance": 1,
+      "availableInPrison": false,
+      "canReacceptAfterAbandoning": false,
+      "canReacceptAfterFailing": false,
+      "hasPersonalCooldown": false,
+      "personalCooldownTime": 10080,
+      "abandonedCooldownTime": 1,
+      "hideInMobiGlas": true,
+      "partialRewardPayoutIndex": 0,
+      "availabilityIndex": 0,
+      "factionRewardsIndex": 203
+    },
+    {
       "id": "acf17ba4-4007-466c-9081-72aee28232b3",
       "debugName": "Adagio_RG_ShipSalvage_Nyx_Rank2_RMC_CMats_IndustrialComponents",
       "category": "career",
@@ -280055,6 +281386,122 @@
       "factionRewardsIndex": 57
     },
     {
+      "id": "5cd02a00-ce6b-4142-b2ec-2e2219c9f5ff",
+      "debugName": "CB_URW_G_Adagio_SSalvage_10SCU_RMC_41SCU_CM_3_S02_PowerP_3_S02_Cooler_3_S02_ShieldG_2_S02_QDrive_2_MLaser",
+      "category": "career",
+      "missionType": "Salvage",
+      "missionTypeKey": "@mobiglas_ui_Salvage",
+      "title": "Salvager Needed (Lrg. Supply of RMC / UCM / Components)",
+      "description": "Adagio Holdings\\nA Proud Equal Opportunity Employer\\n\\n> About the job <\\nTo help satisfy a recent order, we are seeking contractors to help source Recycled Material Composite (RMC), unrefined Construction Materials (Rubble, Pieces, or Salvage), and components by stripping and fracturing abandoned ships; removing the requested parts by hand with a <EM4>tractor beam</EM4>.  We recommend searching for wreckage at Lagrange points or you could purchase a salvage claim from us in your Contract Manager.\\n\\nOnce acquired, deliver the materials to the freight elevator located at <EM4>[DESTINATION]</EM4>.\\n\\nFor advice on salvaging, consult <EM4>A Salvager's Guide to Material Collection</EM4> in your mobiGlas journal.\\n\\n> Requirements <\\n     - Any class/size of salvage ship\\n     - A handheld tractor beam\\n\\n> Disclaimer <\\nContractors are responsible for ensuring that they are collecting materials from vehicles that are considered fair salvage under the pursuant UEE laws. Adagio Holdings is in no way liable for any crimes or misdemeanors committed by contractors and will offer no compensation or reparation for any persons affected by these actions.",
+      "factionGuid": "05a0680e-ca54-4f31-8acd-359ed035c5d5",
+      "contractorName": "Adagio Holdings",
+      "contractorNameKey": "@SalvageContractor_From",
+      "canBeShared": null,
+      "illegal": null,
+      "timeToComplete": 49.64,
+      "locations": null,
+      "destinations": null,
+      "locationSets": null,
+      "prerequisites": {},
+      "pyroRegion": null,
+      "rewardUEC": 418000,
+      "buyIn": null,
+      "minStanding": {
+        "guid": "f97544c1-66a4-4aff-af1a-4da20f114f72",
+        "name": "Veteran Contractor",
+        "minReputation": 15000,
+        "nameKey": "RepScope_Contractor_Rank4",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "maxStanding": {
+        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
+        "name": "Elite Contractor",
+        "minReputation": 95250,
+        "nameKey": "RepScope_Contractor_Rank6",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "shipEncounters": null,
+      "propertyValues": null,
+      "subContractIds": null,
+      "parentDebugName": null,
+      "parentId": null,
+      "subContractIndex": null,
+      "titleKey": "@Adagio_Industrial_Component_Salvage_Universal_H_Title_001",
+      "descriptionKey": "@Adagio_Industrial_Component_Salvage_Universal_H_Desc_001",
+      "availableSystems": null,
+      "haulingOrders": [
+        {
+          "minSCU": 10,
+          "maxSCU": 10,
+          "maxContainerSize": -1,
+          "resource": "1e2bbcaa8724"
+        },
+        {
+          "minSCU": 41,
+          "maxSCU": 41,
+          "maxContainerSize": -1,
+          "resource": "0c3cf1b52df3"
+        },
+        {
+          "minAmount": 3,
+          "maxAmount": 3,
+          "resource": "01f4e6749f96"
+        },
+        {
+          "minAmount": 3,
+          "maxAmount": 3,
+          "resource": "71b611ff0886"
+        },
+        {
+          "minAmount": 3,
+          "maxAmount": 3,
+          "resource": "97c65acc3d1c"
+        },
+        {
+          "minAmount": 2,
+          "maxAmount": 2,
+          "resource": "6f485fd39d77"
+        },
+        {
+          "minAmount": 2,
+          "maxAmount": 2,
+          "resource": "5e50cc9d91ae"
+        }
+      ],
+      "tokenSubstitutions": {
+        "ReputationRank": "@RepScope_Contractor_Rank4"
+      },
+      "descriptionLocKey": "Adagio_Industrial_Component_Salvage_Universal_H_Desc_001",
+      "titleLocKey": "Adagio_Industrial_Component_Salvage_Universal_H_Title_001",
+      "missionTypeInferred": true,
+      "board": {
+        "id": "a43ffcb8-023f-41e1-8392-4830752a4d92",
+        "scope": "PlanetaryBody",
+        "reach": "Global",
+        "reachKey": "@ContractScope_PlanetryBody"
+      },
+      "onceOnly": false,
+      "maxPlayersPerInstance": 1,
+      "availableInPrison": false,
+      "canReacceptAfterAbandoning": false,
+      "canReacceptAfterFailing": false,
+      "hasPersonalCooldown": false,
+      "personalCooldownTime": 1,
+      "abandonedCooldownTime": 1,
+      "hideInMobiGlas": true,
+      "partialRewardPayoutIndex": 0,
+      "availabilityIndex": 0,
+      "factionRewardsIndex": 203
+    },
+    {
       "id": "44b632f2-e2e2-42e3-b0d5-a19889263c15",
       "debugName": "Adagio_RG_ShipSalvage_Nyx_Rank1_RMC_CMats_Components_Unique",
       "category": "career",
@@ -280584,6 +282031,107 @@
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
       "factionRewardsIndex": 16
+    },
+    {
+      "id": "eef0d792-a2fb-42b7-80ef-fc6a44f5b1d1",
+      "debugName": "CB_URW_R_Adagio_SSalvage_10SCU_RMC_5SCU_CM_4_S01_ShieldG_4_S03_S04_SGun",
+      "category": "career",
+      "missionType": "Salvage",
+      "missionTypeKey": "@mobiglas_ui_Salvage",
+      "title": "Salvager Needed (Med. Special Order of RMC / UCM / Components)",
+      "description": "Adagio Holdings\\nA Proud Equal Opportunity Employer\\n\\n> About the job <\\nTo help satisfy a recent special order, we are seeking contractors to help source Recycled Material Composite (RMC), unrefined Construction Materials (Rubble, Pieces, or Salvage), and components by stripping and fracturing abandoned ships; removing the requested parts by hand with a <EM4>tractor beam</EM4>. \\n\\nWe recommend searching for wreckage at Lagrange points, maybe in one of Nyx's asteroid belts, or you could purchase a salvage claim from us in your Contract Manager. We advise extra caution since there have been Vanduul sightings in the system, especially with how long it might take for you to track down this specific order.  \\n\\nOnce acquired, deliver the materials to the freight elevator located at <EM4>[DESTINATION]</EM4>.\\n\\nFor advice on salvaging, consult <EM4>A Salvager's Guide to Material Collection</EM4> in your mobiGlas journal.\\n\\n> Requirements <\\n     - Any class/size of salvage ship\\n     - A handheld tractor beam\\n\\n> Disclaimer <\\nContractors are responsible for ensuring that they are collecting materials from vehicles that are considered fair salvage under the pursuant UEE laws. Adagio Holdings is in no way liable for any crimes or misdemeanors committed by contractors and will offer no compensation or reparation for any persons affected by these actions.",
+      "factionGuid": "05a0680e-ca54-4f31-8acd-359ed035c5d5",
+      "contractorName": "Adagio Holdings",
+      "contractorNameKey": "@SalvageContractor_From",
+      "canBeShared": null,
+      "illegal": null,
+      "timeToComplete": 40.244,
+      "locations": null,
+      "destinations": null,
+      "locationSets": null,
+      "prerequisites": {},
+      "pyroRegion": null,
+      "rewardUEC": 280250,
+      "buyIn": null,
+      "minStanding": {
+        "guid": "a1a5c737-52f1-4ee5-88e4-28b47b84938f",
+        "name": "Sr. Contractor",
+        "minReputation": 5800,
+        "nameKey": "RepScope_Contractor_Rank3",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "maxStanding": {
+        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
+        "name": "Elite Contractor",
+        "minReputation": 95250,
+        "nameKey": "RepScope_Contractor_Rank6",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "shipEncounters": null,
+      "propertyValues": null,
+      "subContractIds": null,
+      "parentDebugName": null,
+      "parentId": null,
+      "subContractIndex": null,
+      "titleKey": "@Adagio_Industrial_Component_Salvage_Levski_M_Title_001",
+      "descriptionKey": "@Adagio_Industrial_Component_Salvage_Levski_M_Desc_001",
+      "availableSystems": null,
+      "haulingOrders": [
+        {
+          "minSCU": 10,
+          "maxSCU": 10,
+          "maxContainerSize": -1,
+          "resource": "1e2bbcaa8724"
+        },
+        {
+          "minSCU": 5,
+          "maxSCU": 5,
+          "maxContainerSize": -1,
+          "resource": "0c3cf1b52df3"
+        },
+        {
+          "minAmount": 4,
+          "maxAmount": 4,
+          "resource": "d41840ffa07b"
+        },
+        {
+          "minAmount": 4,
+          "maxAmount": 4,
+          "resource": "1d480a078e56"
+        }
+      ],
+      "tokenSubstitutions": {
+        "ReputationRank": "@RepScope_Contractor_Rank3"
+      },
+      "descriptionLocKey": "Adagio_Industrial_Component_Salvage_Levski_M_Desc_001",
+      "titleLocKey": "Adagio_Industrial_Component_Salvage_Levski_M_Title_001",
+      "missionTypeInferred": true,
+      "board": {
+        "id": "a43ffcb8-023f-41e1-8392-4830752a4d92",
+        "scope": "Sector",
+        "reach": "Regional",
+        "reachKey": "@ContractScope_Sector"
+      },
+      "onceOnly": false,
+      "maxPlayersPerInstance": 1,
+      "availableInPrison": false,
+      "canReacceptAfterAbandoning": false,
+      "canReacceptAfterFailing": false,
+      "hasPersonalCooldown": false,
+      "personalCooldownTime": 2880,
+      "abandonedCooldownTime": 1,
+      "hideInMobiGlas": true,
+      "partialRewardPayoutIndex": 0,
+      "availabilityIndex": 0,
+      "factionRewardsIndex": 175
     },
     {
       "id": "813ea00d-3766-46fd-802f-a9e5775de6b3",
@@ -281205,6 +282753,107 @@
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
       "factionRewardsIndex": 16
+    },
+    {
+      "id": "a19b875b-1e6a-486a-811b-0fee50943f24",
+      "debugName": "CB_URW_R_Adagio_SSalvage_5SCU_RMC_2SCU_CMP_2_S01_PowerP_2_S01_ShieldG",
+      "category": "career",
+      "missionType": "Salvage",
+      "missionTypeKey": "@mobiglas_ui_Salvage",
+      "title": "Salvager Needed (Med. Supply of RMC / UCM / Components)",
+      "description": "Adagio Holdings\\nA Proud Equal Opportunity Employer\\n\\n> About the job <\\nTo help satisfy a recent order,we are seeking contractors to help source Recycled Material Composite (RMC), unrefined Construction Materials (Rubble, Pieces, or Salvage), and components by stripping and fracturing abandoned ships; removing the requested parts by hand with a <EM4>tractor beam</EM4>. We recommend searching for wreckage at Lagrange points or you could purchase a salvage claim from us in your Contract Manager.\\n\\nOnce acquired, deliver the materials to the freight elevator located at <EM4>[DESTINATION]</EM4>.\\n\\nFor advice on salvaging, consult <EM4>A Salvager's Guide to Material Collection</EM4> in your mobiGlas journal.\\n\\n> Requirements <\\n     - Any class/size of salvage ship\\n     - A handheld tractor beam\\n\\n> Disclaimer <\\nContractors are responsible for ensuring that they are collecting materials from vehicles that are considered fair salvage under the pursuant UEE laws. Adagio Holdings is in no way liable for any crimes or misdemeanors committed by contractors and will offer no compensation or reparation for any persons affected by these actions.",
+      "factionGuid": "05a0680e-ca54-4f31-8acd-359ed035c5d5",
+      "contractorName": "Adagio Holdings",
+      "contractorNameKey": "@SalvageContractor_From",
+      "canBeShared": null,
+      "illegal": null,
+      "timeToComplete": 27.096,
+      "locations": null,
+      "destinations": null,
+      "locationSets": null,
+      "prerequisites": {},
+      "pyroRegion": null,
+      "rewardUEC": 172000,
+      "buyIn": null,
+      "minStanding": {
+        "guid": "a1a5c737-52f1-4ee5-88e4-28b47b84938f",
+        "name": "Sr. Contractor",
+        "minReputation": 5800,
+        "nameKey": "RepScope_Contractor_Rank3",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "maxStanding": {
+        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
+        "name": "Elite Contractor",
+        "minReputation": 95250,
+        "nameKey": "RepScope_Contractor_Rank6",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "shipEncounters": null,
+      "propertyValues": null,
+      "subContractIds": null,
+      "parentDebugName": null,
+      "parentId": null,
+      "subContractIndex": null,
+      "titleKey": "@Adagio_Industrial_Component_Salvage_Universal_M_Title_001",
+      "descriptionKey": "@Adagio_Industrial_Component_Salvage_Universal_M_Desc_001",
+      "availableSystems": null,
+      "haulingOrders": [
+        {
+          "minSCU": 5,
+          "maxSCU": 5,
+          "maxContainerSize": -1,
+          "resource": "1e2bbcaa8724"
+        },
+        {
+          "minSCU": 2,
+          "maxSCU": 2,
+          "maxContainerSize": -1,
+          "resource": "9f3423b93e06"
+        },
+        {
+          "minAmount": 2,
+          "maxAmount": 2,
+          "resource": "5d347c7f2088"
+        },
+        {
+          "minAmount": 2,
+          "maxAmount": 2,
+          "resource": "d41840ffa07b"
+        }
+      ],
+      "tokenSubstitutions": {
+        "ReputationRank": "@RepScope_Contractor_Rank3"
+      },
+      "descriptionLocKey": "Adagio_Industrial_Component_Salvage_Universal_M_Desc_001",
+      "titleLocKey": "Adagio_Industrial_Component_Salvage_Universal_M_Title_001",
+      "missionTypeInferred": true,
+      "board": {
+        "id": "a43ffcb8-023f-41e1-8392-4830752a4d92",
+        "scope": "Sector",
+        "reach": "Regional",
+        "reachKey": "@ContractScope_Sector"
+      },
+      "onceOnly": false,
+      "maxPlayersPerInstance": 1,
+      "availableInPrison": false,
+      "canReacceptAfterAbandoning": false,
+      "canReacceptAfterFailing": false,
+      "hasPersonalCooldown": false,
+      "personalCooldownTime": 60,
+      "abandonedCooldownTime": 1,
+      "hideInMobiGlas": true,
+      "partialRewardPayoutIndex": 0,
+      "availabilityIndex": 0,
+      "factionRewardsIndex": 175
     },
     {
       "id": "e672b66a-a480-4ef2-b491-aaade45836c4",
@@ -283351,6 +285000,426 @@
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
       "factionRewardsIndex": 16
+    },
+    {
+      "id": "c1f24c0d-6b4d-4a93-a3aa-5e59d895ceed",
+      "debugName": "CB_URW_L_Adagio_FPSSalvage_2_S01_Cooler",
+      "category": "career",
+      "missionType": "Salvage",
+      "missionTypeKey": "@mobiglas_ui_Salvage",
+      "title": "Salvager Needed (Small Supply of RMC / Components)",
+      "description": "Adagio Holdings\\nA Proud Equal Opportunity Employer\\n\\n> About the job <\\nTo help satisfy a recent order, we are seeking contractors to help source Recycled Material Composite (RMC) and components by stripping abandoned ships and removing the requested parts by hand with a <EM4>tractor beam</EM4>. We recommend searching for wreckage at Lagrange points or you could purchase a salvage claim from us in your Contract Manager.\\n\\nOnce acquired, deliver the materials to the freight elevator located at <EM4>[DESTINATION]</EM4>.\\n\\nFor advice on salvaging, consult <EM4>A Salvager's Guide to Material Collection</EM4> in your mobiGlas journal.\\n\\n> Requirements <\\n     - Any class/size of salvage ship\\n     - A handheld tractor beam\\n\\n> Disclaimer <\\nContractors are responsible for ensuring that they are collecting materials from vehicles that are considered fair salvage under the pursuant UEE laws. Adagio Holdings is in no way liable for any crimes or misdemeanors committed by contractors and will offer no compensation or reparation for any persons affected by these actions.",
+      "factionGuid": "05a0680e-ca54-4f31-8acd-359ed035c5d5",
+      "contractorName": "Adagio Holdings",
+      "contractorNameKey": "@SalvageContractor_From",
+      "canBeShared": null,
+      "illegal": null,
+      "timeToComplete": 10,
+      "locations": null,
+      "destinations": null,
+      "locationSets": null,
+      "prerequisites": {},
+      "pyroRegion": null,
+      "rewardUEC": 19750,
+      "buyIn": null,
+      "minStanding": {
+        "guid": "a8f635c5-7fc0-4d27-8a08-27bb3476bfb8",
+        "name": "Applicant",
+        "minReputation": 0,
+        "nameKey": "RepScope_Contractor_Rank0",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "maxStanding": {
+        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
+        "name": "Elite Contractor",
+        "minReputation": 95250,
+        "nameKey": "RepScope_Contractor_Rank6",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "shipEncounters": null,
+      "propertyValues": null,
+      "subContractIds": null,
+      "parentDebugName": null,
+      "parentId": null,
+      "subContractIndex": null,
+      "titleKey": "@Adagio_Industrial_Component_Salvage_Universal_E_Title_001",
+      "descriptionKey": "@Adagio_Industrial_Component_Salvage_Universal_E_Desc_001",
+      "availableSystems": null,
+      "haulingOrders": [
+        {
+          "minAmount": 2,
+          "maxAmount": 2,
+          "resource": "b841ac10870d"
+        }
+      ],
+      "tokenSubstitutions": {
+        "ReputationRank": "@RepScope_Contractor_Rank0"
+      },
+      "descriptionLocKey": "Adagio_Industrial_Component_Salvage_Universal_E_Desc_001",
+      "titleLocKey": "Adagio_Industrial_Component_Salvage_Universal_E_Title_001",
+      "missionTypeInferred": true,
+      "board": {
+        "id": "a43ffcb8-023f-41e1-8392-4830752a4d92",
+        "scope": "Cluster",
+        "reach": "Local",
+        "reachKey": "@ContractScope_Cluster"
+      },
+      "onceOnly": false,
+      "maxPlayersPerInstance": 1,
+      "availableInPrison": false,
+      "canReacceptAfterAbandoning": false,
+      "canReacceptAfterFailing": false,
+      "hasPersonalCooldown": false,
+      "personalCooldownTime": 1,
+      "abandonedCooldownTime": 1,
+      "hideInMobiGlas": true,
+      "partialRewardPayoutIndex": 0,
+      "availabilityIndex": 0,
+      "factionRewardsIndex": 69
+    },
+    {
+      "id": "e2b24839-41ad-4e47-891e-0a1a0e1aa84c",
+      "debugName": "CB_URW_L_Adagio_FPSSalvage_2_S01_PowerP",
+      "category": "career",
+      "missionType": "Salvage",
+      "missionTypeKey": "@mobiglas_ui_Salvage",
+      "title": "Salvager Needed (Small Supply of RMC / Components)",
+      "description": "Adagio Holdings\\nA Proud Equal Opportunity Employer\\n\\n> About the job <\\nTo help satisfy a recent order, we are seeking contractors to help source Recycled Material Composite (RMC) and components by stripping abandoned ships and removing the requested parts by hand with a <EM4>tractor beam</EM4>. We recommend searching for wreckage at Lagrange points or you could purchase a salvage claim from us in your Contract Manager.\\n\\nOnce acquired, deliver the materials to the freight elevator located at <EM4>[DESTINATION]</EM4>.\\n\\nFor advice on salvaging, consult <EM4>A Salvager's Guide to Material Collection</EM4> in your mobiGlas journal.\\n\\n> Requirements <\\n     - Any class/size of salvage ship\\n     - A handheld tractor beam\\n\\n> Disclaimer <\\nContractors are responsible for ensuring that they are collecting materials from vehicles that are considered fair salvage under the pursuant UEE laws. Adagio Holdings is in no way liable for any crimes or misdemeanors committed by contractors and will offer no compensation or reparation for any persons affected by these actions.",
+      "factionGuid": "05a0680e-ca54-4f31-8acd-359ed035c5d5",
+      "contractorName": "Adagio Holdings",
+      "contractorNameKey": "@SalvageContractor_From",
+      "canBeShared": null,
+      "illegal": null,
+      "timeToComplete": 10,
+      "locations": null,
+      "destinations": null,
+      "locationSets": null,
+      "prerequisites": {},
+      "pyroRegion": null,
+      "rewardUEC": 19750,
+      "buyIn": null,
+      "minStanding": {
+        "guid": "a8f635c5-7fc0-4d27-8a08-27bb3476bfb8",
+        "name": "Applicant",
+        "minReputation": 0,
+        "nameKey": "RepScope_Contractor_Rank0",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "maxStanding": {
+        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
+        "name": "Elite Contractor",
+        "minReputation": 95250,
+        "nameKey": "RepScope_Contractor_Rank6",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "shipEncounters": null,
+      "propertyValues": null,
+      "subContractIds": null,
+      "parentDebugName": null,
+      "parentId": null,
+      "subContractIndex": null,
+      "titleKey": "@Adagio_Industrial_Component_Salvage_Universal_E_Title_001",
+      "descriptionKey": "@Adagio_Industrial_Component_Salvage_Universal_E_Desc_001",
+      "availableSystems": null,
+      "haulingOrders": [
+        {
+          "minAmount": 2,
+          "maxAmount": 2,
+          "resource": "5d347c7f2088"
+        }
+      ],
+      "tokenSubstitutions": {
+        "ReputationRank": "@RepScope_Contractor_Rank0"
+      },
+      "descriptionLocKey": "Adagio_Industrial_Component_Salvage_Universal_E_Desc_001",
+      "titleLocKey": "Adagio_Industrial_Component_Salvage_Universal_E_Title_001",
+      "missionTypeInferred": true,
+      "board": {
+        "id": "a43ffcb8-023f-41e1-8392-4830752a4d92",
+        "scope": "Cluster",
+        "reach": "Local",
+        "reachKey": "@ContractScope_Cluster"
+      },
+      "onceOnly": false,
+      "maxPlayersPerInstance": 1,
+      "availableInPrison": false,
+      "canReacceptAfterAbandoning": false,
+      "canReacceptAfterFailing": false,
+      "hasPersonalCooldown": false,
+      "personalCooldownTime": 1,
+      "abandonedCooldownTime": 1,
+      "hideInMobiGlas": true,
+      "partialRewardPayoutIndex": 0,
+      "availabilityIndex": 0,
+      "factionRewardsIndex": 69
+    },
+    {
+      "id": "ccd6feb7-ee6b-4202-867b-72c874120626",
+      "debugName": "CB_URW_L_Adagio_FPSSalvage_2_S01_QDrive",
+      "category": "career",
+      "missionType": "Salvage",
+      "missionTypeKey": "@mobiglas_ui_Salvage",
+      "title": "Salvager Needed (Small Supply of RMC / Components)",
+      "description": "Adagio Holdings\\nA Proud Equal Opportunity Employer\\n\\n> About the job <\\nTo help satisfy a recent order, we are seeking contractors to help source Recycled Material Composite (RMC) and components by stripping abandoned ships and removing the requested parts by hand with a <EM4>tractor beam</EM4>. We recommend searching for wreckage at Lagrange points or you could purchase a salvage claim from us in your Contract Manager.\\n\\nOnce acquired, deliver the materials to the freight elevator located at <EM4>[DESTINATION]</EM4>.\\n\\nFor advice on salvaging, consult <EM4>A Salvager's Guide to Material Collection</EM4> in your mobiGlas journal.\\n\\n> Requirements <\\n     - Any class/size of salvage ship\\n     - A handheld tractor beam\\n\\n> Disclaimer <\\nContractors are responsible for ensuring that they are collecting materials from vehicles that are considered fair salvage under the pursuant UEE laws. Adagio Holdings is in no way liable for any crimes or misdemeanors committed by contractors and will offer no compensation or reparation for any persons affected by these actions.",
+      "factionGuid": "05a0680e-ca54-4f31-8acd-359ed035c5d5",
+      "contractorName": "Adagio Holdings",
+      "contractorNameKey": "@SalvageContractor_From",
+      "canBeShared": null,
+      "illegal": null,
+      "timeToComplete": 10,
+      "locations": null,
+      "destinations": null,
+      "locationSets": null,
+      "prerequisites": {},
+      "pyroRegion": null,
+      "rewardUEC": 19750,
+      "buyIn": null,
+      "minStanding": {
+        "guid": "a8f635c5-7fc0-4d27-8a08-27bb3476bfb8",
+        "name": "Applicant",
+        "minReputation": 0,
+        "nameKey": "RepScope_Contractor_Rank0",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "maxStanding": {
+        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
+        "name": "Elite Contractor",
+        "minReputation": 95250,
+        "nameKey": "RepScope_Contractor_Rank6",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "shipEncounters": null,
+      "propertyValues": null,
+      "subContractIds": null,
+      "parentDebugName": null,
+      "parentId": null,
+      "subContractIndex": null,
+      "titleKey": "@Adagio_Industrial_Component_Salvage_Universal_E_Title_001",
+      "descriptionKey": "@Adagio_Industrial_Component_Salvage_Universal_E_Desc_001",
+      "availableSystems": null,
+      "haulingOrders": [
+        {
+          "minAmount": 2,
+          "maxAmount": 2,
+          "resource": "bcd030f8bfc0"
+        }
+      ],
+      "tokenSubstitutions": {
+        "ReputationRank": "@RepScope_Contractor_Rank0"
+      },
+      "descriptionLocKey": "Adagio_Industrial_Component_Salvage_Universal_E_Desc_001",
+      "titleLocKey": "Adagio_Industrial_Component_Salvage_Universal_E_Title_001",
+      "missionTypeInferred": true,
+      "board": {
+        "id": "a43ffcb8-023f-41e1-8392-4830752a4d92",
+        "scope": "Cluster",
+        "reach": "Local",
+        "reachKey": "@ContractScope_Cluster"
+      },
+      "onceOnly": false,
+      "maxPlayersPerInstance": 1,
+      "availableInPrison": false,
+      "canReacceptAfterAbandoning": false,
+      "canReacceptAfterFailing": false,
+      "hasPersonalCooldown": false,
+      "personalCooldownTime": 1,
+      "abandonedCooldownTime": 1,
+      "hideInMobiGlas": true,
+      "partialRewardPayoutIndex": 0,
+      "availabilityIndex": 0,
+      "factionRewardsIndex": 69
+    },
+    {
+      "id": "6e883f2b-a3dd-4fd4-a323-0e70c943882b",
+      "debugName": "CB_URW_L_Adagio_FPSSalvage_2_S01_S02_SGun",
+      "category": "career",
+      "missionType": "Salvage",
+      "missionTypeKey": "@mobiglas_ui_Salvage",
+      "title": "Salvager Needed (Small Supply of RMC / Components)",
+      "description": "Adagio Holdings\\nA Proud Equal Opportunity Employer\\n\\n> About the job <\\nTo help satisfy a recent order, we are seeking contractors to help source Recycled Material Composite (RMC) and components by stripping abandoned ships and removing the requested parts by hand with a <EM4>tractor beam</EM4>. We recommend searching for wreckage at Lagrange points or you could purchase a salvage claim from us in your Contract Manager.\\n\\nOnce acquired, deliver the materials to the freight elevator located at <EM4>[DESTINATION]</EM4>.\\n\\nFor advice on salvaging, consult <EM4>A Salvager's Guide to Material Collection</EM4> in your mobiGlas journal.\\n\\n> Requirements <\\n     - Any class/size of salvage ship\\n     - A handheld tractor beam\\n\\n> Disclaimer <\\nContractors are responsible for ensuring that they are collecting materials from vehicles that are considered fair salvage under the pursuant UEE laws. Adagio Holdings is in no way liable for any crimes or misdemeanors committed by contractors and will offer no compensation or reparation for any persons affected by these actions.",
+      "factionGuid": "05a0680e-ca54-4f31-8acd-359ed035c5d5",
+      "contractorName": "Adagio Holdings",
+      "contractorNameKey": "@SalvageContractor_From",
+      "canBeShared": null,
+      "illegal": null,
+      "timeToComplete": 10,
+      "locations": null,
+      "destinations": null,
+      "locationSets": null,
+      "prerequisites": {},
+      "pyroRegion": null,
+      "rewardUEC": 19750,
+      "buyIn": null,
+      "minStanding": {
+        "guid": "a8f635c5-7fc0-4d27-8a08-27bb3476bfb8",
+        "name": "Applicant",
+        "minReputation": 0,
+        "nameKey": "RepScope_Contractor_Rank0",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "maxStanding": {
+        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
+        "name": "Elite Contractor",
+        "minReputation": 95250,
+        "nameKey": "RepScope_Contractor_Rank6",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "shipEncounters": null,
+      "propertyValues": null,
+      "subContractIds": null,
+      "parentDebugName": null,
+      "parentId": null,
+      "subContractIndex": null,
+      "titleKey": "@Adagio_Industrial_Component_Salvage_Universal_E_Title_001",
+      "descriptionKey": "@Adagio_Industrial_Component_Salvage_Universal_E_Desc_001",
+      "availableSystems": null,
+      "haulingOrders": [
+        {
+          "minAmount": 2,
+          "maxAmount": 2,
+          "resource": "3fa7c2759e74"
+        }
+      ],
+      "tokenSubstitutions": {
+        "ReputationRank": "@RepScope_Contractor_Rank0"
+      },
+      "descriptionLocKey": "Adagio_Industrial_Component_Salvage_Universal_E_Desc_001",
+      "titleLocKey": "Adagio_Industrial_Component_Salvage_Universal_E_Title_001",
+      "missionTypeInferred": true,
+      "board": {
+        "id": "a43ffcb8-023f-41e1-8392-4830752a4d92",
+        "scope": "Cluster",
+        "reach": "Local",
+        "reachKey": "@ContractScope_Cluster"
+      },
+      "onceOnly": false,
+      "maxPlayersPerInstance": 1,
+      "availableInPrison": false,
+      "canReacceptAfterAbandoning": false,
+      "canReacceptAfterFailing": false,
+      "hasPersonalCooldown": false,
+      "personalCooldownTime": 1,
+      "abandonedCooldownTime": 1,
+      "hideInMobiGlas": true,
+      "partialRewardPayoutIndex": 0,
+      "availabilityIndex": 0,
+      "factionRewardsIndex": 69
+    },
+    {
+      "id": "1925e989-dbf1-4daa-8333-f9df8ddc8bdc",
+      "debugName": "CB_URW_L_Adagio_FPSSalvage_2_S01_ShieldG",
+      "category": "career",
+      "missionType": "Salvage",
+      "missionTypeKey": "@mobiglas_ui_Salvage",
+      "title": "Salvager Needed (Small Supply of RMC / Components)",
+      "description": "Adagio Holdings\\nA Proud Equal Opportunity Employer\\n\\n> About the job <\\nTo help satisfy a recent order, we are seeking contractors to help source Recycled Material Composite (RMC) and components by stripping abandoned ships and removing the requested parts by hand with a <EM4>tractor beam</EM4>. We recommend searching for wreckage at Lagrange points or you could purchase a salvage claim from us in your Contract Manager.\\n\\nOnce acquired, deliver the materials to the freight elevator located at <EM4>[DESTINATION]</EM4>.\\n\\nFor advice on salvaging, consult <EM4>A Salvager's Guide to Material Collection</EM4> in your mobiGlas journal.\\n\\n> Requirements <\\n     - Any class/size of salvage ship\\n     - A handheld tractor beam\\n\\n> Disclaimer <\\nContractors are responsible for ensuring that they are collecting materials from vehicles that are considered fair salvage under the pursuant UEE laws. Adagio Holdings is in no way liable for any crimes or misdemeanors committed by contractors and will offer no compensation or reparation for any persons affected by these actions.",
+      "factionGuid": "05a0680e-ca54-4f31-8acd-359ed035c5d5",
+      "contractorName": "Adagio Holdings",
+      "contractorNameKey": "@SalvageContractor_From",
+      "canBeShared": null,
+      "illegal": null,
+      "timeToComplete": 10,
+      "locations": null,
+      "destinations": null,
+      "locationSets": null,
+      "prerequisites": {},
+      "pyroRegion": null,
+      "rewardUEC": 19750,
+      "buyIn": null,
+      "minStanding": {
+        "guid": "a8f635c5-7fc0-4d27-8a08-27bb3476bfb8",
+        "name": "Applicant",
+        "minReputation": 0,
+        "nameKey": "RepScope_Contractor_Rank0",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "maxStanding": {
+        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
+        "name": "Elite Contractor",
+        "minReputation": 95250,
+        "nameKey": "RepScope_Contractor_Rank6",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false
+      },
+      "shipEncounters": null,
+      "propertyValues": null,
+      "subContractIds": null,
+      "parentDebugName": null,
+      "parentId": null,
+      "subContractIndex": null,
+      "titleKey": "@Adagio_Industrial_Component_Salvage_Universal_E_Title_001",
+      "descriptionKey": "@Adagio_Industrial_Component_Salvage_Universal_E_Desc_001",
+      "availableSystems": null,
+      "haulingOrders": [
+        {
+          "minAmount": 2,
+          "maxAmount": 2,
+          "resource": "d41840ffa07b"
+        }
+      ],
+      "tokenSubstitutions": {
+        "ReputationRank": "@RepScope_Contractor_Rank0"
+      },
+      "descriptionLocKey": "Adagio_Industrial_Component_Salvage_Universal_E_Desc_001",
+      "titleLocKey": "Adagio_Industrial_Component_Salvage_Universal_E_Title_001",
+      "missionTypeInferred": true,
+      "board": {
+        "id": "a43ffcb8-023f-41e1-8392-4830752a4d92",
+        "scope": "Cluster",
+        "reach": "Local",
+        "reachKey": "@ContractScope_Cluster"
+      },
+      "onceOnly": false,
+      "maxPlayersPerInstance": 1,
+      "availableInPrison": false,
+      "canReacceptAfterAbandoning": false,
+      "canReacceptAfterFailing": false,
+      "hasPersonalCooldown": false,
+      "personalCooldownTime": 1,
+      "abandonedCooldownTime": 1,
+      "hideInMobiGlas": true,
+      "partialRewardPayoutIndex": 0,
+      "availabilityIndex": 0,
+      "factionRewardsIndex": 69
     },
     {
       "id": "67608eaf-63b0-4d4f-9103-7960eeeb9166",
@@ -292998,7 +295067,7 @@
       ],
       "partialRewardPayoutIndex": 1,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 203
+      "factionRewardsIndex": 204
     },
     {
       "id": "f2c326a2-9d3c-46e2-8895-05ffcd3b95e3",
@@ -293158,7 +295227,7 @@
       ],
       "partialRewardPayoutIndex": 1,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 203
+      "factionRewardsIndex": 204
     },
     {
       "id": "9075530a-f8f2-43ba-92fb-4421453d30fe",
@@ -293329,7 +295398,7 @@
       ],
       "partialRewardPayoutIndex": 1,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 203
+      "factionRewardsIndex": 204
     },
     {
       "id": "e8a34931-48b3-44a6-a624-6a5acb85f361",
@@ -293506,7 +295575,7 @@
       ],
       "partialRewardPayoutIndex": 1,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 203
+      "factionRewardsIndex": 204
     },
     {
       "id": "36c2b58a-6962-420a-b022-1fa83a39391c",
@@ -293677,7 +295746,7 @@
       ],
       "partialRewardPayoutIndex": 1,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 203
+      "factionRewardsIndex": 204
     },
     {
       "id": "4f7d27f7-3f40-4951-a46e-1be1398feb42",
@@ -293854,7 +295923,7 @@
       ],
       "partialRewardPayoutIndex": 1,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 203
+      "factionRewardsIndex": 204
     },
     {
       "id": "4637b450-e809-45ff-8efd-b1f6f6d2cba5",
@@ -293993,7 +296062,7 @@
       ],
       "partialRewardPayoutIndex": 1,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 203
+      "factionRewardsIndex": 204
     },
     {
       "id": "8b1f3095-80c2-467c-b1bb-3966d35b5305",
@@ -294138,7 +296207,7 @@
       ],
       "partialRewardPayoutIndex": 1,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 203
+      "factionRewardsIndex": 204
     },
     {
       "id": "58d6e17d-816f-40a1-b8a1-34a7c164f061",
@@ -294339,7 +296408,7 @@
       "hideInMobiGlas": true,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 204
+      "factionRewardsIndex": 203
     },
     {
       "id": "48601734-dcd5-4930-b9af-467dcd226913",
@@ -294463,7 +296532,7 @@
       "hideInMobiGlas": false,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 204
+      "factionRewardsIndex": 203
     },
     {
       "id": "598bf172-8838-48e4-b393-e98f15098ca3",
@@ -321971,7 +324040,7 @@
       "missionType": "Mercenary",
       "missionTypeKey": "@mobiglas_ui_Mercenary",
       "title": "Strike Outlaw Fuel Stores",
-      "description": "As part of an ongoing campaign to curtail outlaw activity, Northrock has been contracted to neutralize the refuelling capacity of a well-defended waypoint and is therefore looking for experienced operators to fulfil the contract. Given the size and defensive capabilities of the base, you should be prepared for a hostile welcome.\\n\\nMission parameters are: Proceed to <EM4>[LOCATION]</EM4> and destroy the fuel reserves there by any means necessary.\\n\\nBest of luck,\\nAdrienne Du-Boisson\\nLogistics Officer\\nNorthrock Service Group",
+      "description": "As part of an ongoing campaign to curtail outlaw activity, Northrock has been contracted to neutralize the refuelling capacity of a well-defended waypoint and is therefore looking for experienced operators to fulfil the contract. Given the size and defensive capabilities of the base, you should be prepared for a hostile welcome.\\n\\nMission parameters are: Proceed to <EM4>[LOCATION]</EM4> and destroy the fuel reserves there by any means necessary.\\n\\nBest of luck,\\nAdrienne Du-Buisson\\nLogistics Officer\\nNorthrock Service Group",
       "factionGuid": "d84f1767-e406-448a-a413-9a526350c83f",
       "contractorName": "Northrock Service Group",
       "contractorNameKey": "@northrock_from_001",
@@ -322874,7 +324943,7 @@
       "missionType": "Mercenary",
       "missionTypeKey": "@mobiglas_ui_Mercenary",
       "title": "Supply Hub Demolition Run",
-      "description": "Outlaw gangs have built up a particularly large resupply waypoint at <EM4>[LOCATION]</EM4>. To counter the growing threat from raiding parties that are taking advantage of the extra range facilitated by a base of this size, Northrock has been tasked with finding experienced operators with combat-rated vessels to reduce the supplies held at this location to slag.\\n\\nAs you would expect from such an installation, the defenders are well-equipped and highly motivated, with access to reinforcements. We suspect that when you infilitrate the site their forces will have to be contended with before you can successfully complete the contract. As such, we strongly recommend that you arrange for backup and ensure that your ship is fully prepared.\\n\\nGood luck,\\nAdrienne Du-Boisson\\nLogistics Officer\\nNorthrock Service Group",
+      "description": "Outlaw gangs have built up a particularly large resupply waypoint at <EM4>[LOCATION]</EM4>. To counter the growing threat from raiding parties that are taking advantage of the extra range facilitated by a base of this size, Northrock has been tasked with finding experienced operators with combat-rated vessels to reduce the supplies held at this location to slag.\\n\\nAs you would expect from such an installation, the defenders are well-equipped and highly motivated, with access to reinforcements. We suspect that when you infilitrate the site their forces will have to be contended with before you can successfully complete the contract. As such, we strongly recommend that you arrange for backup and ensure that your ship is fully prepared.\\n\\nGood luck,\\nAdrienne Du-Buisson\\nLogistics Officer\\nNorthrock Service Group",
       "factionGuid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
       "contractorName": "Northrock Service Group",
       "contractorNameKey": "@northrock_from_001",
@@ -328608,6 +330677,7 @@
         {
           "blueprintPool": "f4e8255c-4543-4520-b941-51947637516c",
           "chance": 1,
+          "poolName": "BP_REWARD_lbco_rifle_energy_01_mag",
           "trigger": "complete"
         }
       ],
@@ -341519,7 +343589,7 @@
           "groups": [
             {
               "role": "Killship_MissionTargets",
-              "poolId": "fee6833eb0e6",
+              "poolId": "b2630569ee3d",
               "waves": [
                 {
                   "name": "DefendLocationWrapperEnemyShips",
@@ -341527,7 +343597,7 @@
                   "maxShips": 1,
                   "slots": [
                     {
-                      "poolId": "fee6833eb0e6",
+                      "poolId": "b2630569ee3d",
                       "minCount": 1,
                       "maxCount": 1
                     }
@@ -366370,7 +368440,7 @@
       "missionType": "Mercenary",
       "missionTypeKey": "@mobiglas_ui_Mercenary",
       "title": "Waypoint Strike",
-      "description": "Northrock has been commissioned to provide support to a wider security campaign against pirate activity. Your role will be to destroy the operational capacity of a waypoint used by outlaws during raids.\\n\\nMission parameters are: Proceed to <EM4>[LOCATION]</EM4> and destroy the fuel reserves there by any means necessary.\\n\\nBest of luck,\\nAdrienne Du-Boisson\\nLogistics Officer\\nNorthrock Service Group",
+      "description": "Northrock has been commissioned to provide support to a wider security campaign against pirate activity. Your role will be to destroy the operational capacity of a waypoint used by outlaws during raids.\\n\\nMission parameters are: Proceed to <EM4>[LOCATION]</EM4> and destroy the fuel reserves there by any means necessary.\\n\\nBest of luck,\\nAdrienne Du-Buisson\\nLogistics Officer\\nNorthrock Service Group",
       "factionGuid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
       "contractorName": "Northrock Service Group",
       "contractorNameKey": "@northrock_from_001",
@@ -366561,7 +368631,7 @@
       "missionType": "Mercenary",
       "missionTypeKey": "@mobiglas_ui_Mercenary",
       "title": "Well-Defended Waypoint Strike",
-      "description": "Northrock is looking to fulfill a contract for the destruction of a supply cache located at <EM4>[LOCATION]</EM4>. You will want to go in well-equipped with a combat-rated ship that's up to the task. Long-range scans indicate the base containing the cache is well defended, and there is a strong chance that they will mount an agressive response to your incursion.\\n\\nAt the risk of seeming over-cautious, you might seriously consider arranging for backup to accompany you. After all, you have to be in one piece to collect your fee.\\n\\nGood luck out there,\\nAdrienne Du-Boisson\\nLogistics Officer\\nNorthrock Service Group",
+      "description": "Northrock is looking to fulfill a contract for the destruction of a supply cache located at <EM4>[LOCATION]</EM4>. You will want to go in well-equipped with a combat-rated ship that's up to the task. Long-range scans indicate the base containing the cache is well defended, and there is a strong chance that they will mount an agressive response to your incursion.\\n\\nAt the risk of seeming over-cautious, you might seriously consider arranging for backup to accompany you. After all, you have to be in one piece to collect your fee.\\n\\nGood luck out there,\\nAdrienne Du-Buisson\\nLogistics Officer\\nNorthrock Service Group",
       "factionGuid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
       "contractorName": "Northrock Service Group",
       "contractorNameKey": "@northrock_from_001",
@@ -380411,11 +382481,106 @@
       "illegal": false,
       "timeToComplete": 15,
       "locations": [
-        "ae943691e11e",
-        "fdf2dd62b6ce",
-        "2095e9ce55be",
-        "8a6be4a948fa",
-        "f2dd5bcb3e31",
+        "2b0d3029a1e1",
+        "739a414c9317",
+        "b645314e875f",
+        "6eb60cc29dc8",
+        "1f69f43be34a",
+        "de579470922b",
+        "23058bc8109f",
+        "845bf7a56741",
+        "817134cd893a",
+        "b033619f676a",
+        "27cbbd833121",
+        "0b649a86027d",
+        "540850ef02ea",
+        "8b6b1be6a2bf",
+        "c529fc11e1ff",
+        "b6b4583e99b6",
+        "e6c2ee5ed946",
+        "c874b166455a",
+        "055fb424096e",
+        "e81eb900acae",
+        "8403ed22302d",
+        "d748865ab73d",
+        "6c54f5e6354f",
+        "c1317e73f4b9",
+        "fa63e38d413b",
+        "d81db27e0b73",
+        "10a2b2a98a76",
+        "47a1178da466",
+        "f34aa4a6727f",
+        "434b73881761",
+        "db6dc2b41642",
+        "f97502750aaa",
+        "dada1e5e9bac",
+        "d52bf94f2aa5",
+        "17dbbaa0dc4c",
+        "7885cd7dee7b",
+        "a5fb0455296a",
+        "a8f7a331db69",
+        "fa4736059d3a",
+        "c15b0d309d71",
+        "0b029b4a145d",
+        "cf494bcb157b",
+        "de579470922b",
+        "ef080755ffaa",
+        "e64b0197f753",
+        "7a93116b9a0c",
+        "d328f8f2c9d1",
+        "ae3ea620e3ab",
+        "48375766aa83",
+        "57f62a877020",
+        "005435506b43",
+        "4739bbe73968",
+        "20eabde93754",
+        "6ebc3ac815b7",
+        "900147574d18",
+        "3aa26a983e91",
+        "4058996bcf91",
+        "dcf74435c3c4",
+        "3a056c2fee1a",
+        "9b40121147d9",
+        "ce65c7ca665e",
+        "cb5d965fbf1a",
+        "5aa30262c62d",
+        "f5ad053eeef8",
+        "f54ea4197aaf",
+        "2b1e0a1809ca",
+        "e61e33d946be",
+        "a58611e13eb0",
+        "fe5dbd786e80",
+        "37642e018fbc",
+        "923414978cb1",
+        "974709d7189f",
+        "1f27fb0c91ac",
+        "de579470922b",
+        "bce45e9a499a",
+        "0af9c3888f02",
+        "a4e5ba028d78",
+        "545290440918",
+        "eaf218f87822",
+        "8c58b69489aa",
+        "7052592a193e",
+        "16bf346a6f1b",
+        "107aa36b773a",
+        "ede83f1ff44f",
+        "872723d40055",
+        "d2da64db0497",
+        "29653b46286c",
+        "a7df3998ac8f",
+        "2d2876935dd4",
+        "0b5760508f70",
+        "1205ee46e37c",
+        "a73ff1560e9c",
+        "fef49910f10f",
+        "7abdde247f7f",
+        "0171ca1494d1",
+        "dfdcc01fa632",
+        "4c18ab0273c6",
+        "94b733610862",
+        "faeeb9fd0d25",
+        "4ade8d4cea83",
         "d98be76a2d65",
         "e3613b0e03ea",
         "ae943691e11e",
@@ -380424,15 +382589,31 @@
         "dd1d9574988c",
         "8a6be4a948fa",
         "f2dd5bcb3e31",
-        "eb05c6d7978e",
-        "09d3b026731a",
-        "2ee622de3a7b",
-        "3f9ec63db1a8",
-        "0dd289dcb62a",
-        "6238062e83c5",
-        "cc5234b89bb9",
         "1031d1c3fd1c",
-        "e1cc9206c90b"
+        "e1cc9206c90b",
+        "2560c0692324",
+        "70bbcb834007",
+        "e865decfb890",
+        "6e9983a50bf5",
+        "0a35ab4f2f9c",
+        "654572d92820",
+        "671881bc5e5f",
+        "734187a92356",
+        "61ff5d4d940c",
+        "3bea8dfc6df9",
+        "82dd6905d19f",
+        "ffce094ee02b",
+        "36bd61c4de03",
+        "2b0a9130bf2d",
+        "e2576e1c954b",
+        "bb2b2ec487c7",
+        "aaf8326871d5",
+        "99625b28af25",
+        "0b601241629d",
+        "8c8acae1dfba",
+        "799f719e00eb",
+        "4003afc3ae50",
+        "9b2f41b36fc1"
       ],
       "destinations": null,
       "locationSets": null,
@@ -380445,28 +382626,503 @@
         "locationProperty": {
           "resolvedLocations": [
             {
-              "name": "Pyro I",
-              "navIcon": "Planet",
+              "name": "PYAM-EXHANG-0-1",
+              "navIcon": "Default",
               "system": "Pyro"
             },
             {
-              "name": "Monox",
-              "navIcon": "Planet",
+              "name": "RAB-WHISKEY",
+              "navIcon": "Default",
               "system": "Pyro"
             },
             {
-              "name": "Bloom",
-              "navIcon": "Planet",
+              "name": "RAB-CHARLIE",
+              "navIcon": "Default",
               "system": "Pyro"
             },
             {
-              "name": "Pyro V",
-              "navIcon": "Planet",
+              "name": "RAB-YORK",
+              "navIcon": "Default",
               "system": "Pyro"
             },
             {
-              "name": "Terminus",
-              "navIcon": "Planet",
+              "name": "RAB-GULF",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Asteroid Mining Base",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LEST",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-JONG",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-KNAP",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-OXID",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-PALL",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-HELM",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-BASK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-BUCK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LUNE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-GRAY",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MAGE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-GADE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-WARB",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-HORN",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-KIFF",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MUGG",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-PEKE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-TACK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-AXIL",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-DARI",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-YEAD",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster BGR-560",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster CAJ-445",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster JWY-925",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-DELTA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-LAMDA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-OVER",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-ECHO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-POINT",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-SIERRA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-HELIO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-VICTORY",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-ZETA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-XENO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-QUAGMIRE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-JAK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Asteroid Mining Base",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-NARY",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-JUTE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-TYRO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SPAW",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MURK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-OLLA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-KYUS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-DORY",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-RODE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-VERD",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-FLAG",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-RINE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-ALME",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-OAKS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-NONG",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LANX",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SIJO",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-ARID",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-BORS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LYES",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-HADE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster FSN-704",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster GRP-839",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster KKE-717",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster RSC-340",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster WDH-387",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster YKA-011",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-ION",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-LYNX",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RAB-COOK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Asteroid Mining Base",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-UMUS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MEFF",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SOWL",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-PIZE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-QINS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-RAWN",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-LOWN",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-CRUE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MARA",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-CHAM",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-RAIK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-KELT",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-MOSK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-JADE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-NENE",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-DIRK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-PLEX",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-TIGS",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-HARK",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SEER",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "RMB-SAIC",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster DLO-486",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster EMM-567",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster HJS-232",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster LHB-976",
+              "navIcon": "Default",
+              "system": "Pyro"
+            },
+            {
+              "name": "Cluster MNK-833",
+              "navIcon": "Default",
               "system": "Pyro"
             }
           ]
@@ -380482,11 +383138,13 @@
             "name": "Pyro"
           },
           {
-            "name": "Pyro1"
+            "name": "RegionA"
           }
         ]
       },
-      "pyroRegion": null,
+      "pyroRegion": [
+        "A"
+      ],
       "rewardUEC": 60000,
       "buyIn": null,
       "minStanding": {
@@ -380561,11 +383219,9 @@
       },
       "propertyValues": null,
       "subContractIds": [
-        "a79af473-e2b4-4c15-9fec-295b58cd01fc",
         "4ec84378-3424-487b-b023-8f7a86e9df20",
         "94ad49fb-7f5f-4e09-971c-5b98bfefa69c",
-        "c98dc822-fe6d-4a88-b8a4-a8d49a9044b4",
-        "fbe4410c-35f1-4d60-b73a-90fe0c04b7bd"
+        "c98dc822-fe6d-4a88-b8a4-a8d49a9044b4"
       ],
       "parentDebugName": null,
       "parentId": null,
@@ -380599,17 +383255,13 @@
         "FoxwellEnforcement_Pyro_DefendShipNamed_E",
         "FoxwellEnforcement_Pyro_DefendShipNamed_E_0",
         "FoxwellEnforcement_Pyro_DefendShipNamed_E_1",
-        "FoxwellEnforcement_Pyro_DefendShipNamed_E_2",
-        "FoxwellEnforcement_Pyro_DefendShipNamed_E_3",
-        "FoxwellEnforcement_Pyro_DefendShipNamed_E_4"
+        "FoxwellEnforcement_Pyro_DefendShipNamed_E_2"
       ],
       "contractDefinitionIds": [
         "6166482f-352d-497a-aacc-417ce1820f03",
-        "a79af473-e2b4-4c15-9fec-295b58cd01fc",
         "4ec84378-3424-487b-b023-8f7a86e9df20",
         "94ad49fb-7f5f-4e09-971c-5b98bfefa69c",
-        "c98dc822-fe6d-4a88-b8a4-a8d49a9044b4",
-        "fbe4410c-35f1-4d60-b73a-90fe0c04b7bd"
+        "c98dc822-fe6d-4a88-b8a4-a8d49a9044b4"
       ],
       "onceOnly": false,
       "maxPlayersPerInstance": 1,

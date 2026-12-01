@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0-ptu.13320575",
+  "version": "5.0.0-ptu.13329268",
   "meta": {
     "totalItems": 1692,
     "weapons": 292,
@@ -45394,7 +45394,7 @@
       "attachSubType": "Gun",
       "size": 1,
       "grade": 1,
-      "tags": "flightReady weaponMountUsable miningMount",
+      "tags": "flightReady weaponMountUsable miningMount DRAK_Golem",
       "manufacturer": "Drake Interplanetary",
       "manufacturerCode": "DRAK",
       "mass": 1.0,

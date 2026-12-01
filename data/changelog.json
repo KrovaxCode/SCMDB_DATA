@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.0.85",
+    "date": "2026-12-02T00:00:00Z",
+    "changes": [
+      {
+        "type": "data",
+        "text": "🧪 New PTU build — 5.0.0-ptu.13320575 → 5.0.0-ptu.13329268. A small one: the Ling cargo, ore and delivery missions now show Ling Family Hauling as their contractor; before, they were listed under the Interstellar Transport Guild. Otherwise no mission, reward or blueprint changes turned up."
+      }
+    ]
+  },
+  {
     "version": "1.0.84",
     "date": "2026-12-01T00:00:00Z",
     "changes": [

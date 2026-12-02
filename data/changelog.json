@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.0.86",
+    "date": "2026-12-03T00:00:00Z",
+    "changes": [
+      {
+        "type": "data",
+        "text": "🧪 New PTU build — 5.0.0-ptu.13329268 → 5.0.0-ptu.13340069. Four more Mercenary Guild missions now come with blueprint rewards: Clear the Board, Multi-Location Demolition Run, Outlaw Supply Raid and Return Stolen Goods to Owner. Some of their possible rewards still show up as \"Unknown Item\". The Bounty Hunters Guild tracker certifications now list their target group twice, so the ship counts shown have doubled, for example 14–18 instead of 7–9 for the Advanced Tracker License. Whether twice as many ships really spawn in-game isn't confirmed yet."
+      },
+      {
+        "type": "fix",
+        "text": "⛏ Resources: the Nyx I page can be scrolled again when Table view is selected. Thanks DarkRod."
+      }
+    ]
+  },
+  {
     "version": "1.0.85",
     "date": "2026-12-02T00:00:00Z",
     "changes": [

@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0-ptu.13340069",
+  "version": "5.0.0-ptu.13350365",
   "scopes": {
     "d31bd373-35ab-4ea4-b0a7-0ccc867ef082": {
       "scopeName": "FactionReputation",
@@ -13988,7 +13988,9 @@
       "blueprints": [
         {
           "blueprintRecord": "9273312a-6572-4b09-97b7-8d885078bb4d",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "f10cba0e-bb94-4438-a628-5128913bb995",
+          "name": "ParaMed Refill"
         }
       ],
       "source": "blueprintmissionpools"
@@ -14220,7 +14222,9 @@
       "blueprints": [
         {
           "blueprintRecord": "c59ded24-31b3-4801-9a5e-ecd105088481",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "27adea05-f94d-4439-872d-b043a631c34f",
+          "name": "MaxLift Tractor Beam"
         }
       ],
       "source": "blueprintmissionpools"
@@ -14230,7 +14234,9 @@
       "blueprints": [
         {
           "blueprintRecord": "28ec332c-25e3-44ff-8578-f5e972c699d3",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "478ffd41-77dc-4239-a842-9fdf3d2072ac",
+          "name": "Waveshift"
         }
       ],
       "source": "blueprintmissionpools"
@@ -14240,7 +14246,9 @@
       "blueprints": [
         {
           "blueprintRecord": "1a970ab3-7455-4313-9005-8b9e8767db9f",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "06be9c06-120f-46d8-8179-e95ccd1f137a",
+          "name": "BoreMax"
         }
       ],
       "source": "blueprintmissionpools"
@@ -14250,7 +14258,9 @@
       "blueprints": [
         {
           "blueprintRecord": "b9f91297-9981-4a28-aafa-743c313df2a2",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "715a41ad-b297-44fa-b792-8561687e5220",
+          "name": "Okunis"
         }
       ],
       "source": "blueprintmissionpools"
@@ -14260,7 +14270,9 @@
       "blueprints": [
         {
           "blueprintRecord": "7237b08e-12b7-4a04-86ef-2fc5646c615d",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "14398612-495b-498b-90d1-e55a346be810",
+          "name": "Stalwart"
         }
       ],
       "source": "blueprintmissionpools"
@@ -14270,7 +14282,9 @@
       "blueprints": [
         {
           "blueprintRecord": "f5ead9bb-f133-40a1-a325-b8e70845bf45",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "d539a485-4a68-4426-8678-2cff115e6051",
+          "name": "Sabir"
         }
       ],
       "source": "blueprintmissionpools"
@@ -14280,7 +14294,9 @@
       "blueprints": [
         {
           "blueprintRecord": "4c972e8d-100e-4439-b799-acef21d2ee21",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "1a6b9b13-d3f8-4f32-b7db-146b90aad2da",
+          "name": "OptiMax"
         }
       ],
       "source": "blueprintmissionpools"
@@ -14290,7 +14306,9 @@
       "blueprints": [
         {
           "blueprintRecord": "a0cdad7c-eb38-4ba9-9c88-f2fe6df749a5",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "100037d0-d9c1-400d-a29a-c2ea3b621753",
+          "name": "Cambio SRT Canister"
         }
       ],
       "source": "blueprintmissionpools"
@@ -14300,7 +14318,9 @@
       "blueprints": [
         {
           "blueprintRecord": "711c0cd7-834a-495d-98ac-651a4a5f8129",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "03fc4136-a491-4713-b278-ef7e4333431d",
+          "name": "LifeGuard Refill"
         }
       ],
       "source": "blueprintmissionpools"
@@ -14686,7 +14706,9 @@
         },
         {
           "blueprintRecord": "d4953a86-fe20-40de-93f9-9517846dfc56",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "4d8d3254-5f17-46e5-a862-5669c442c6a3",
+          "name": "LH86 \"Voyager\" Pistol"
         },
         {
           "blueprintRecord": "cb996de4-1703-4cc9-91d3-44454b1e0765",
@@ -28420,6 +28442,12 @@
     },
     "eb9c4c75-8689-4ffa-96dd-42b92f40fff0": {
       "name": "TopsideTransfers",
+      "nameKey": null,
+      "isNPC": "0",
+      "logo": null
+    },
+    "281e1cce-a0f5-412b-9dc4-48651e9ddf80": {
+      "name": "Tram_MyersMining",
       "nameKey": null,
       "isNPC": "0",
       "logo": null
@@ -58377,7 +58405,7 @@
       "missionType": "Hauling",
       "missionTypeKey": "@mobiGlas_ui_MissionType_Hauling",
       "title": "Cargo Retrieval",
-      "description": "Need someone to snag some cargo for us. We were using an old Hathor PAF for dead drops, but a local gang has dug in and we can’t get our shit.\\n\\nIf you feel like kicking some ass, grab the cargo from the freight elevator at <EM4>[LOCATION]</EM4> and deliver it to the freight elevator at <EM4>[DESTINATION]</EM4>. \\n\\nFrom what I’ve heard this place is full of all sorts. Won’t be easy getting out stuff back, but that’s what we’re paying you for.\\n\\nJust make sure you got a ship that can handle a <EM4>32 SCU</EM4> load, and try not to get shot in the process. A <EM4>handheld tractor beam</EM4> would also be smart to bring along. \\n\\nStows out.",
+      "description": "Need someone to snag some cargo for us. We were using an old Hathor PAF for dead drops, but a local gang has dug in and we can’t get our shit.\\n\\nIf you feel like kicking some ass, grab the cargo from the freight elevator at <EM4>[LOCATION]</EM4> and deliver it to the freight elevator at <EM4>[DESTINATION]</EM4>. \\n\\nFrom what I’ve heard this place is full of all sorts. Won’t be easy getting out stuff back, but that’s what we’re paying you for.\\n\\nJust make sure you got a ship that can handle a <EM4>8 SCU</EM4> load, and try not to get shot in the process. A <EM4>handheld tractor beam</EM4> would also be smart to bring along. \\n\\nStows out.",
       "factionGuid": "09efeef4-c646-408d-a979-3ae56a3b1beb",
       "contractorName": "Headhunters",
       "contractorNameKey": "@headhunters_from",
@@ -58446,7 +58474,7 @@
       "tokenSubstitutions": {
         "CargoRouteToken": "@HaulCargo_CargoRoute_Solar",
         "CargoGradeToken": "@HaulCargo_CargoGrade_Bulk",
-        "MissionMaxSCUSize": "@FreightElevator_32SCU",
+        "MissionMaxSCUSize": "@FreightElevator_8SCU",
         "ReputationRank": "@RepScope_Contractor_Rank0"
       },
       "descriptionLocKey": "Headhunters_HaulCargo_AToB_OLP_Illegal_desc_01",
@@ -268088,7 +268116,12 @@
             "name": "Stanton",
             "navIcon": "Star"
           }
-        ]
+        ],
+        "completedContractTags": {
+          "excludedTags": [
+            "f504e84e-5a26-4a22-9140-1502db439944"
+          ]
+        }
       },
       "pyroRegion": null,
       "rewardUEC": 979000,

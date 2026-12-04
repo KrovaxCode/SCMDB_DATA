@@ -1,10 +1,10 @@
 {
-  "version": "5.0.0-ptu.13340069",
+  "version": "5.0.0-ptu.13350365",
   "meta": {
-    "totalBlueprints": 1693,
-    "totalProducts": 1682,
-    "totalResources": 28,
-    "totalItems": 14
+    "totalBlueprints": 1704,
+    "totalProducts": 1693,
+    "totalResources": 29,
+    "totalItems": 15
   },
   "dismantle": {
     "efficiency": 0.5,
@@ -217,6 +217,7 @@
     "Pressurized Ice",
     "Quantainium",
     "Quartz",
+    "Recycled Material Composite",
     "Riccite",
     "Savrilium",
     "Silicon",
@@ -233,6 +234,7 @@
     "Beradom",
     "Carinite",
     "Carinite (Pure)",
+    "Degnous Root",
     "Dolivine",
     "Feynmaline",
     "Glacosite",
@@ -728,6 +730,119 @@
       ],
       "productName": "Metamaterial Test #152",
       "manufacturer": null
+    },
+    {
+      "guid": "9273312a-6572-4b09-97b7-8d885078bb4d",
+      "tag": "BP_CRAFT_crlf_medgun_vial_01",
+      "productEntityClass": "f10cba0e-bb94-4438-a628-5128913bb995",
+      "gear": "fpsgear",
+      "type": "ammo",
+      "subtype": null,
+      "tiers": [
+        {
+          "craftTimeSeconds": 10,
+          "slots": [
+            {
+              "name": "Case",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.01,
+                  "minQuality": 0,
+                  "resourceName": "Recycled Material Composite"
+                }
+              ],
+              "modifiers": null
+            },
+            {
+              "name": "Amino Solution",
+              "options": [
+                {
+                  "type": "item",
+                  "quantity": 1,
+                  "minQuality": 0,
+                  "modifiers": null,
+                  "itemName": "Degnous Root"
+                }
+              ],
+              "modifiers": null
+            }
+          ]
+        }
+      ],
+      "productName": "ParaMed Refill",
+      "manufacturer": "Curelife"
+    },
+    {
+      "guid": "711c0cd7-834a-495d-98ac-651a4a5f8129",
+      "tag": "BP_CRAFT_grin_multitool_resource_healing_01",
+      "productEntityClass": "03fc4136-a491-4713-b278-ef7e4333431d",
+      "gear": "fpsgear",
+      "type": "ammo",
+      "subtype": null,
+      "tiers": [
+        {
+          "craftTimeSeconds": 10,
+          "slots": [
+            {
+              "name": "Case",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.01,
+                  "minQuality": 0,
+                  "resourceName": "Recycled Material Composite"
+                }
+              ],
+              "modifiers": null
+            },
+            {
+              "name": "Amino Solution",
+              "options": [
+                {
+                  "type": "item",
+                  "quantity": 1,
+                  "minQuality": 0,
+                  "modifiers": null,
+                  "itemName": "Degnous Root"
+                }
+              ],
+              "modifiers": null
+            }
+          ]
+        }
+      ],
+      "productName": "LifeGuard Refill",
+      "manufacturer": "Greycat Industrial"
+    },
+    {
+      "guid": "a0cdad7c-eb38-4ba9-9c88-f2fe6df749a5",
+      "tag": "BP_CRAFT_grin_tool_resource_salvage_repair_01_filled",
+      "productEntityClass": "100037d0-d9c1-400d-a29a-c2ea3b621753",
+      "gear": "fpsgear",
+      "type": "ammo",
+      "subtype": null,
+      "tiers": [
+        {
+          "craftTimeSeconds": 10,
+          "slots": [
+            {
+              "name": "Canister",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.03,
+                  "minQuality": 0,
+                  "resourceName": "Recycled Material Composite"
+                }
+              ],
+              "modifiers": null
+            }
+          ]
+        }
+      ],
+      "productName": "Cambio SRT Canister",
+      "manufacturer": "Greycat Industrial"
     },
     {
       "guid": "017bb372-2fe2-4615-8bcb-e18020baaa4f",
@@ -112332,6 +112447,357 @@
       "manufacturer": "Greycat Industrial"
     },
     {
+      "guid": "4c972e8d-100e-4439-b799-acef21d2ee21",
+      "tag": "BP_CRAFT_Mining_Gadget_GRIN_OptiMax",
+      "productEntityClass": "1a6b9b13-d3f8-4f32-b7db-146b90aad2da",
+      "gear": "fpsgear",
+      "type": "utility",
+      "subtype": null,
+      "tiers": [
+        {
+          "craftTimeSeconds": 95,
+          "slots": [
+            {
+              "name": "Case",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.1,
+                  "minQuality": 0,
+                  "resourceName": "Recycled Material Composite"
+                }
+              ],
+              "modifiers": null
+            },
+            {
+              "name": "Wiring",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.1,
+                  "minQuality": 0,
+                  "resourceName": "Copper"
+                }
+              ],
+              "modifiers": null
+            }
+          ]
+        }
+      ],
+      "productName": "OptiMax",
+      "manufacturer": "Greycat Industrial"
+    },
+    {
+      "guid": "28ec332c-25e3-44ff-8578-f5e972c699d3",
+      "tag": "BP_CRAFT_Mining_Gadget_GRIN_WaveShift",
+      "productEntityClass": "478ffd41-77dc-4239-a842-9fdf3d2072ac",
+      "gear": "fpsgear",
+      "type": "utility",
+      "subtype": null,
+      "tiers": [
+        {
+          "craftTimeSeconds": 95,
+          "slots": [
+            {
+              "name": "Case",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.1,
+                  "minQuality": 0,
+                  "resourceName": "Recycled Material Composite"
+                }
+              ],
+              "modifiers": null
+            },
+            {
+              "name": "Wiring",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.1,
+                  "minQuality": 0,
+                  "resourceName": "Copper"
+                }
+              ],
+              "modifiers": null
+            }
+          ]
+        }
+      ],
+      "productName": "Waveshift",
+      "manufacturer": "Greycat Industrial"
+    },
+    {
+      "guid": "b9f91297-9981-4a28-aafa-743c313df2a2",
+      "tag": "BP_CRAFT_Mining_Gadget_SHIN_Okunis",
+      "productEntityClass": "715a41ad-b297-44fa-b792-8561687e5220",
+      "gear": "fpsgear",
+      "type": "utility",
+      "subtype": null,
+      "tiers": [
+        {
+          "craftTimeSeconds": 95,
+          "slots": [
+            {
+              "name": "Case",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.1,
+                  "minQuality": 0,
+                  "resourceName": "Recycled Material Composite"
+                }
+              ],
+              "modifiers": null
+            },
+            {
+              "name": "Wiring",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.1,
+                  "minQuality": 0,
+                  "resourceName": "Copper"
+                }
+              ],
+              "modifiers": null
+            }
+          ]
+        }
+      ],
+      "productName": "Okunis",
+      "manufacturer": "Shubin Interstellar"
+    },
+    {
+      "guid": "f5ead9bb-f133-40a1-a325-b8e70845bf45",
+      "tag": "BP_CRAFT_Mining_Gadget_SHIN_Sabir",
+      "productEntityClass": "d539a485-4a68-4426-8678-2cff115e6051",
+      "gear": "fpsgear",
+      "type": "utility",
+      "subtype": null,
+      "tiers": [
+        {
+          "craftTimeSeconds": 95,
+          "slots": [
+            {
+              "name": "Case",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.1,
+                  "minQuality": 0,
+                  "resourceName": "Recycled Material Composite"
+                }
+              ],
+              "modifiers": null
+            },
+            {
+              "name": "Wiring",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.1,
+                  "minQuality": 0,
+                  "resourceName": "Copper"
+                }
+              ],
+              "modifiers": null
+            }
+          ]
+        }
+      ],
+      "productName": "Sabir",
+      "manufacturer": "Shubin Interstellar"
+    },
+    {
+      "guid": "1a970ab3-7455-4313-9005-8b9e8767db9f",
+      "tag": "BP_CRAFT_Mining_Gadget_THCN_BoreMax",
+      "productEntityClass": "06be9c06-120f-46d8-8179-e95ccd1f137a",
+      "gear": "fpsgear",
+      "type": "utility",
+      "subtype": null,
+      "tiers": [
+        {
+          "craftTimeSeconds": 95,
+          "slots": [
+            {
+              "name": "Case",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.1,
+                  "minQuality": 0,
+                  "resourceName": "Recycled Material Composite"
+                }
+              ],
+              "modifiers": null
+            },
+            {
+              "name": "Wiring",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.1,
+                  "minQuality": 0,
+                  "resourceName": "Copper"
+                }
+              ],
+              "modifiers": null
+            }
+          ]
+        }
+      ],
+      "productName": "BoreMax",
+      "manufacturer": "Thermyte Concern"
+    },
+    {
+      "guid": "7237b08e-12b7-4a04-86ef-2fc5646c615d",
+      "tag": "BP_CRAFT_Mining_Gadget_THCN_Stalwart",
+      "productEntityClass": "14398612-495b-498b-90d1-e55a346be810",
+      "gear": "fpsgear",
+      "type": "utility",
+      "subtype": null,
+      "tiers": [
+        {
+          "craftTimeSeconds": 95,
+          "slots": [
+            {
+              "name": "Case",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.1,
+                  "minQuality": 0,
+                  "resourceName": "Recycled Material Composite"
+                }
+              ],
+              "modifiers": null
+            },
+            {
+              "name": "Wiring",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.1,
+                  "minQuality": 0,
+                  "resourceName": "Copper"
+                }
+              ],
+              "modifiers": null
+            }
+          ]
+        }
+      ],
+      "productName": "Stalwart",
+      "manufacturer": "Thermyte Concern"
+    },
+    {
+      "guid": "c59ded24-31b3-4801-9a5e-ecd105088481",
+      "tag": "BP_CRAFT_grin_tractor_01",
+      "productEntityClass": "27adea05-f94d-4439-872d-b043a631c34f",
+      "gear": "fpsgear",
+      "type": "utility",
+      "subtype": null,
+      "tiers": [
+        {
+          "craftTimeSeconds": 165,
+          "slots": [
+            {
+              "name": "Case",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.04,
+                  "minQuality": 0,
+                  "resourceName": "Recycled Material Composite"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.9,
+                  "modifierAtEnd": 1.1,
+                  "propertyName": "Full Strength Dist.",
+                  "propertyKey": "weapon_tractor_fullstrengthdist"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.9,
+                  "modifierAtEnd": 1.1,
+                  "propertyName": "Max. Distance",
+                  "propertyKey": "weapon_tractor_maxdist"
+                }
+              ]
+            },
+            {
+              "name": "Aperture Iris",
+              "options": [
+                {
+                  "type": "item",
+                  "quantity": 3,
+                  "minQuality": 0,
+                  "modifiers": null,
+                  "itemName": "Dolivine"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.8,
+                  "modifierAtEnd": 1.2,
+                  "propertyName": "Max. Volume",
+                  "propertyKey": "weapon_tractor_maxvolume"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.9,
+                  "modifierAtEnd": 1.1,
+                  "propertyName": "Max. Distance",
+                  "propertyKey": "weapon_tractor_maxdist"
+                }
+              ]
+            },
+            {
+              "name": "Focus Zone Plate",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.02,
+                  "minQuality": 0,
+                  "resourceName": "Agricium"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.8,
+                  "modifierAtEnd": 1.2,
+                  "propertyName": "Beam Force",
+                  "propertyKey": "weapon_tractor_force"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.9,
+                  "modifierAtEnd": 1.1,
+                  "propertyName": "Full Strength Dist.",
+                  "propertyKey": "weapon_tractor_fullstrengthdist"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "productName": "MaxLift Tractor Beam",
+      "manufacturer": "Greycat Industrial"
+    },
+    {
       "guid": "b2857c9f-e7ca-4e6f-9071-d352a58383d4",
       "tag": "BP_CRAFT_apar_hmg_ballistic_01",
       "productEntityClass": "e302c7ae-b850-412d-983e-36dbf04f98fe",
@@ -123822,6 +124288,126 @@
         }
       ],
       "productName": "LH86 \"Permafrost\" Pistol",
+      "manufacturer": "Gemini"
+    },
+    {
+      "guid": "d4953a86-fe20-40de-93f9-9517846dfc56",
+      "tag": "BP_CRAFT_gmni_pistol_ballistic_01_cen01",
+      "productEntityClass": "4d8d3254-5f17-46e5-a862-5669c442c6a3",
+      "gear": "fpsgear",
+      "type": "weapons",
+      "subtype": "pistol",
+      "tiers": [
+        {
+          "craftTimeSeconds": 90,
+          "slots": [
+            {
+              "name": "Frame",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.02,
+                  "minQuality": 0,
+                  "resourceName": "Aluminum"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.2,
+                  "modifierAtEnd": 0.8,
+                  "propertyName": "Recoil Smoothness",
+                  "propertyKey": "weapon_recoil_smoothness"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.2,
+                  "modifierAtEnd": 0.8,
+                  "propertyName": "Recoil Handling",
+                  "propertyKey": "weapon_recoil_handling"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.2,
+                  "modifierAtEnd": 0.8,
+                  "propertyName": "Recoil Kick",
+                  "propertyKey": "weapon_recoil_kick"
+                }
+              ]
+            },
+            {
+              "name": "Grip",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.01,
+                  "minQuality": 0,
+                  "resourceName": "Hephaestanite"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.2,
+                  "modifierAtEnd": 0.8,
+                  "propertyName": "Recoil Smoothness",
+                  "propertyKey": "weapon_recoil_smoothness"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.2,
+                  "modifierAtEnd": 0.8,
+                  "propertyName": "Recoil Handling",
+                  "propertyKey": "weapon_recoil_handling"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.2,
+                  "modifierAtEnd": 0.8,
+                  "propertyName": "Recoil Kick",
+                  "propertyKey": "weapon_recoil_kick"
+                }
+              ]
+            },
+            {
+              "name": "Barrel",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.01,
+                  "minQuality": 0,
+                  "resourceName": "Iron"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.925,
+                  "modifierAtEnd": 1.075,
+                  "propertyName": "Impact Force",
+                  "propertyKey": "weapon_damage"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.88,
+                  "modifierAtEnd": 1.12,
+                  "propertyName": "Fire Rate",
+                  "propertyKey": "weapon_firerate"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "productName": "LH86 \"Voyager\" Pistol",
       "manufacturer": "Gemini"
     },
     {

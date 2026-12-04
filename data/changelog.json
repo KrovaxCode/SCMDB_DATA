@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.0.87",
+    "date": "2026-12-04T00:00:00Z",
+    "changes": [
+      {
+        "type": "data",
+        "text": "🧪 New PTU build — 5.0.0-ptu.13340069 → 5.0.0-ptu.13350365. Eleven Nyx mission board rewards that showed up as \"Unknown Item\" now name a real blueprint, and Multi-Location Demolition Run and Return Stolen Goods to Owner can also reward the LH86 \"Voyager\" pistol. The new blueprints are mostly gadgets and multi-tool attachments, such as the MaxLift tractor beam, OptiMax, BoreMax, Okunis, Sabir, Stalwart and Waveshift, plus ParaMed, LifeGuard and Cambio SRT refills. They show up under a new 🔧 Utility filter in the Fabricator, and most of them are crafted from a new material, Recycled Material Composite. Retake Platforms From Nine Tails now seems to be a one-time mission, and the Headhunters Cargo Retrieval run now uses 8 SCU boxes instead of 32 SCU."
+      }
+    ]
+  },
+  {
     "version": "1.0.86",
     "date": "2026-12-03T00:00:00Z",
     "changes": [

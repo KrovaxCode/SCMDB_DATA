@@ -1,13 +1,13 @@
 {
-  "version": "5.0.0-ptu.13340069",
+  "version": "5.0.0-ptu.13350365",
   "meta": {
-    "totalItems": 1692,
-    "weapons": 292,
+    "totalItems": 1703,
+    "weapons": 294,
     "armor": 938,
     "shipcomponents": 380,
-    "unknown": 82,
+    "unknown": 91,
     "unresolved": 1,
-    "withLootSources": 296
+    "withLootSources": 298
   },
   "damageResistancePools": [
     {
@@ -2647,6 +2647,25 @@
           "decayStart": 0.13,
           "minDecay": 2.0,
           "maxDecay": 2.0
+        }
+      }
+    ],
+    [
+      {
+        "name": "Detach",
+        "fireRate": null,
+        "heatPerShot": null,
+        "wearPerShot": null,
+        "type": "tractorbeam",
+        "recoil": {
+          "yawMaxDeg": 0.0,
+          "pitchMaxDeg": 0.0,
+          "rollMaxDeg": 0.0,
+          "maxFireTime": 0.0,
+          "smoothTime": 0.0,
+          "decayStart": 0.0,
+          "minDecay": 0.0,
+          "maxDecay": 0.0
         }
       }
     ],
@@ -7726,6 +7745,10 @@
       "name": "Chimera Communications",
       "guid": "8af71a8a-7da0-4e31-afc7-648fc916e387"
     },
+    "CUR": {
+      "name": "Curelife",
+      "guid": "dd55bc19-5212-4365-bbc8-73474f0257ed"
+    },
     "ESPR": {
       "name": "Esperia",
       "guid": "4ecc1a24-d228-4dd5-8857-21ba6145a1d3"
@@ -11504,6 +11527,29 @@
       "magazineIndex": 35
     },
     {
+      "entityClass": "4d8d3254-5f17-46e5-a862-5669c442c6a3",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Small",
+      "size": 1,
+      "grade": 1,
+      "tags": "pistol",
+      "manufacturer": "Gemini",
+      "manufacturerCode": "GEM",
+      "componentClass": "Ballistic",
+      "mass": 1.0,
+      "combatRange": {
+        "ideal": 10.0,
+        "max": 25.0,
+        "category": "Medium"
+      },
+      "name": "LH86 \"Voyager\" Pistol",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 44,
+      "ammoIndex": 62,
+      "magazineIndex": 35
+    },
+    {
       "entityClass": "0cced6b1-acfd-4c55-96cc-d0503638b9ad",
       "itemType": "weapon",
       "attachType": "WeaponGun",
@@ -11947,6 +11993,29 @@
       "magazineIndex": 36
     },
     {
+      "entityClass": "27adea05-f94d-4439-872d-b043a631c34f",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Gadget",
+      "size": 2,
+      "grade": 1,
+      "tags": "stocked grin_tractor_01",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerCode": "GRIN",
+      "componentClass": "Gadget",
+      "mass": 3.75,
+      "combatRange": {
+        "ideal": 30.0,
+        "max": 50.0,
+        "category": "Medium"
+      },
+      "name": "MaxLift Tractor Beam",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 50,
+      "ammoIndex": 56,
+      "magazineIndex": 14
+    },
+    {
       "entityClass": "9dadec2c-f0a1-4daf-96cf-db0ca1e148af",
       "itemType": "weapon",
       "attachType": "WeaponPersonal",
@@ -11965,7 +12034,7 @@
       },
       "name": "Model-K2 \"Dark Gray\" Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 50,
+      "fireModesIndex": 51,
       "ammoIndex": 75,
       "magazineIndex": 37
     },
@@ -11988,7 +12057,7 @@
       },
       "name": "Model-K2 \"Dark Matter\" Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 50,
+      "fireModesIndex": 51,
       "ammoIndex": 75,
       "magazineIndex": 37
     },
@@ -12011,7 +12080,7 @@
       },
       "name": "Model-K2 \"Metallic Gray\" Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 50,
+      "fireModesIndex": 51,
       "ammoIndex": 75,
       "magazineIndex": 37
     },
@@ -12034,7 +12103,7 @@
       },
       "name": "Model-K2 \"Red and Black\" Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 50,
+      "fireModesIndex": 51,
       "ammoIndex": 75,
       "magazineIndex": 37
     },
@@ -12057,7 +12126,7 @@
       },
       "name": "Model-K2 Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 50,
+      "fireModesIndex": 51,
       "ammoIndex": 75,
       "magazineIndex": 37
     },
@@ -12079,7 +12148,7 @@
       },
       "name": "NDB-26 Repeater",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 51,
+      "fireModesIndex": 52,
       "ammoIndex": 76,
       "magazineIndex": 7,
       "knownIssue": {
@@ -12107,7 +12176,7 @@
       },
       "name": "NDB-28 Repeater",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 51,
+      "fireModesIndex": 52,
       "ammoIndex": 77,
       "magazineIndex": 7,
       "knownIssue": {
@@ -12135,7 +12204,7 @@
       },
       "name": "NDB-30 Repeater",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 51,
+      "fireModesIndex": 52,
       "ammoIndex": 78,
       "magazineIndex": 7,
       "knownIssue": {
@@ -12163,7 +12232,7 @@
       },
       "name": "NN-13 Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 52,
+      "fireModesIndex": 53,
       "ammoIndex": 79,
       "magazineIndex": 7,
       "knownIssue": {
@@ -12191,7 +12260,7 @@
       },
       "name": "NN-14 Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 52,
+      "fireModesIndex": 53,
       "ammoIndex": 80,
       "magazineIndex": 7,
       "knownIssue": {
@@ -12219,7 +12288,7 @@
       },
       "name": "NN-15 Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 52,
+      "fireModesIndex": 53,
       "ammoIndex": 81,
       "magazineIndex": 7,
       "knownIssue": {
@@ -12247,7 +12316,7 @@
       },
       "name": "Novian \"Ghostmaker\" Crossbow",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 53,
+      "fireModesIndex": 54,
       "ammoIndex": 82,
       "magazineIndex": 38
     },
@@ -12269,7 +12338,7 @@
       },
       "name": "Novian \"Nighthunter\" Crossbow",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 53,
+      "fireModesIndex": 54,
       "ammoIndex": 82,
       "magazineIndex": 38
     },
@@ -12291,7 +12360,7 @@
       },
       "name": "Novian \"Wildshot\" Crossbow",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 53,
+      "fireModesIndex": 54,
       "ammoIndex": 82,
       "magazineIndex": 38
     },
@@ -12313,7 +12382,7 @@
       },
       "name": "Novian Crossbow",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 53,
+      "fireModesIndex": 54,
       "ammoIndex": 82,
       "magazineIndex": 38
     },
@@ -12335,7 +12404,7 @@
       },
       "name": "Omnisky III Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 54,
+      "fireModesIndex": 55,
       "ammoIndex": 83,
       "magazineIndex": 7
     },
@@ -12357,7 +12426,7 @@
       },
       "name": "Omnisky IX Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 55,
+      "fireModesIndex": 56,
       "ammoIndex": 84,
       "magazineIndex": 7
     },
@@ -12379,7 +12448,7 @@
       },
       "name": "Omnisky VI Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 55,
+      "fireModesIndex": 56,
       "ammoIndex": 85,
       "magazineIndex": 7
     },
@@ -12401,7 +12470,7 @@
       },
       "name": "Omnisky XII Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 55,
+      "fireModesIndex": 56,
       "ammoIndex": 86,
       "magazineIndex": 7
     },
@@ -12423,7 +12492,7 @@
       },
       "name": "Omnisky XV Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 55,
+      "fireModesIndex": 56,
       "ammoIndex": 87,
       "magazineIndex": 7
     },
@@ -12445,7 +12514,7 @@
       },
       "name": "Omnisky XVIII Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 55,
+      "fireModesIndex": 56,
       "ammoIndex": 88,
       "magazineIndex": 7
     },
@@ -12468,7 +12537,7 @@
       },
       "name": "P4-AR \"Blacklist\" Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 56,
+      "fireModesIndex": 57,
       "ammoIndex": 89,
       "magazineIndex": 15
     },
@@ -12491,7 +12560,7 @@
       },
       "name": "P4-AR \"Desert Shadow\" Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 56,
+      "fireModesIndex": 57,
       "ammoIndex": 89,
       "magazineIndex": 15
     },
@@ -12514,7 +12583,7 @@
       },
       "name": "P4-AR \"Nightstalker\" Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 56,
+      "fireModesIndex": 57,
       "ammoIndex": 89,
       "magazineIndex": 15
     },
@@ -12537,7 +12606,7 @@
       },
       "name": "P4-AR \"SecondWind\" Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 56,
+      "fireModesIndex": 57,
       "ammoIndex": 89,
       "magazineIndex": 15
     },
@@ -12560,7 +12629,7 @@
       },
       "name": "P4-AR \"Warhawk\" Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 56,
+      "fireModesIndex": 57,
       "ammoIndex": 89,
       "magazineIndex": 15
     },
@@ -12583,7 +12652,7 @@
       },
       "name": "P4-AR Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 56,
+      "fireModesIndex": 57,
       "ammoIndex": 89,
       "magazineIndex": 15
     },
@@ -12606,7 +12675,7 @@
       },
       "name": "P6-LR \"Archangel\" Sniper Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 57,
+      "fireModesIndex": 58,
       "ammoIndex": 90,
       "magazineIndex": 10
     },
@@ -12629,7 +12698,7 @@
       },
       "name": "P6-LR \"Blacklist\" Sniper Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 57,
+      "fireModesIndex": 58,
       "ammoIndex": 90,
       "magazineIndex": 10
     },
@@ -12652,7 +12721,7 @@
       },
       "name": "P6-LR \"Rime\" Sniper Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 57,
+      "fireModesIndex": 58,
       "ammoIndex": 90,
       "magazineIndex": 10
     },
@@ -12675,7 +12744,7 @@
       },
       "name": "P6-LR Sniper Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 57,
+      "fireModesIndex": 58,
       "ammoIndex": 90,
       "magazineIndex": 10
     },
@@ -12698,7 +12767,7 @@
       },
       "name": "P8-AR Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 58,
+      "fireModesIndex": 59,
       "ammoIndex": 91,
       "magazineIndex": 3
     },
@@ -12721,7 +12790,7 @@
       },
       "name": "P8-SC \"Boneyard\" SMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 59,
+      "fireModesIndex": 60,
       "ammoIndex": 92,
       "magazineIndex": 30
     },
@@ -12744,7 +12813,7 @@
       },
       "name": "P8-SC \"Desert Shadow\" SMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 59,
+      "fireModesIndex": 60,
       "ammoIndex": 92,
       "magazineIndex": 30
     },
@@ -12767,7 +12836,7 @@
       },
       "name": "P8-SC \"Stormfall\" SMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 59,
+      "fireModesIndex": 60,
       "ammoIndex": 92,
       "magazineIndex": 30
     },
@@ -12790,7 +12859,7 @@
       },
       "name": "P8-SC SMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 59,
+      "fireModesIndex": 60,
       "ammoIndex": 92,
       "magazineIndex": 30
     },
@@ -12813,7 +12882,7 @@
       },
       "name": "P8-SC \"Executive Edition\" SMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 59,
+      "fireModesIndex": 60,
       "ammoIndex": 92,
       "magazineIndex": 30
     },
@@ -12836,7 +12905,7 @@
       },
       "name": "P8-SC \"Midnight\" SMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 59,
+      "fireModesIndex": 60,
       "ammoIndex": 92,
       "magazineIndex": 30
     },
@@ -12859,7 +12928,7 @@
       },
       "name": "P8-SC \"Nightstalker\" SMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 59,
+      "fireModesIndex": 60,
       "ammoIndex": 92,
       "magazineIndex": 30
     },
@@ -12882,7 +12951,7 @@
       },
       "name": "P8-SC \"Warhawk\" SMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 59,
+      "fireModesIndex": 60,
       "ammoIndex": 92,
       "magazineIndex": 30
     },
@@ -12905,7 +12974,7 @@
       },
       "name": "Parallax \"Sanguine\" Energy Assault Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 60,
+      "fireModesIndex": 61,
       "ammoIndex": 93,
       "magazineIndex": 39
     },
@@ -12928,7 +12997,7 @@
       },
       "name": "Parallax \"Shock Trooper\" Energy Assault Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 60,
+      "fireModesIndex": 61,
       "ammoIndex": 93,
       "magazineIndex": 39
     },
@@ -12951,7 +13020,7 @@
       },
       "name": "Parallax \"Sunstone\" Energy Assault Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 60,
+      "fireModesIndex": 61,
       "ammoIndex": 93,
       "magazineIndex": 39
     },
@@ -12974,7 +13043,7 @@
       },
       "name": "Parallax Energy Assault Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 60,
+      "fireModesIndex": 61,
       "ammoIndex": 93,
       "magazineIndex": 39
     },
@@ -12996,7 +13065,7 @@
       },
       "name": "Predator Scattergun",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 61,
+      "fireModesIndex": 62,
       "ammoIndex": 94,
       "magazineIndex": 40
     },
@@ -13019,7 +13088,7 @@
       },
       "name": "Prism \"Bonedust\" Laser Shotgun",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 62,
+      "fireModesIndex": 63,
       "ammoIndex": 95,
       "magazineIndex": 41
     },
@@ -13042,7 +13111,7 @@
       },
       "name": "Prism \"Deep Sea\" Laser Shotgun",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 62,
+      "fireModesIndex": 63,
       "ammoIndex": 95,
       "magazineIndex": 41
     },
@@ -13065,7 +13134,7 @@
       },
       "name": "Prism \"Firesteel\" Laser Shotgun",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 62,
+      "fireModesIndex": 63,
       "ammoIndex": 95,
       "magazineIndex": 41
     },
@@ -13088,7 +13157,7 @@
       },
       "name": "Prism Laser Shotgun",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 62,
+      "fireModesIndex": 63,
       "ammoIndex": 95,
       "magazineIndex": 41
     },
@@ -13111,7 +13180,7 @@
       },
       "name": "Pulse \"Blacklist\" Pistol",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 63,
+      "fireModesIndex": 64,
       "ammoIndex": 96,
       "magazineIndex": 18
     },
@@ -13134,7 +13203,7 @@
       },
       "name": "Pulse \"Rouge\" Pistol",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 63,
+      "fireModesIndex": 64,
       "ammoIndex": 96,
       "magazineIndex": 18
     },
@@ -13157,7 +13226,7 @@
       },
       "name": "Pulse Laser Pistol",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 63,
+      "fireModesIndex": 64,
       "ammoIndex": 96,
       "magazineIndex": 18
     },
@@ -13180,7 +13249,7 @@
       },
       "name": "Pulverizer LMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 64,
+      "fireModesIndex": 65,
       "ammoIndex": 97,
       "magazineIndex": 42
     },
@@ -13202,7 +13271,7 @@
       },
       "name": "PyroBurst Scattergun",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 65,
+      "fireModesIndex": 66,
       "ammoIndex": 98,
       "magazineIndex": 7
     },
@@ -13224,7 +13293,7 @@
       },
       "name": "Quarreler Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 55,
+      "fireModesIndex": 56,
       "ammoIndex": 84,
       "magazineIndex": 7
     },
@@ -13247,7 +13316,7 @@
       },
       "name": "Quartz \"Black Op\" Energy SMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 66,
+      "fireModesIndex": 67,
       "ammoIndex": 99,
       "magazineIndex": 30
     },
@@ -13270,7 +13339,7 @@
       },
       "name": "Quartz \"Deadfall\" Energy SMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 66,
+      "fireModesIndex": 67,
       "ammoIndex": 99,
       "magazineIndex": 30
     },
@@ -13293,7 +13362,7 @@
       },
       "name": "Quartz \"Lumen\" Energy SMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 66,
+      "fireModesIndex": 67,
       "ammoIndex": 99,
       "magazineIndex": 30
     },
@@ -13316,7 +13385,7 @@
       },
       "name": "Quartz Energy SMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 66,
+      "fireModesIndex": 67,
       "ammoIndex": 99,
       "magazineIndex": 30
     },
@@ -13339,7 +13408,7 @@
       },
       "name": "R97 \"Kismet\" Shotgun",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 67,
+      "fireModesIndex": 68,
       "ammoIndex": 100,
       "magazineIndex": 43
     },
@@ -13362,7 +13431,7 @@
       },
       "name": "R97 \"Righteous\" Shotgun",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 67,
+      "fireModesIndex": 68,
       "ammoIndex": 100,
       "magazineIndex": 43
     },
@@ -13385,7 +13454,7 @@
       },
       "name": "R97 \"Scorched\" Shotgun",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 67,
+      "fireModesIndex": 68,
       "ammoIndex": 100,
       "magazineIndex": 43
     },
@@ -13408,7 +13477,7 @@
       },
       "name": "R97 Shotgun",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 67,
+      "fireModesIndex": 68,
       "ammoIndex": 100,
       "magazineIndex": 43
     },
@@ -13431,7 +13500,7 @@
       },
       "name": "Ravager-212 \"Outcast\" Twin Shotgun",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 68,
+      "fireModesIndex": 69,
       "ammoIndex": 101,
       "magazineIndex": 9
     },
@@ -13454,7 +13523,7 @@
       },
       "name": "Ravager-212 Twin Shotgun",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 68,
+      "fireModesIndex": 69,
       "ammoIndex": 101,
       "magazineIndex": 9
     },
@@ -13498,7 +13567,7 @@
       },
       "name": "Revenant Gatling",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 69,
+      "fireModesIndex": 70,
       "ammoIndex": 103,
       "magazineIndex": 44
     },
@@ -13521,7 +13590,7 @@
       },
       "name": "Ripper \"Sunblock\" SMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 70,
+      "fireModesIndex": 71,
       "ammoIndex": 66,
       "magazineIndex": 18
     },
@@ -13544,7 +13613,7 @@
       },
       "name": "S-38 \"Scorched\" Pistol",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 71,
+      "fireModesIndex": 72,
       "ammoIndex": 104,
       "magazineIndex": 41
     },
@@ -13567,7 +13636,7 @@
       },
       "name": "S-38 \"SecondWind\" Pistol",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 71,
+      "fireModesIndex": 72,
       "ammoIndex": 104,
       "magazineIndex": 41
     },
@@ -13590,7 +13659,7 @@
       },
       "name": "S-38 Pistol",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 71,
+      "fireModesIndex": 72,
       "ammoIndex": 104,
       "magazineIndex": 41
     },
@@ -13613,7 +13682,7 @@
       },
       "name": "S71 \"Bullseye\" Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 72,
+      "fireModesIndex": 73,
       "ammoIndex": 105,
       "magazineIndex": 8
     },
@@ -13636,7 +13705,7 @@
       },
       "name": "S71 \"Justified\" Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 72,
+      "fireModesIndex": 73,
       "ammoIndex": 105,
       "magazineIndex": 8
     },
@@ -13659,7 +13728,7 @@
       },
       "name": "S71 \"Purgatory Camo\" Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 72,
+      "fireModesIndex": 73,
       "ammoIndex": 105,
       "magazineIndex": 8
     },
@@ -13682,7 +13751,7 @@
       },
       "name": "S71 Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 72,
+      "fireModesIndex": 73,
       "ammoIndex": 105,
       "magazineIndex": 8
     },
@@ -13704,7 +13773,7 @@
       },
       "name": "SW16BR1 “Buzzsaw” Repeater",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 73,
+      "fireModesIndex": 74,
       "ammoIndex": 106,
       "magazineIndex": 45
     },
@@ -13748,7 +13817,7 @@
       },
       "name": "SW16BR3 “Shredder” Repeater",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 74,
+      "fireModesIndex": 75,
       "ammoIndex": 108,
       "magazineIndex": 46
     },
@@ -13771,7 +13840,7 @@
       },
       "name": "Salvo Esteban Frag Pistol",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 75,
+      "fireModesIndex": 76,
       "ammoIndex": 109,
       "magazineIndex": 10
     },
@@ -13794,7 +13863,7 @@
       },
       "name": "Salvo Frag Pistol",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 75,
+      "fireModesIndex": 76,
       "ammoIndex": 109,
       "magazineIndex": 10
     },
@@ -13817,7 +13886,7 @@
       },
       "name": "Scalpel \"Permafrost\" Sniper Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 76,
+      "fireModesIndex": 77,
       "ammoIndex": 110,
       "magazineIndex": 11
     },
@@ -13840,7 +13909,7 @@
       },
       "name": "Scalpel Sniper Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 76,
+      "fireModesIndex": 77,
       "ammoIndex": 110,
       "magazineIndex": 11
     },
@@ -13862,7 +13931,7 @@
       },
       "name": "Scorpion GT-215 Gatling",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 77,
+      "fireModesIndex": 78,
       "ammoIndex": 111,
       "magazineIndex": 47
     },
@@ -13884,7 +13953,7 @@
       },
       "name": "Singe Cannon (S1)",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 78,
+      "fireModesIndex": 79,
       "ammoIndex": 112,
       "magazineIndex": 7
     },
@@ -13906,7 +13975,7 @@
       },
       "name": "Singe Cannon (S2)",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 79,
+      "fireModesIndex": 80,
       "ammoIndex": 113,
       "magazineIndex": 7
     },
@@ -13928,7 +13997,7 @@
       },
       "name": "Singe Cannon (S3)",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 80,
+      "fireModesIndex": 81,
       "ammoIndex": 114,
       "magazineIndex": 7
     },
@@ -13951,7 +14020,7 @@
       },
       "name": "Skarnov \"Raider Camo\" Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 81,
+      "fireModesIndex": 82,
       "ammoIndex": 115,
       "magazineIndex": 8
     },
@@ -13973,7 +14042,7 @@
       },
       "name": "Sledge I Mass Driver Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 82,
+      "fireModesIndex": 83,
       "ammoIndex": 116,
       "magazineIndex": 48
     },
@@ -13995,7 +14064,7 @@
       },
       "name": "Sledge II Mass Driver Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 83,
+      "fireModesIndex": 84,
       "ammoIndex": 117,
       "magazineIndex": 48
     },
@@ -14017,7 +14086,7 @@
       },
       "name": "Sledge III Mass Driver Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 84,
+      "fireModesIndex": 85,
       "ammoIndex": 118,
       "magazineIndex": 49
     },
@@ -14039,7 +14108,7 @@
       },
       "name": "Strife Mass Driver Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 85,
+      "fireModesIndex": 86,
       "ammoIndex": 117,
       "magazineIndex": 50
     },
@@ -14061,7 +14130,7 @@
       },
       "name": "Suckerpunch Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 86,
+      "fireModesIndex": 87,
       "ammoIndex": 119,
       "magazineIndex": 7
     },
@@ -14083,7 +14152,7 @@
       },
       "name": "Suckerpunch-L Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 86,
+      "fireModesIndex": 87,
       "ammoIndex": 120,
       "magazineIndex": 7
     },
@@ -14105,7 +14174,7 @@
       },
       "name": "Suckerpunch-XL Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 86,
+      "fireModesIndex": 87,
       "ammoIndex": 121,
       "magazineIndex": 7
     },
@@ -14127,7 +14196,7 @@
       },
       "name": "Tarantula GT-870 Mark 1 Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 87,
+      "fireModesIndex": 88,
       "ammoIndex": 122,
       "magazineIndex": 51
     },
@@ -14149,7 +14218,7 @@
       },
       "name": "Tarantula GT-870 Mark 2 Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 87,
+      "fireModesIndex": 88,
       "ammoIndex": 123,
       "magazineIndex": 16
     },
@@ -14171,7 +14240,7 @@
       },
       "name": "Tarantula GT-870 Mark 3 Cannon",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 87,
+      "fireModesIndex": 88,
       "ammoIndex": 124,
       "magazineIndex": 52
     },
@@ -14193,7 +14262,7 @@
       },
       "name": "Thlilye Laser Gatling",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 88,
+      "fireModesIndex": 89,
       "ammoIndex": 125,
       "magazineIndex": 7
     },
@@ -14215,7 +14284,7 @@
       },
       "name": "Tigerstrike T-19P",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 89,
+      "fireModesIndex": 90,
       "ammoIndex": 126,
       "magazineIndex": 53
     },
@@ -14260,7 +14329,7 @@
       },
       "name": "Vendetta \"Snow Camo\" HMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 90,
+      "fireModesIndex": 91,
       "ammoIndex": 128,
       "magazineIndex": 55
     },
@@ -14283,7 +14352,7 @@
       },
       "name": "Vendetta HMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 90,
+      "fireModesIndex": 91,
       "ammoIndex": 128,
       "magazineIndex": 55
     },
@@ -14306,7 +14375,7 @@
       },
       "name": "Verdict \"Barricade\" LMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 91,
+      "fireModesIndex": 92,
       "ammoIndex": 129,
       "magazineIndex": 28
     },
@@ -14329,7 +14398,7 @@
       },
       "name": "Verdict \"Memoir\" LMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 91,
+      "fireModesIndex": 92,
       "ammoIndex": 129,
       "magazineIndex": 28
     },
@@ -14352,7 +14421,7 @@
       },
       "name": "Verdict \"Rancor\" LMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 91,
+      "fireModesIndex": 92,
       "ammoIndex": 129,
       "magazineIndex": 28
     },
@@ -14375,7 +14444,7 @@
       },
       "name": "Verdict LMG",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 91,
+      "fireModesIndex": 92,
       "ammoIndex": 129,
       "magazineIndex": 28
     },
@@ -14397,7 +14466,7 @@
       },
       "name": "YellowJacket GT-210 Gatling",
       "cgItemType": "WeaponGun",
-      "fireModesIndex": 92,
+      "fireModesIndex": 93,
       "ammoIndex": 130,
       "magazineIndex": 56
     },
@@ -14420,7 +14489,7 @@
       },
       "name": "Yubarev \"Igniter\" Pistol",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 93,
+      "fireModesIndex": 94,
       "ammoIndex": 131,
       "magazineIndex": 57
     },
@@ -14443,7 +14512,7 @@
       },
       "name": "Yubarev \"Mirage\" Pistol",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 93,
+      "fireModesIndex": 94,
       "ammoIndex": 131,
       "magazineIndex": 57
     },
@@ -14466,7 +14535,7 @@
       },
       "name": "Yubarev \"Venom\" Pistol",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 93,
+      "fireModesIndex": 94,
       "ammoIndex": 131,
       "magazineIndex": 57
     },
@@ -14489,7 +14558,7 @@
       },
       "name": "Yubarev Pistol",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 93,
+      "fireModesIndex": 94,
       "ammoIndex": 131,
       "magazineIndex": 57
     },
@@ -14512,7 +14581,7 @@
       },
       "name": "Zenith \"Darkwave\" Laser Sniper Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 94,
+      "fireModesIndex": 95,
       "ammoIndex": 132,
       "magazineIndex": 58
     },
@@ -14535,7 +14604,7 @@
       },
       "name": "Zenith \"Landslide\" Laser Sniper Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 94,
+      "fireModesIndex": 95,
       "ammoIndex": 132,
       "magazineIndex": 58
     },
@@ -14558,7 +14627,7 @@
       },
       "name": "Zenith \"Snow Camo\" Laser Sniper Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 94,
+      "fireModesIndex": 95,
       "ammoIndex": 132,
       "magazineIndex": 58
     },
@@ -14581,7 +14650,7 @@
       },
       "name": "Zenith \"Thunderstrike\" Laser Sniper Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 94,
+      "fireModesIndex": 95,
       "ammoIndex": 132,
       "magazineIndex": 58
     },
@@ -14604,7 +14673,7 @@
       },
       "name": "Zenith Laser Sniper Rifle",
       "cgItemType": "WeaponPersonal",
-      "fireModesIndex": 94,
+      "fireModesIndex": 95,
       "ammoIndex": 132,
       "magazineIndex": 58
     },
@@ -39091,6 +39160,20 @@
       "cgItemType": "QuantumDrive"
     },
     {
+      "entityClass": "06be9c06-120f-46d8-8179-e95ccd1f137a",
+      "itemType": "unknown",
+      "attachType": "Gadget",
+      "attachSubType": "Gadget",
+      "size": 2,
+      "grade": 1,
+      "tags": "mining_gadget THCN BoreMax",
+      "manufacturer": "Thermyte Concern",
+      "manufacturerCode": "THCN",
+      "mass": 10.0,
+      "name": "BoreMax",
+      "cgItemType": "Gadget"
+    },
+    {
       "entityClass": "62f0d8cc-ed06-47d6-9522-bd3950faa19d",
       "itemType": "shipcomponent",
       "attachType": "Cooler",
@@ -39360,6 +39443,20 @@
       "manufacturerCode": "GEM",
       "mass": 1.1,
       "name": "C54 SMG Magazine (50 cap)",
+      "cgItemType": "WeaponAttachment"
+    },
+    {
+      "entityClass": "100037d0-d9c1-400d-a29a-c2ea3b621753",
+      "itemType": "unknown",
+      "attachType": "WeaponAttachment",
+      "attachSubType": "Magazine",
+      "size": 1,
+      "grade": 1,
+      "tags": "grin_tool_salvage_01_canister",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerCode": "GRIN",
+      "mass": 0.75,
+      "name": "Cambio SRT Canister",
       "cgItemType": "WeaponAttachment"
     },
     {
@@ -44093,6 +44190,20 @@
       "cgItemType": "Radar"
     },
     {
+      "entityClass": "03fc4136-a491-4713-b278-ef7e4333431d",
+      "itemType": "unknown",
+      "attachType": "WeaponAttachment",
+      "attachSubType": "Magazine",
+      "size": 1,
+      "grade": 1,
+      "tags": "grin_multitool_01 multitool_resource",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerCode": "GRIN",
+      "mass": 0.25,
+      "name": "LifeGuard Refill",
+      "cgItemType": "WeaponAttachment"
+    },
+    {
       "entityClass": "a117d541-aa61-49fd-ae53-469b0fdf7ccd",
       "itemType": "shipcomponent",
       "attachType": "PowerPlant",
@@ -44982,6 +45093,20 @@
       "cgItemType": "QuantumDrive"
     },
     {
+      "entityClass": "715a41ad-b297-44fa-b792-8561687e5220",
+      "itemType": "unknown",
+      "attachType": "Gadget",
+      "attachSubType": "Gadget",
+      "size": 2,
+      "grade": 1,
+      "tags": "mining_gadget SHIN Okunis",
+      "manufacturer": "Shubin Interstellar",
+      "manufacturerCode": "SHIN",
+      "mass": 10.0,
+      "name": "Okunis",
+      "cgItemType": "Gadget"
+    },
+    {
       "entityClass": "1ba4ebda-fa61-45e7-928f-a543161c9276",
       "itemType": "unknown",
       "attachType": "WeaponAttachment",
@@ -44994,6 +45119,20 @@
       "mass": 0.1,
       "name": "Omarof (16x Telescopic)",
       "cgItemType": "WeaponAttachment"
+    },
+    {
+      "entityClass": "1a6b9b13-d3f8-4f32-b7db-146b90aad2da",
+      "itemType": "unknown",
+      "attachType": "Gadget",
+      "attachSubType": "Gadget",
+      "size": 2,
+      "grade": 1,
+      "tags": "mining_gadget GRIN OptiMax",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerCode": "GRIN",
+      "mass": 10.0,
+      "name": "OptiMax",
+      "cgItemType": "Gadget"
     },
     {
       "entityClass": "13880fbe-7295-4f55-886d-251ad01e2677",
@@ -45252,6 +45391,20 @@
       },
       "name": "Palisade",
       "cgItemType": "Shield"
+    },
+    {
+      "entityClass": "f10cba0e-bb94-4438-a628-5128913bb995",
+      "itemType": "unknown",
+      "attachType": "WeaponAttachment",
+      "attachSubType": "Magazine",
+      "size": 1,
+      "grade": 1,
+      "tags": "crlf_medgun_01",
+      "manufacturer": "Curelife",
+      "manufacturerCode": "CUR",
+      "mass": 0.75,
+      "name": "ParaMed Refill",
+      "cgItemType": "WeaponAttachment"
     },
     {
       "entityClass": "3efb1be1-8935-4124-8bf0-aec410297785",
@@ -46512,6 +46665,20 @@
       "cgItemType": "Shield"
     },
     {
+      "entityClass": "d539a485-4a68-4426-8678-2cff115e6051",
+      "itemType": "unknown",
+      "attachType": "Gadget",
+      "attachSubType": "Gadget",
+      "size": 2,
+      "grade": 1,
+      "tags": "mining_gadget SHIN Sabir",
+      "manufacturer": "Shubin Interstellar",
+      "manufacturerCode": "SHIN",
+      "mass": 10.0,
+      "name": "Sabir",
+      "cgItemType": "Gadget"
+    },
+    {
       "entityClass": "aa9edf82-8a45-4088-b5de-14c646252f79",
       "itemType": "unknown",
       "attachType": "WeaponAttachment",
@@ -47522,6 +47689,20 @@
       "maxAimAssistRange": 1540.0,
       "name": "Spyglass",
       "cgItemType": "Radar"
+    },
+    {
+      "entityClass": "14398612-495b-498b-90d1-e55a346be810",
+      "itemType": "unknown",
+      "attachType": "Gadget",
+      "attachSubType": "Gadget",
+      "size": 2,
+      "grade": 1,
+      "tags": "mining_gadget THCN Stalwart",
+      "manufacturer": "Thermyte Concern",
+      "manufacturerCode": "THCN",
+      "mass": 10.0,
+      "name": "Stalwart",
+      "cgItemType": "Gadget"
     },
     {
       "entityClass": "1bb6ee6d-3930-4c03-b6c6-38aad3a4703b",
@@ -49655,6 +49836,20 @@
       },
       "name": "Ward",
       "cgItemType": "Shield"
+    },
+    {
+      "entityClass": "478ffd41-77dc-4239-a842-9fdf3d2072ac",
+      "itemType": "unknown",
+      "attachType": "Gadget",
+      "attachSubType": "Gadget",
+      "size": 2,
+      "grade": 1,
+      "tags": "mining_gadget GRIN WaveShift",
+      "manufacturer": "Greycat Industrial",
+      "manufacturerCode": "GRIN",
+      "mass": 10.0,
+      "name": "Waveshift",
+      "cgItemType": "Gadget"
     },
     {
       "entityClass": "f942fa3b-d450-4c4d-a797-49f1a4685d16",

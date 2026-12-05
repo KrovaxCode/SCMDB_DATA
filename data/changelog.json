@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.0.88",
+    "date": "2026-12-05T00:00:00Z",
+    "changes": [
+      {
+        "type": "data",
+        "text": "🧪 New PTU build — 5.0.0-ptu.13350365 → 5.0.0-ptu.13359551. The rank ladders got a lot shorter: faction standing now seems to reach Elite Contractor at 21,150 XP instead of 95,250, Hauling reaches Master at 16,600 instead of 237,750, and the Bounty Hunters Guild reaches Guild Steward at 128,550 instead of 480,000. The guild ranks move a bit closer together as well. Rank requirements and lockouts on the missions follow the new steps. The reputation missions pay seems to have been rebalanced too: on about 210 missions it changed, mostly upwards (often doubled), on some it was halved. Need A Few Batteries Hooked Up to Relays now also rewards the Verdict LMG blueprints."
+      }
+    ]
+  },
+  {
     "version": "1.0.87",
     "date": "2026-12-04T00:00:00Z",
     "changes": [

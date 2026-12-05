@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-04T08:08:42Z",
+  "generated_at": "2026-12-05T17:32:16Z",
   "channels": {
     "live": {
       "version": "4.10.3-live.13220821",
@@ -16,16 +16,16 @@
       }
     },
     "ptu": {
-      "version": "5.0.0-ptu.13350365",
-      "generated_at": "2026-12-04T08:08:42Z",
+      "version": "5.0.0-ptu.13359551",
+      "generated_at": "2026-12-05T17:32:16Z",
       "files": {
-        "cig_data_issues": "cig_data_issues-5.0.0-ptu.13350365.json",
-        "crafting_blueprints": "crafting_blueprints-5.0.0-ptu.13350365.json",
-        "crafting_items": "crafting_items-5.0.0-ptu.13350365.json",
-        "merged": "merged-5.0.0-ptu.13350365.json",
-        "mining_data": "mining_data-5.0.0-ptu.13350365.json",
-        "mining_equipment": "mining_equipment-5.0.0-ptu.13350365.json",
-        "mission_history": "mission-history-5.0.0-ptu.13350365.json"
+        "cig_data_issues": "cig_data_issues-5.0.0-ptu.13359551.json",
+        "crafting_blueprints": "crafting_blueprints-5.0.0-ptu.13359551.json",
+        "crafting_items": "crafting_items-5.0.0-ptu.13359551.json",
+        "merged": "merged-5.0.0-ptu.13359551.json",
+        "mining_data": "mining_data-5.0.0-ptu.13359551.json",
+        "mining_equipment": "mining_equipment-5.0.0-ptu.13359551.json",
+        "mission_history": "mission-history-5.0.0-ptu.13359551.json"
       }
     }
   }

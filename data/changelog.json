@@ -6,6 +6,10 @@
       {
         "type": "feat",
         "text": "⛏ Route solver: new Quality switch. HQ (the default) only routes to rocks where each resource can reach top quality, which can mean a few more stops. Any quality works as before. Thanks RockClover."
+      },
+      {
+        "type": "fix",
+        "text": "🔗 Route solver: shared routes that include Aaron Halo now open with Aaron Halo included."
       }
     ]
   },

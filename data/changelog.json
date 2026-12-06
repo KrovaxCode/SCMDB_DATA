@@ -10,6 +10,10 @@
       {
         "type": "fix",
         "text": "🔗 Route solver: shared routes that include Aaron Halo now open with Aaron Halo included."
+      },
+      {
+        "type": "fix",
+        "text": "⛏ Resources: the Ship, FPS, ROC, Harvest and salvage filters no longer turn the PTU page black, Nyx I now respects the All match mode for resources, and the Cluster and Special location filters, which never showed any locations, are gone. Thanks DarkRod."
       }
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0-ptu.13371922",
+  "version": "5.0.0-ptu.13381898",
   "scopes": {
     "d31bd373-35ab-4ea4-b0a7-0ccc867ef082": {
       "scopeName": "FactionReputation",
@@ -8594,10 +8594,6 @@
       "name": "Beryl",
       "nameKey": "items_commodities_beryl"
     },
-    "16a7e491e523": {
-      "name": "Hadanite",
-      "nameKey": "items_commodities_hadanite"
-    },
     "48ad43a6d8a8": {
       "name": "Aslarite",
       "nameKey": "items_commodities_aslarite"
@@ -8605,6 +8601,10 @@
     "a21b9a72dc69": {
       "name": "Torite",
       "nameKey": "items_commodities_torite"
+    },
+    "16a7e491e523": {
+      "name": "Hadanite",
+      "nameKey": "items_commodities_hadanite"
     },
     "7f068ebd2754": {
       "name": "Sadaryx Focus Lens"
@@ -20103,7 +20103,7 @@
       "RSI Scorpius",
       "RSI Scorpius Antares"
     ],
-    "cf8ee80c0f6b": [
+    "91b8119a5e89": [
       "Aegis Vanguard Harbinger",
       "Aegis Vanguard Hoplite",
       "Aegis Vanguard Sentinel",
@@ -20126,6 +20126,7 @@
       "Esperia Stinger",
       "F8C Lightning PYAM Exec",
       "Origin M80",
+      "Origin M80 Wikelo Sneak Special",
       "RSI Meteor",
       "RSI Meteor PYAM Exec",
       "RSI Meteor Wikelo Sneak Special",
@@ -20166,7 +20167,7 @@
       "Vanduul Glaive",
       "Vanduul Scythe"
     ],
-    "13c5e425fae9": [
+    "99fb71db6bc8": [
       "Aegis Sabre",
       "Aegis Sabre Comet",
       "Aegis Sabre Firebird",
@@ -20221,6 +20222,7 @@
       "MISC Reliant Sen",
       "MISC Reliant Tana",
       "Origin M80",
+      "Origin M80 Wikelo Sneak Special",
       "RSI Meteor",
       "RSI Meteor PYAM Exec",
       "RSI Meteor Wikelo Sneak Special",
@@ -20235,7 +20237,7 @@
       "RSI Scorpius Antares",
       "RSI Scorpius Wikelo Sneak Special"
     ],
-    "a3d72855001e": [
+    "16a1dda82038": [
       "Aegis Vanguard Harbinger",
       "Aegis Vanguard Hoplite",
       "Aegis Vanguard Sentinel",
@@ -20260,6 +20262,7 @@
       "Esperia Stinger",
       "F8C Lightning PYAM Exec",
       "Origin M80",
+      "Origin M80 Wikelo Sneak Special",
       "RSI Meteor",
       "RSI Meteor PYAM Exec",
       "RSI Meteor Wikelo Sneak Special",
@@ -25108,7 +25111,7 @@
       },
       {
         "factionGuid": "d84f1767-e406-448a-a413-9a526350c83f",
-        "scopeGuid": "2388f501-10f0-4d99-87be-1d949fd62236",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
         "amount": 100
       }
     ],
@@ -25300,7 +25303,7 @@
       {
         "factionGuid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
         "scopeGuid": "2388f501-10f0-4d99-87be-1d949fd62236",
-        "amount": 400
+        "amount": 200
       },
       {
         "factionGuid": "88bac9c7-0986-4945-8b72-c83657a1c8b9",
@@ -25460,7 +25463,7 @@
       },
       {
         "factionGuid": "3b2f7882-73cc-41a4-9dce-f188d927e905",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "scopeGuid": "4c086729-2be5-4c08-870f-2bfe1f170083",
         "amount": 400
       }
     ],
@@ -25472,7 +25475,7 @@
       },
       {
         "factionGuid": "3b2f7882-73cc-41a4-9dce-f188d927e905",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "scopeGuid": "4c086729-2be5-4c08-870f-2bfe1f170083",
         "amount": 425
       }
     ],
@@ -25503,7 +25506,7 @@
       },
       {
         "factionGuid": "8ca58dc2-ecec-49ea-bb62-39a56bb28420",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "scopeGuid": "4c086729-2be5-4c08-870f-2bfe1f170083",
         "amount": 50
       }
     ],
@@ -25515,7 +25518,7 @@
       },
       {
         "factionGuid": "8ca58dc2-ecec-49ea-bb62-39a56bb28420",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "scopeGuid": "4c086729-2be5-4c08-870f-2bfe1f170083",
         "amount": 175
       }
     ],
@@ -25527,7 +25530,7 @@
       },
       {
         "factionGuid": "8ca58dc2-ecec-49ea-bb62-39a56bb28420",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "scopeGuid": "4c086729-2be5-4c08-870f-2bfe1f170083",
         "amount": 100
       }
     ],
@@ -25539,7 +25542,7 @@
       },
       {
         "factionGuid": "8ca58dc2-ecec-49ea-bb62-39a56bb28420",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "scopeGuid": "4c086729-2be5-4c08-870f-2bfe1f170083",
         "amount": 400
       }
     ],
@@ -25753,7 +25756,7 @@
       },
       {
         "factionGuid": "3b2f7882-73cc-41a4-9dce-f188d927e905",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "scopeGuid": "4c086729-2be5-4c08-870f-2bfe1f170083",
         "amount": 175
       }
     ],
@@ -25800,18 +25803,6 @@
         "factionGuid": "f4cc3bfe-ee9d-41d1-818b-fdb55c979d09",
         "scopeGuid": "3d5342a7-c3da-4ca0-872b-4b184efe5a07",
         "amount": 300
-      }
-    ],
-    [
-      {
-        "factionGuid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
-        "scopeGuid": "2388f501-10f0-4d99-87be-1d949fd62236",
-        "amount": 175
-      },
-      {
-        "factionGuid": "88bac9c7-0986-4945-8b72-c83657a1c8b9",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
-        "amount": 175
       }
     ],
     [
@@ -25886,7 +25877,7 @@
       },
       {
         "factionGuid": "3b2f7882-73cc-41a4-9dce-f188d927e905",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "scopeGuid": "4c086729-2be5-4c08-870f-2bfe1f170083",
         "amount": 50
       }
     ],
@@ -25949,6 +25940,18 @@
         "factionGuid": "6fe6526a-4ae0-44ec-a5b7-4a1a7f8bdc97",
         "scopeGuid": "d1eb915e-95c8-43a7-b5c7-a612bb7a16c9",
         "amount": 250
+      }
+    ],
+    [
+      {
+        "factionGuid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
+        "scopeGuid": "2388f501-10f0-4d99-87be-1d949fd62236",
+        "amount": 400
+      },
+      {
+        "factionGuid": "88bac9c7-0986-4945-8b72-c83657a1c8b9",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "amount": 400
       }
     ],
     [
@@ -26167,7 +26170,7 @@
       },
       {
         "factionGuid": "3b2f7882-73cc-41a4-9dce-f188d927e905",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "scopeGuid": "4c086729-2be5-4c08-870f-2bfe1f170083",
         "amount": 100
       }
     ],
@@ -56450,14 +56453,6 @@
       "titleKey": "@Northrock_DestroyItems_Supplies_M_Title_001",
       "descriptionKey": "@Northrock_DestroyItems_Supplies_M_Desc_001",
       "availableSystems": null,
-      "blueprintRewards": [
-        {
-          "blueprintPool": "2a22663d-da4c-4df1-a384-590fef2f2492",
-          "chance": 1,
-          "poolName": "BP_REWARDS_FTL",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "Objects": "@destroyitems_item_07",
@@ -60743,14 +60738,6 @@
       "titleKey": "@EckhartSecurity_KillSingle_VE_Title_001",
       "descriptionKey": "@EckhartSecurity_KillSingle_VE_Desc_001",
       "availableSystems": null,
-      "blueprintRewards": [
-        {
-          "blueprintPool": "4e37ac84-8834-4020-8dd6-16c030a314a6",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_NYX_Missionboard_04",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "ReputationRank": "@RepScope_Contractor_Rank0"
@@ -103321,10 +103308,10 @@
       "rewardUEC": 82000,
       "buyIn": null,
       "minStanding": {
-        "guid": "a8f635c5-7fc0-4d27-8a08-27bb3476bfb8",
-        "name": "Applicant",
-        "minReputation": 0,
-        "nameKey": "RepScope_Contractor_Rank0",
+        "guid": "fc15a087-8f8f-4cad-bc45-2e6617d7a363",
+        "name": "Jr. Contractor",
+        "minReputation": 350,
+        "nameKey": "RepScope_Contractor_Rank1",
         "scopeName": "FactionReputation",
         "scopeDisplayName": "Standing",
         "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
@@ -103391,17 +103378,9 @@
       "titleKey": "@Northrock_DestroyItems_Gas_Hostiles_M_Title_001",
       "descriptionKey": "@Northrock_DestroyItems_Gas_Hostiles_M_Desc_001",
       "availableSystems": null,
-      "blueprintRewards": [
-        {
-          "blueprintPool": "2a22663d-da4c-4df1-a384-590fef2f2492",
-          "chance": 1,
-          "poolName": "BP_REWARDS_FTL",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
-        "ReputationRank": "@RepScope_Contractor_Rank0"
+        "ReputationRank": "@RepScope_Contractor_Rank1"
       },
       "descriptionLocKey": "Northrock_DestroyItems_Gas_Hostiles_M_Desc_001",
       "titleLocKey": "Northrock_DestroyItems_Gas_Hostiles_M_Title_001",
@@ -106221,7 +106200,7 @@
           "groups": [
             {
               "role": "WaveShips",
-              "poolId": "13c5e425fae9",
+              "poolId": "99fb71db6bc8",
               "waves": [
                 {
                   "name": "Wave1",
@@ -106229,7 +106208,7 @@
                   "maxShips": 9,
                   "slots": [
                     {
-                      "poolId": "cf8ee80c0f6b",
+                      "poolId": "91b8119a5e89",
                       "minCount": 6,
                       "maxCount": 6
                     },
@@ -106246,7 +106225,7 @@
                   "maxShips": 11,
                   "slots": [
                     {
-                      "poolId": "cf8ee80c0f6b",
+                      "poolId": "91b8119a5e89",
                       "minCount": 4,
                       "maxCount": 4
                     },
@@ -106267,7 +106246,7 @@
             },
             {
               "role": "FinalWaveWithTarget",
-              "poolId": "a3d72855001e",
+              "poolId": "16a1dda82038",
               "waves": [
                 {
                   "name": "Wave1",
@@ -106280,7 +106259,7 @@
                       "maxCount": 1
                     },
                     {
-                      "poolId": "cf8ee80c0f6b",
+                      "poolId": "91b8119a5e89",
                       "minCount": 3,
                       "maxCount": 3
                     },
@@ -201513,7 +201492,7 @@
       "hideInMobiGlas": true,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 174
+      "factionRewardsIndex": 83
     },
     {
       "id": "a957b906-48b0-42b9-8088-331caba1d212",
@@ -204968,7 +204947,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 175
+      "factionRewardsIndex": 174
     },
     {
       "id": "f567dcc0-309e-45e4-95ad-72324580fd5e",
@@ -205240,7 +205219,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 176
+      "factionRewardsIndex": 175
     },
     {
       "id": "324e2ecd-b553-4f3f-825a-93c390173df2",
@@ -206014,7 +205993,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 177
+      "factionRewardsIndex": 176
     },
     {
       "id": "79741482-555e-4e17-b6cf-c08268cd89d7",
@@ -206328,7 +206307,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 178
+      "factionRewardsIndex": 177
     },
     {
       "id": "1850226f-16e3-4160-9172-698e5397ed18",
@@ -207652,7 +207631,7 @@
       "hideInMobiGlas": true,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 179
+      "factionRewardsIndex": 178
     },
     {
       "id": "3abef40a-b913-435c-a2db-71594cad2c67",
@@ -207788,7 +207767,7 @@
       "hideInMobiGlas": false,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 179
+      "factionRewardsIndex": 178
     },
     {
       "id": "1c417c3a-03d3-40df-9950-fc5f150f3328",
@@ -208551,7 +208530,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 180
+      "factionRewardsIndex": 179
     },
     {
       "id": "a033aab9-262e-44da-9213-35e225fc828a",
@@ -209002,7 +208981,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 177
+      "factionRewardsIndex": 176
     },
     {
       "id": "869dabf1-9788-4b47-a5f4-1abd3e7d1109",
@@ -209157,7 +209136,7 @@
       ],
       "partialRewardPayoutIndex": 1,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 181
+      "factionRewardsIndex": 180
     },
     {
       "id": "12c1b1ee-cf4e-4b01-a08a-1d140ae0f0df",
@@ -209287,7 +209266,7 @@
       ],
       "partialRewardPayoutIndex": 1,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 182
+      "factionRewardsIndex": 181
     },
     {
       "id": "b0bfeb75-4f5c-458b-80e1-814526892916",
@@ -209530,7 +209509,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "0d2baa66-a46a-4d03-8c8f-c242343565c4",
@@ -210360,7 +210339,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "dfd28b43-114a-4e1f-9257-0e6c07f36c53",
@@ -210566,7 +210545,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "30166c56-392f-4090-91ae-189a538275d5",
@@ -210824,7 +210803,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "9ef512ad-9832-4fa9-bad7-60e99268df74",
@@ -214470,7 +214449,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "c017ad03-e29b-4aea-93f4-a4f9f3407abc",
@@ -214846,7 +214825,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "d198028e-178b-4f77-b76f-28a35664d90b",
@@ -215871,7 +215850,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "e3cfd26a-39e5-4af4-8c18-635d19a9c740",
@@ -216300,7 +216279,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "b0da62b2-a43c-42e6-9588-a293f890ce4e",
@@ -216632,7 +216611,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "dda8c4fb-b0fd-44af-9276-b13f0c781e90",
@@ -216910,7 +216889,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "b7f13ef2-3122-4d78-9777-fdf36e7bd3dc",
@@ -217442,7 +217421,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "1759176e-aafb-4bc7-baf9-a2da25018d47",
@@ -217817,7 +217796,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "7bf79c80-7d57-471f-a1af-77c08ec7f9b6",
@@ -218141,7 +218120,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "4742cff7-dcd3-4fa7-9c0b-567a93b2b36a",
@@ -218602,7 +218581,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "9731c308-24e7-4f31-abe0-10f2078483ab",
@@ -219175,7 +219154,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "faaecfc5-fcca-4d9a-83c8-1646563c9817",
@@ -219689,7 +219668,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "253ed55b-be9b-40cf-8e57-d5105ec5cab4",
@@ -222356,7 +222335,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 184
+      "factionRewardsIndex": 183
     },
     {
       "id": "593a375f-1344-4eea-a8cb-caf3acbd9fb5",
@@ -224175,7 +224154,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 185
+      "factionRewardsIndex": 184
     },
     {
       "id": "9277c342-efc1-4b6c-9919-4bf7343b96d9",
@@ -224434,7 +224413,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 185
+      "factionRewardsIndex": 184
     },
     {
       "id": "ddc816b2-f3ee-4a0e-903a-385bb8eb3f0c",
@@ -225907,7 +225886,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 186
+      "factionRewardsIndex": 185
     },
     {
       "id": "0dade7c4-f7ed-46ef-8620-f7244b72e174",
@@ -227693,7 +227672,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 178
+      "factionRewardsIndex": 177
     },
     {
       "id": "ef629d5d-7439-4d6a-b373-aad9629117ee",
@@ -231238,7 +231217,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 178
+      "factionRewardsIndex": 177
     },
     {
       "id": "f6f90f0d-7916-4901-821d-8d0ff4129901",
@@ -232375,7 +232354,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 186
+      "factionRewardsIndex": 185
     },
     {
       "id": "0b81a651-29e3-4ca2-a3dd-2f2af5d14b40",
@@ -233320,7 +233299,7 @@
       "hideInMobiGlas": false,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 187
+      "factionRewardsIndex": 186
     },
     {
       "id": "730b6bba-3de0-4890-b6c5-653daef81b00",
@@ -237464,7 +237443,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 186
+      "factionRewardsIndex": 185
     },
     {
       "id": "c606f7ba-034c-4ce1-9e3b-9e989bf397e7",
@@ -248376,7 +248355,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 188
+      "factionRewardsIndex": 187
     },
     {
       "id": "f1cec10e-7175-4b60-9fe4-5399a25d7b65",
@@ -248706,7 +248685,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 188
+      "factionRewardsIndex": 187
     },
     {
       "id": "4a67dadb-87bd-458a-91d6-b31d415c3573",
@@ -248977,7 +248956,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 188
+      "factionRewardsIndex": 187
     },
     {
       "id": "82a1bc30-5763-48c1-9f8a-4f878c83db90",
@@ -249184,7 +249163,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 189
+      "factionRewardsIndex": 188
     },
     {
       "id": "f1de16e5-2966-42fc-93ee-c88eb2211026",
@@ -249508,7 +249487,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 189
+      "factionRewardsIndex": 188
     },
     {
       "id": "bb23087f-f6ae-4a9a-9426-b2e8997b9238",
@@ -249773,7 +249752,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 189
+      "factionRewardsIndex": 188
     },
     {
       "id": "407c3214-9c4c-4d9c-9463-401ce64fa94a",
@@ -249985,7 +249964,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 190
+      "factionRewardsIndex": 189
     },
     {
       "id": "3f54cb59-5360-499f-951a-6b9a52993157",
@@ -250314,7 +250293,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 190
+      "factionRewardsIndex": 189
     },
     {
       "id": "9ad7b732-cdde-4fc2-8cd0-ee097c027669",
@@ -250584,7 +250563,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 190
+      "factionRewardsIndex": 189
     },
     {
       "id": "2fd7c652-d323-433e-8c1e-45e60933b6db",
@@ -250681,7 +250660,7 @@
       "hideInMobiGlas": true,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 174
+      "factionRewardsIndex": 83
     },
     {
       "id": "a1f86b64-5c52-4aa6-87ad-875ae063416c",
@@ -250770,7 +250749,7 @@
       "hideInMobiGlas": true,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 121
+      "factionRewardsIndex": 190
     },
     {
       "id": "3a4b1d0e-1679-429a-ad2c-cd9463167018",
@@ -277312,7 +277291,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 176
+      "factionRewardsIndex": 175
     },
     {
       "id": "f3445363-4515-4ce7-81ff-bc2395e8b986",
@@ -277457,7 +277436,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 176
+      "factionRewardsIndex": 175
     },
     {
       "id": "edcf35b6-ac93-40af-ae5f-4aba6ae1a060",
@@ -295642,7 +295621,7 @@
       "hideInMobiGlas": true,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 179
+      "factionRewardsIndex": 178
     },
     {
       "id": "813ea00d-3766-46fd-802f-a9e5775de6b3",
@@ -296412,7 +296391,7 @@
       "hideInMobiGlas": true,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 179
+      "factionRewardsIndex": 178
     },
     {
       "id": "e672b66a-a480-4ef2-b491-aaade45836c4",
@@ -297543,7 +297522,7 @@
       "hideInMobiGlas": true,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 179
+      "factionRewardsIndex": 178
     },
     {
       "id": "c0d94acc-5fba-4082-a56f-f38b98a569b4",
@@ -297646,7 +297625,7 @@
       "hideInMobiGlas": true,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 179
+      "factionRewardsIndex": 178
     },
     {
       "id": "61201483-e22b-4170-ba24-705efb270635",
@@ -312581,7 +312560,7 @@
       "hideInMobiGlas": true,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 121
+      "factionRewardsIndex": 190
     },
     {
       "id": "45fd4140-090b-4713-8b32-e3f870ecf388",
@@ -319338,7 +319317,7 @@
         {
           "minAmount": 40,
           "maxAmount": 40,
-          "resource": "16a7e491e523"
+          "resource": "0ba6b75cdf40"
         }
       ],
       "tokenSubstitutions": {
@@ -337292,14 +337271,6 @@
       "titleKey": "@EckhartSecurity_MultiEliminateAll_S_Title_003",
       "descriptionKey": "@EckhartSecurity_MultiElminateAll_S_Desc_002",
       "availableSystems": null,
-      "blueprintRewards": [
-        {
-          "blueprintPool": "abb44278-a1f9-43d6-82dd-19837619ea96",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_NYX_Missionboard_05",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "ReputationRank": "@RepScope_Contractor_Rank1"
@@ -339804,7 +339775,7 @@
       "hideInMobiGlas": false,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 186
+      "factionRewardsIndex": 185
     },
     {
       "id": "2d7d60ae-9287-4e25-aec9-e0d5e0125676",
@@ -339876,14 +339847,6 @@
       "titleKey": "@Northrock_DestroyItems_Gas_M_Title_001",
       "descriptionKey": "@Northrock_DestroyItems_Gas_M_Desc_001",
       "availableSystems": null,
-      "blueprintRewards": [
-        {
-          "blueprintPool": "2a22663d-da4c-4df1-a384-590fef2f2492",
-          "chance": 1,
-          "poolName": "BP_REWARDS_FTL",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "ReputationRank": "@RepScope_Contractor_Rank1"
@@ -342382,7 +342345,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 183
+      "factionRewardsIndex": 182
     },
     {
       "id": "f0462a38-f7ef-4ad6-9bf8-cceb6704d1b1",
@@ -346876,7 +346839,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 177
+      "factionRewardsIndex": 176
     },
     {
       "id": "1d48bcd0-53d0-4356-9f2b-d05d92c6ac3e",
@@ -348093,7 +348056,7 @@
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 178
+      "factionRewardsIndex": 177
     },
     {
       "id": "aabd440e-cbf5-4136-adcf-6b9ca783ac80",
@@ -367739,7 +367702,7 @@
       "hideInMobiGlas": true,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 179
+      "factionRewardsIndex": 178
     },
     {
       "id": "875380d6-bf21-4a72-99cc-9b9ecaddb8a1",
@@ -367830,7 +367793,7 @@
       "hideInMobiGlas": true,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 179
+      "factionRewardsIndex": 178
     },
     {
       "id": "10083f1f-4269-4581-ae88-8fc8ecbda5cf",
@@ -367921,7 +367884,7 @@
       "hideInMobiGlas": true,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 179
+      "factionRewardsIndex": 178
     },
     {
       "id": "be8fe49e-ed53-4431-b87f-d8dbf93d8d47",
@@ -368012,7 +367975,7 @@
       "hideInMobiGlas": true,
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
-      "factionRewardsIndex": 179
+      "factionRewardsIndex": 178
     },
     {
       "id": "0ada3f08-3f76-46ec-96e2-fc0f856b8eeb",

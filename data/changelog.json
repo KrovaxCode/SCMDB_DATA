@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.0.91",
+    "date": "2026-12-09T00:00:00Z",
+    "changes": [
+      {
+        "type": "data",
+        "text": "New PTU data. Break Outlaw Supply Chain, Eliminate Pirate Fuel Cache and Strike Outlaw Fuel Stores (Northrock Service Group) and Cease and Desist and Stop Hostile Takeover (Eckhart Security) no longer seem to reward blueprints. Eliminate Pirate Fuel Cache now asks for Jr. Contractor instead of Applicant. On eleven Hockrow Agency missions the Northrock standing you earn on the side seems to be lower, for example 200 instead of 400 on Generator Strike. One Small Purchase Order: Hand Minded Minerals now asks for Dolivine instead of Hadanite, and the Origin M80 Wikelo Sneak Special can now show up as a target in Eradicate UEE Threat."
+      },
+      {
+        "type": "fix",
+        "text": "⭐ Missions: the favorite and tracked buttons on mission tiles no longer reload the page and open the mission details. They now work like they do in the details view."
+      }
+    ]
+  },
+  {
     "version": "1.0.90",
     "date": "2026-12-08T00:00:00Z",
     "changes": [

@@ -1,5 +1,23 @@
 [
   {
+    "version": "1.0.90",
+    "date": "2026-12-08T00:00:00Z",
+    "changes": [
+      {
+        "type": "data",
+        "text": "New PTU data. Small and Medium Purchase Orders for ship-mined materials now ask for a tenth of the ore they did before. On Nyx I, hand-mining spots show up for the first time (Aphorite in rocky areas, Sadaryx in stagnant water), and ship-mining rocks seem to start smaller."
+      },
+      {
+        "type": "feat",
+        "text": "🎖 Missions: Required Standing now shows whose reputation counts. The Bit Zeros heists (Easy Pickings, Goods for the Getting, XenoThreat = GoodLoot) need standing with Citizens For Prosperity or Headhunters, not Bit Zeros, and say so in the mission details and the Min Rank column. Thanks Oshida."
+      },
+      {
+        "type": "feat",
+        "text": "⛏ Resources: Nyx I lists its hand-mining spots next to the ship-mining layers, and the FPS filter now finds it."
+      }
+    ]
+  },
+  {
     "version": "1.0.89",
     "date": "2026-12-06T00:00:00Z",
     "changes": [

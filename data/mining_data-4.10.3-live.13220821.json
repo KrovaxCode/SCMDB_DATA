@@ -2,6 +2,7 @@
   "version": "4.10.3-live.13220821",
   "meta": {
     "totalLocations": 50,
+    "totalTerrainLocations": 0,
     "totalElements": 39,
     "totalCompositions": 63,
     "totalClusteringPresets": 23,
@@ -11383,6 +11384,7 @@
       ]
     }
   ],
+  "terrainLocations": [],
   "refineryProfiles": {
     "d71ccec0dd94": {
       "Iron (Ore)": 1,

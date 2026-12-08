@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0-ptu.13359551",
+  "version": "5.0.0-ptu.13371922",
   "meta": {
     "totalLocations": 50,
     "totalTerrainLocations": 1,
@@ -11457,37 +11457,41 @@
           "deposits": [
             {
               "compositionGuid": "becf21b0-3812-4e04-aeb5-031d61104fdd",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.0898,
               "share": 0.4398,
               "assetSizeRange": [
-                10.86200047,
+                5.0,
                 100.0
               ]
             },
             {
               "compositionGuid": "98aa6986-1b1b-475b-8488-41ad6182d1da",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.0471,
               "share": 0.2307,
               "assetSizeRange": [
-                10.68500042,
+                5.0,
                 100.0
               ]
             },
             {
               "compositionGuid": "387cb792-f770-4eee-a525-e4cacd2cb2d1",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.0351,
               "share": 0.1719,
               "assetSizeRange": [
-                11.3920002,
+                5.0,
                 50.0
               ]
             },
             {
               "compositionGuid": "4e79ec1e-84ae-4f7c-a566-6e52aa5959ba",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.0322,
               "share": 0.1577,
               "assetSizeRange": [
-                10.15400028,
+                5.0,
                 100.0
               ]
             }
@@ -11501,28 +11505,31 @@
           "deposits": [
             {
               "compositionGuid": "9b0c86e4-82bc-42d9-99ea-3201e6072553",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.0647,
               "share": 0.4902,
               "assetSizeRange": [
-                10.33100033,
+                5.0,
                 100.0
               ]
             },
             {
               "compositionGuid": "387cb792-f770-4eee-a525-e4cacd2cb2d1",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.0351,
               "share": 0.2659,
               "assetSizeRange": [
-                9.80099964,
+                5.0,
                 50.0
               ]
             },
             {
               "compositionGuid": "4e79ec1e-84ae-4f7c-a566-6e52aa5959ba",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.0322,
               "share": 0.2439,
               "assetSizeRange": [
-                11.3920002,
+                5.0,
                 100.0
               ]
             }
@@ -11536,10 +11543,11 @@
           "deposits": [
             {
               "compositionGuid": "e2e4a538-7f96-4c9b-8136-fb961dd37cea",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.033,
               "share": 1.0,
               "assetSizeRange": [
-                11.03899956,
+                5.0,
                 100.0
               ]
             }
@@ -11553,19 +11561,21 @@
           "deposits": [
             {
               "compositionGuid": "f9361e5b-fb9f-444f-8ed7-a4e5dd6fee81",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.145,
               "share": 0.507,
               "assetSizeRange": [
-                10.33100033,
+                5.0,
                 100.0
               ]
             },
             {
               "compositionGuid": "454fd533-5d95-4619-a345-b0379ce94a12",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.141,
               "share": 0.493,
               "assetSizeRange": [
-                10.15400028,
+                5.0,
                 100.0
               ]
             }
@@ -11579,19 +11589,21 @@
           "deposits": [
             {
               "compositionGuid": "64799ef4-d78d-4828-b039-73ffcf7470a4",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.0424,
               "share": 0.836,
               "assetSizeRange": [
-                10.33100033,
+                5.0,
                 100.0
               ]
             },
             {
               "compositionGuid": "d19e906e-e262-4b4d-8713-5c52186f9d2f",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.00832,
               "share": 0.164,
               "assetSizeRange": [
-                11.56900024,
+                5.0,
                 100.0
               ]
             }
@@ -11605,29 +11617,108 @@
           "deposits": [
             {
               "compositionGuid": "0a6060e6-261f-4f87-8fc9-07a6342d579e",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.0642,
               "share": 0.3368,
               "assetSizeRange": [
-                10.68500042,
+                5.0,
                 100.0
               ]
             },
             {
               "compositionGuid": "f69ad5eb-97f4-4623-ae8e-f7c12ba09598",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.0642,
               "share": 0.3368,
               "assetSizeRange": [
-                11.21500015,
+                5.0,
                 100.0
               ]
             },
             {
               "compositionGuid": "20724d8d-ab6e-4a69-8837-ebd850e2cfab",
+              "miningGroup": "SpaceShip_Mineables",
               "density": 0.0622,
               "share": 0.3263,
               "assetSizeRange": [
-                10.86200047,
+                5.0,
                 100.0
+              ]
+            }
+          ]
+        },
+        {
+          "layerGuid": null,
+          "name": "LooseRock",
+          "kind": "tagset",
+          "biomeMask": 524288,
+          "totalDensity": 0.007958,
+          "deposits": [
+            {
+              "compositionGuid": "cd0d31e5-4858-4ad5-824f-9b58936120ef",
+              "miningGroup": "FPS_Mineables",
+              "density": 0.00795775,
+              "share": 1.0,
+              "assetSizeRange": [
+                1.0,
+                1.5
+              ]
+            }
+          ]
+        },
+        {
+          "layerGuid": null,
+          "name": "RockField",
+          "kind": "tagset",
+          "biomeMask": 262144,
+          "totalDensity": 0.007958,
+          "deposits": [
+            {
+              "compositionGuid": "cd0d31e5-4858-4ad5-824f-9b58936120ef",
+              "miningGroup": "FPS_Mineables",
+              "density": 0.00795775,
+              "share": 1.0,
+              "assetSizeRange": [
+                1.0,
+                1.5
+              ]
+            }
+          ]
+        },
+        {
+          "layerGuid": null,
+          "name": "SolidRock",
+          "kind": "tagset",
+          "biomeMask": 1048576,
+          "totalDensity": 0.007958,
+          "deposits": [
+            {
+              "compositionGuid": "cd0d31e5-4858-4ad5-824f-9b58936120ef",
+              "miningGroup": "FPS_Mineables",
+              "density": 0.00795775,
+              "share": 1.0,
+              "assetSizeRange": [
+                1.0,
+                1.5
+              ]
+            }
+          ]
+        },
+        {
+          "layerGuid": null,
+          "name": "Water_Stagnant",
+          "kind": "tagset",
+          "biomeMask": 16384,
+          "totalDensity": 0.015915,
+          "deposits": [
+            {
+              "compositionGuid": "81165186-bf7e-477c-8623-4ca66887be58",
+              "miningGroup": "FPS_Mineables",
+              "density": 0.01591549,
+              "share": 1.0,
+              "assetSizeRange": [
+                1.0,
+                1.5
               ]
             }
           ]

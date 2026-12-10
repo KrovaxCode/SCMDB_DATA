@@ -1,13 +1,13 @@
 {
-  "version": "5.0.0-ptu.13392454",
+  "version": "5.0.0-ptu.13405004",
   "meta": {
-    "totalItems": 1703,
-    "weapons": 294,
+    "totalItems": 1711,
+    "weapons": 302,
     "armor": 938,
     "shipcomponents": 380,
     "unknown": 91,
     "unresolved": 1,
-    "withLootSources": 298
+    "withLootSources": 306
   },
   "damageResistancePools": [
     {
@@ -10999,6 +10999,75 @@
       "magazineIndex": 31
     },
     {
+      "entityClass": "638bd3cb-1530-47e3-ac78-8a63ce39bbfe",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Small",
+      "size": 1,
+      "grade": 1,
+      "tags": "pistol",
+      "manufacturer": "Kastak Arms",
+      "manufacturerCode": "KSAR",
+      "componentClass": "Plasma",
+      "mass": 1.1,
+      "combatRange": {
+        "ideal": 20.0,
+        "max": 50.0,
+        "category": "Medium"
+      },
+      "name": "Hellion \"Adder Camo\" Pistol",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 41,
+      "ammoIndex": 58,
+      "magazineIndex": 32
+    },
+    {
+      "entityClass": "c3e2d874-d300-4848-bc5e-d49532ef558e",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Small",
+      "size": 1,
+      "grade": 1,
+      "tags": "pistol",
+      "manufacturer": "Kastak Arms",
+      "manufacturerCode": "KSAR",
+      "componentClass": "Plasma",
+      "mass": 1.1,
+      "combatRange": {
+        "ideal": 20.0,
+        "max": 50.0,
+        "category": "Medium"
+      },
+      "name": "Hellion \"Copse Camo\" Pistol",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 41,
+      "ammoIndex": 58,
+      "magazineIndex": 32
+    },
+    {
+      "entityClass": "0dd7146a-9742-4a20-b1a0-de5e420589c6",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Small",
+      "size": 1,
+      "grade": 1,
+      "tags": "pistol",
+      "manufacturer": "Kastak Arms",
+      "manufacturerCode": "KSAR",
+      "componentClass": "Plasma",
+      "mass": 1.1,
+      "combatRange": {
+        "ideal": 20.0,
+        "max": 50.0,
+        "category": "Medium"
+      },
+      "name": "Hellion \"Dire Camo\" Pistol",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 41,
+      "ammoIndex": 58,
+      "magazineIndex": 32
+    },
+    {
       "entityClass": "cce44b1c-416c-43bb-ad34-1946d231fe34",
       "itemType": "weapon",
       "attachType": "WeaponPersonal",
@@ -11062,6 +11131,29 @@
         "category": "Medium"
       },
       "name": "Hellion \"Primetime\" Pistol",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 41,
+      "ammoIndex": 58,
+      "magazineIndex": 32
+    },
+    {
+      "entityClass": "44dc46eb-2c3c-41cd-9358-4abbb05009c4",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Small",
+      "size": 1,
+      "grade": 1,
+      "tags": "pistol",
+      "manufacturer": "Kastak Arms",
+      "manufacturerCode": "KSAR",
+      "componentClass": "Plasma",
+      "mass": 1.1,
+      "combatRange": {
+        "ideal": 20.0,
+        "max": 50.0,
+        "category": "Medium"
+      },
+      "name": "Hellion \"Urban Camo\" Pistol",
       "cgItemType": "WeaponPersonal",
       "fireModesIndex": 41,
       "ammoIndex": 58,
@@ -12016,6 +12108,52 @@
       "magazineIndex": 14
     },
     {
+      "entityClass": "5905acf9-e338-4737-8b16-73fc43d0ba9c",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Medium",
+      "size": 2,
+      "grade": 1,
+      "tags": "stocked asad_rifle_energy_01 rifle",
+      "manufacturer": "PH Associated Science and Development",
+      "manufacturerCode": "ASD",
+      "componentClass": "Laser",
+      "mass": 3.2,
+      "combatRange": {
+        "ideal": 35.0,
+        "max": 60.0,
+        "category": "Medium"
+      },
+      "name": "Model-K2 \"Adder Camo\" Rifle",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 51,
+      "ammoIndex": 75,
+      "magazineIndex": 37
+    },
+    {
+      "entityClass": "77d8ebc1-3eda-4155-b602-18ce51959e75",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Medium",
+      "size": 2,
+      "grade": 1,
+      "tags": "stocked asad_rifle_energy_01 rifle",
+      "manufacturer": "PH Associated Science and Development",
+      "manufacturerCode": "ASD",
+      "componentClass": "Laser",
+      "mass": 3.2,
+      "combatRange": {
+        "ideal": 35.0,
+        "max": 60.0,
+        "category": "Medium"
+      },
+      "name": "Model-K2 \"Copse Camo\" Rifle",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 51,
+      "ammoIndex": 75,
+      "magazineIndex": 37
+    },
+    {
       "entityClass": "9dadec2c-f0a1-4daf-96cf-db0ca1e148af",
       "itemType": "weapon",
       "attachType": "WeaponPersonal",
@@ -12062,6 +12200,29 @@
       "magazineIndex": 37
     },
     {
+      "entityClass": "480ba8da-34fe-4df9-b14c-ff05fa4249c8",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Medium",
+      "size": 2,
+      "grade": 1,
+      "tags": "stocked asad_rifle_energy_01 rifle",
+      "manufacturer": "PH Associated Science and Development",
+      "manufacturerCode": "ASD",
+      "componentClass": "Laser",
+      "mass": 3.2,
+      "combatRange": {
+        "ideal": 35.0,
+        "max": 60.0,
+        "category": "Medium"
+      },
+      "name": "Model-K2 \"Dire Camo\" Rifle",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 51,
+      "ammoIndex": 75,
+      "magazineIndex": 37
+    },
+    {
       "entityClass": "99d099b3-dc15-438e-abc4-91246fd06f8a",
       "itemType": "weapon",
       "attachType": "WeaponPersonal",
@@ -12102,6 +12263,29 @@
         "category": "Medium"
       },
       "name": "Model-K2 \"Red and Black\" Rifle",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 51,
+      "ammoIndex": 75,
+      "magazineIndex": 37
+    },
+    {
+      "entityClass": "94266e97-02ed-43b1-a69d-c38a61d0373f",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Medium",
+      "size": 2,
+      "grade": 1,
+      "tags": "stocked asad_rifle_energy_01 rifle",
+      "manufacturer": "PH Associated Science and Development",
+      "manufacturerCode": "ASD",
+      "componentClass": "Laser",
+      "mass": 3.2,
+      "combatRange": {
+        "ideal": 35.0,
+        "max": 60.0,
+        "category": "Medium"
+      },
+      "name": "Model-K2 \"Urban Camo\" Rifle",
       "cgItemType": "WeaponPersonal",
       "fireModesIndex": 51,
       "ammoIndex": 75,

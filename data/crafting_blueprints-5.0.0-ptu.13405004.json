@@ -1,8 +1,8 @@
 {
-  "version": "5.0.0-ptu.13392454",
+  "version": "5.0.0-ptu.13405004",
   "meta": {
-    "totalBlueprints": 1704,
-    "totalProducts": 1693,
+    "totalBlueprints": 1712,
+    "totalProducts": 1701,
     "totalResources": 29,
     "totalItems": 15
   },
@@ -126964,6 +126964,394 @@
       "manufacturer": "Kastak Arms"
     },
     {
+      "guid": "239defef-6b7f-4755-95af-7b3a7a4f6f25",
+      "tag": "BP_CRAFT_ksar_pistol_energy_01_lr01",
+      "productEntityClass": "638bd3cb-1530-47e3-ac78-8a63ce39bbfe",
+      "gear": "fpsgear",
+      "type": "weapons",
+      "subtype": "pistol",
+      "tiers": [
+        {
+          "craftTimeSeconds": 90,
+          "slots": [
+            {
+              "name": "Frame",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.02,
+                  "minQuality": 0,
+                  "resourceName": "Lindinium"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Smoothness",
+                  "propertyKey": "weapon_recoil_smoothness"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Handling",
+                  "propertyKey": "weapon_recoil_handling"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Kick",
+                  "propertyKey": "weapon_recoil_kick"
+                }
+              ]
+            },
+            {
+              "name": "Wiring",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.01,
+                  "minQuality": 0,
+                  "resourceName": "Copper"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.88,
+                  "modifierAtEnd": 1.12,
+                  "propertyName": "Fire Rate",
+                  "propertyKey": "weapon_firerate"
+                }
+              ]
+            },
+            {
+              "name": "Lenses",
+              "options": [
+                {
+                  "type": "item",
+                  "quantity": 4,
+                  "minQuality": 0,
+                  "modifiers": null,
+                  "itemName": "Dolivine"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.925,
+                  "modifierAtEnd": 1.075,
+                  "propertyName": "Impact Force",
+                  "propertyKey": "weapon_damage"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "productName": "Hellion \"Adder Camo\" Pistol",
+      "manufacturer": "Kastak Arms"
+    },
+    {
+      "guid": "cd8737db-9887-453d-bfdc-799c6f956455",
+      "tag": "BP_CRAFT_ksar_pistol_energy_01_lr02",
+      "productEntityClass": "44dc46eb-2c3c-41cd-9358-4abbb05009c4",
+      "gear": "fpsgear",
+      "type": "weapons",
+      "subtype": "pistol",
+      "tiers": [
+        {
+          "craftTimeSeconds": 90,
+          "slots": [
+            {
+              "name": "Frame",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.02,
+                  "minQuality": 0,
+                  "resourceName": "Lindinium"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Smoothness",
+                  "propertyKey": "weapon_recoil_smoothness"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Handling",
+                  "propertyKey": "weapon_recoil_handling"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Kick",
+                  "propertyKey": "weapon_recoil_kick"
+                }
+              ]
+            },
+            {
+              "name": "Wiring",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.01,
+                  "minQuality": 0,
+                  "resourceName": "Copper"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.88,
+                  "modifierAtEnd": 1.12,
+                  "propertyName": "Fire Rate",
+                  "propertyKey": "weapon_firerate"
+                }
+              ]
+            },
+            {
+              "name": "Lenses",
+              "options": [
+                {
+                  "type": "item",
+                  "quantity": 4,
+                  "minQuality": 0,
+                  "modifiers": null,
+                  "itemName": "Dolivine"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.925,
+                  "modifierAtEnd": 1.075,
+                  "propertyName": "Impact Force",
+                  "propertyKey": "weapon_damage"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "productName": "Hellion \"Urban Camo\" Pistol",
+      "manufacturer": "Kastak Arms"
+    },
+    {
+      "guid": "b831abca-60ec-42e7-84a7-b394190e19e9",
+      "tag": "BP_CRAFT_ksar_pistol_energy_01_lr03",
+      "productEntityClass": "0dd7146a-9742-4a20-b1a0-de5e420589c6",
+      "gear": "fpsgear",
+      "type": "weapons",
+      "subtype": "pistol",
+      "tiers": [
+        {
+          "craftTimeSeconds": 90,
+          "slots": [
+            {
+              "name": "Frame",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.02,
+                  "minQuality": 0,
+                  "resourceName": "Lindinium"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Smoothness",
+                  "propertyKey": "weapon_recoil_smoothness"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Handling",
+                  "propertyKey": "weapon_recoil_handling"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Kick",
+                  "propertyKey": "weapon_recoil_kick"
+                }
+              ]
+            },
+            {
+              "name": "Wiring",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.01,
+                  "minQuality": 0,
+                  "resourceName": "Copper"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.88,
+                  "modifierAtEnd": 1.12,
+                  "propertyName": "Fire Rate",
+                  "propertyKey": "weapon_firerate"
+                }
+              ]
+            },
+            {
+              "name": "Lenses",
+              "options": [
+                {
+                  "type": "item",
+                  "quantity": 4,
+                  "minQuality": 0,
+                  "modifiers": null,
+                  "itemName": "Dolivine"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.925,
+                  "modifierAtEnd": 1.075,
+                  "propertyName": "Impact Force",
+                  "propertyKey": "weapon_damage"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "productName": "Hellion \"Dire Camo\" Pistol",
+      "manufacturer": "Kastak Arms"
+    },
+    {
+      "guid": "77f83427-a4a0-433f-89df-c6b9655b6dbc",
+      "tag": "BP_CRAFT_ksar_pistol_energy_01_lr04",
+      "productEntityClass": "c3e2d874-d300-4848-bc5e-d49532ef558e",
+      "gear": "fpsgear",
+      "type": "weapons",
+      "subtype": "pistol",
+      "tiers": [
+        {
+          "craftTimeSeconds": 90,
+          "slots": [
+            {
+              "name": "Frame",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.02,
+                  "minQuality": 0,
+                  "resourceName": "Lindinium"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Smoothness",
+                  "propertyKey": "weapon_recoil_smoothness"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Handling",
+                  "propertyKey": "weapon_recoil_handling"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Kick",
+                  "propertyKey": "weapon_recoil_kick"
+                }
+              ]
+            },
+            {
+              "name": "Wiring",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.01,
+                  "minQuality": 0,
+                  "resourceName": "Copper"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.88,
+                  "modifierAtEnd": 1.12,
+                  "propertyName": "Fire Rate",
+                  "propertyKey": "weapon_firerate"
+                }
+              ]
+            },
+            {
+              "name": "Lenses",
+              "options": [
+                {
+                  "type": "item",
+                  "quantity": 4,
+                  "minQuality": 0,
+                  "modifiers": null,
+                  "itemName": "Dolivine"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.925,
+                  "modifierAtEnd": 1.075,
+                  "propertyName": "Impact Force",
+                  "propertyKey": "weapon_damage"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "productName": "Hellion \"Copse Camo\" Pistol",
+      "manufacturer": "Kastak Arms"
+    },
+    {
       "guid": "45a1bc32-e49d-44f8-8c32-7316bcfc603e",
       "tag": "BP_CRAFT_ksar_pistol_energy_01_tint01",
       "productEntityClass": "cce44b1c-416c-43bb-ad34-1946d231fe34",
@@ -128148,6 +128536,394 @@
         }
       ],
       "productName": "Model-K2 Rifle",
+      "manufacturer": "PH Associated Science and Development"
+    },
+    {
+      "guid": "deac8e25-1872-4bc2-94e1-f5c9ac871e07",
+      "tag": "BP_CRAFT_asad_rifle_energy_01_lr01",
+      "productEntityClass": "5905acf9-e338-4737-8b16-73fc43d0ba9c",
+      "gear": "fpsgear",
+      "type": "weapons",
+      "subtype": "rifle",
+      "tiers": [
+        {
+          "craftTimeSeconds": 150,
+          "slots": [
+            {
+              "name": "Frame",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.04,
+                  "minQuality": 0,
+                  "resourceName": "Corundum"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Smoothness",
+                  "propertyKey": "weapon_recoil_smoothness"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Handling",
+                  "propertyKey": "weapon_recoil_handling"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Kick",
+                  "propertyKey": "weapon_recoil_kick"
+                }
+              ]
+            },
+            {
+              "name": "Wiring",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.02,
+                  "minQuality": 0,
+                  "resourceName": "Copper"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.88,
+                  "modifierAtEnd": 1.12,
+                  "propertyName": "Fire Rate",
+                  "propertyKey": "weapon_firerate"
+                }
+              ]
+            },
+            {
+              "name": "Lenses",
+              "options": [
+                {
+                  "type": "item",
+                  "quantity": 1,
+                  "minQuality": 0,
+                  "modifiers": null,
+                  "itemName": "Dolivine"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.925,
+                  "modifierAtEnd": 1.075,
+                  "propertyName": "Impact Force",
+                  "propertyKey": "weapon_damage"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "productName": "Model-K2 \"Adder Camo\" Rifle",
+      "manufacturer": "PH Associated Science and Development"
+    },
+    {
+      "guid": "83c88ff5-eff3-4e65-9ae6-382149a41525",
+      "tag": "BP_CRAFT_asad_rifle_energy_01_lr02",
+      "productEntityClass": "94266e97-02ed-43b1-a69d-c38a61d0373f",
+      "gear": "fpsgear",
+      "type": "weapons",
+      "subtype": "rifle",
+      "tiers": [
+        {
+          "craftTimeSeconds": 150,
+          "slots": [
+            {
+              "name": "Frame",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.04,
+                  "minQuality": 0,
+                  "resourceName": "Corundum"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Smoothness",
+                  "propertyKey": "weapon_recoil_smoothness"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Handling",
+                  "propertyKey": "weapon_recoil_handling"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Kick",
+                  "propertyKey": "weapon_recoil_kick"
+                }
+              ]
+            },
+            {
+              "name": "Wiring",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.02,
+                  "minQuality": 0,
+                  "resourceName": "Copper"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.88,
+                  "modifierAtEnd": 1.12,
+                  "propertyName": "Fire Rate",
+                  "propertyKey": "weapon_firerate"
+                }
+              ]
+            },
+            {
+              "name": "Lenses",
+              "options": [
+                {
+                  "type": "item",
+                  "quantity": 1,
+                  "minQuality": 0,
+                  "modifiers": null,
+                  "itemName": "Dolivine"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.925,
+                  "modifierAtEnd": 1.075,
+                  "propertyName": "Impact Force",
+                  "propertyKey": "weapon_damage"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "productName": "Model-K2 \"Urban Camo\" Rifle",
+      "manufacturer": "PH Associated Science and Development"
+    },
+    {
+      "guid": "5fa63ad1-cbb6-4e31-a3c4-2aeaa78dcb63",
+      "tag": "BP_CRAFT_asad_rifle_energy_01_lr03",
+      "productEntityClass": "480ba8da-34fe-4df9-b14c-ff05fa4249c8",
+      "gear": "fpsgear",
+      "type": "weapons",
+      "subtype": "rifle",
+      "tiers": [
+        {
+          "craftTimeSeconds": 150,
+          "slots": [
+            {
+              "name": "Frame",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.04,
+                  "minQuality": 0,
+                  "resourceName": "Corundum"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Smoothness",
+                  "propertyKey": "weapon_recoil_smoothness"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Handling",
+                  "propertyKey": "weapon_recoil_handling"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Kick",
+                  "propertyKey": "weapon_recoil_kick"
+                }
+              ]
+            },
+            {
+              "name": "Wiring",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.02,
+                  "minQuality": 0,
+                  "resourceName": "Copper"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.88,
+                  "modifierAtEnd": 1.12,
+                  "propertyName": "Fire Rate",
+                  "propertyKey": "weapon_firerate"
+                }
+              ]
+            },
+            {
+              "name": "Lenses",
+              "options": [
+                {
+                  "type": "item",
+                  "quantity": 1,
+                  "minQuality": 0,
+                  "modifiers": null,
+                  "itemName": "Dolivine"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.925,
+                  "modifierAtEnd": 1.075,
+                  "propertyName": "Impact Force",
+                  "propertyKey": "weapon_damage"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "productName": "Model-K2 \"Dire Camo\" Rifle",
+      "manufacturer": "PH Associated Science and Development"
+    },
+    {
+      "guid": "b76bf754-5eb2-4ef2-9fa8-acbab425096b",
+      "tag": "BP_CRAFT_asad_rifle_energy_01_lr04",
+      "productEntityClass": "77d8ebc1-3eda-4155-b602-18ce51959e75",
+      "gear": "fpsgear",
+      "type": "weapons",
+      "subtype": "rifle",
+      "tiers": [
+        {
+          "craftTimeSeconds": 150,
+          "slots": [
+            {
+              "name": "Frame",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.04,
+                  "minQuality": 0,
+                  "resourceName": "Corundum"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Smoothness",
+                  "propertyKey": "weapon_recoil_smoothness"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Handling",
+                  "propertyKey": "weapon_recoil_handling"
+                },
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 1.4,
+                  "modifierAtEnd": 0.6,
+                  "propertyName": "Recoil Kick",
+                  "propertyKey": "weapon_recoil_kick"
+                }
+              ]
+            },
+            {
+              "name": "Wiring",
+              "options": [
+                {
+                  "type": "resource",
+                  "quantity": 0.02,
+                  "minQuality": 0,
+                  "resourceName": "Copper"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.88,
+                  "modifierAtEnd": 1.12,
+                  "propertyName": "Fire Rate",
+                  "propertyKey": "weapon_firerate"
+                }
+              ]
+            },
+            {
+              "name": "Lenses",
+              "options": [
+                {
+                  "type": "item",
+                  "quantity": 1,
+                  "minQuality": 0,
+                  "modifiers": null,
+                  "itemName": "Dolivine"
+                }
+              ],
+              "modifiers": [
+                {
+                  "startQuality": 0,
+                  "endQuality": 1000,
+                  "modifierAtStart": 0.925,
+                  "modifierAtEnd": 1.075,
+                  "propertyName": "Impact Force",
+                  "propertyKey": "weapon_damage"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "productName": "Model-K2 \"Copse Camo\" Rifle",
       "manufacturer": "PH Associated Science and Development"
     },
     {

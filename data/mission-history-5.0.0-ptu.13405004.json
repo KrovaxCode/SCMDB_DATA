@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "ptu",
-  "current_version": "5.0.0-ptu.13392454",
-  "generated_at": "2026-12-10T01:21:25Z",
+  "current_version": "5.0.0-ptu.13405004",
+  "generated_at": "2026-12-10T22:43:32Z",
   "versions_seen": [
     "4.10.0",
     "4.10.1",
@@ -7692,6 +7692,10 @@
       "last_seen": "5.0.0"
     },
     "fc1d77fc-94a9-49f3-b937-995958991bf4": {
+      "first_seen": "5.0.0",
+      "last_seen": "5.0.0"
+    },
+    "a60e8977-931c-4347-92c2-2235ba16d93f": {
       "first_seen": "5.0.0",
       "last_seen": "5.0.0"
     }

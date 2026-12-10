@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0-ptu.13392454",
+  "version": "5.0.0-ptu.13405004",
   "scopes": {
     "d31bd373-35ab-4ea4-b0a7-0ccc867ef082": {
       "scopeName": "FactionReputation",
@@ -1900,55 +1900,6 @@
       "planet": null,
       "moon": null
     },
-    "89a008e35ed9": {
-      "name": "Rayari Anvik Research Outpost",
-      "type": "Outpost",
-      "system": "Stanton",
-      "planet": "microTech",
-      "moon": "Calliope"
-    },
-    "e69a2518b584": {
-      "name": "Rayari Kaltag Research Outpost",
-      "type": "Outpost",
-      "system": "Stanton",
-      "planet": "microTech",
-      "moon": "Calliope"
-    },
-    "57d5a7e2054f": {
-      "name": "Rayari Cantwell Research Outpost",
-      "type": "Outpost",
-      "system": "Stanton",
-      "planet": "microTech",
-      "moon": "Clio"
-    },
-    "d51d9286b7ea": {
-      "name": "Rayari Deltana Research Outpost",
-      "type": "Outpost",
-      "system": "Stanton",
-      "planet": "microTech",
-      "moon": null
-    },
-    "89f756053640": {
-      "name": "Hickes Research Outpost",
-      "type": "Outpost",
-      "system": "Stanton",
-      "planet": "Crusader",
-      "moon": "Cellin"
-    },
-    "f5d285444203": {
-      "name": "Deakins Research Outpost",
-      "type": "Outpost",
-      "system": "Stanton",
-      "planet": "Crusader",
-      "moon": "Yela"
-    },
-    "8a9af4c27255": {
-      "name": "Rayari McGrath Research Outpost",
-      "type": "Outpost",
-      "system": "Stanton",
-      "planet": "microTech",
-      "moon": "Clio"
-    },
     "ef0e5e890240": {
       "name": "Rayari Anvik Research Outpost",
       "type": "Destination",
@@ -1994,6 +1945,55 @@
     "2e8a69953ce4": {
       "name": "Rayari McGrath Research Outpost",
       "type": "Destination",
+      "system": "Stanton",
+      "planet": "microTech",
+      "moon": "Clio"
+    },
+    "89a008e35ed9": {
+      "name": "Rayari Anvik Research Outpost",
+      "type": "Outpost",
+      "system": "Stanton",
+      "planet": "microTech",
+      "moon": "Calliope"
+    },
+    "e69a2518b584": {
+      "name": "Rayari Kaltag Research Outpost",
+      "type": "Outpost",
+      "system": "Stanton",
+      "planet": "microTech",
+      "moon": "Calliope"
+    },
+    "57d5a7e2054f": {
+      "name": "Rayari Cantwell Research Outpost",
+      "type": "Outpost",
+      "system": "Stanton",
+      "planet": "microTech",
+      "moon": "Clio"
+    },
+    "d51d9286b7ea": {
+      "name": "Rayari Deltana Research Outpost",
+      "type": "Outpost",
+      "system": "Stanton",
+      "planet": "microTech",
+      "moon": null
+    },
+    "89f756053640": {
+      "name": "Hickes Research Outpost",
+      "type": "Outpost",
+      "system": "Stanton",
+      "planet": "Crusader",
+      "moon": "Cellin"
+    },
+    "f5d285444203": {
+      "name": "Deakins Research Outpost",
+      "type": "Outpost",
+      "system": "Stanton",
+      "planet": "Crusader",
+      "moon": "Yela"
+    },
+    "8a9af4c27255": {
+      "name": "Rayari McGrath Research Outpost",
+      "type": "Outpost",
       "system": "Stanton",
       "planet": "microTech",
       "moon": "Clio"
@@ -14507,19 +14507,27 @@
         },
         {
           "blueprintRecord": "239defef-6b7f-4755-95af-7b3a7a4f6f25",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "638bd3cb-1530-47e3-ac78-8a63ce39bbfe",
+          "name": "Hellion \"Adder Camo\" Pistol"
         },
         {
           "blueprintRecord": "cd8737db-9887-453d-bfdc-799c6f956455",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "44dc46eb-2c3c-41cd-9358-4abbb05009c4",
+          "name": "Hellion \"Urban Camo\" Pistol"
         },
         {
           "blueprintRecord": "b831abca-60ec-42e7-84a7-b394190e19e9",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "0dd7146a-9742-4a20-b1a0-de5e420589c6",
+          "name": "Hellion \"Dire Camo\" Pistol"
         },
         {
           "blueprintRecord": "77f83427-a4a0-433f-89df-c6b9655b6dbc",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "c3e2d874-d300-4848-bc5e-d49532ef558e",
+          "name": "Hellion \"Copse Camo\" Pistol"
         },
         {
           "blueprintRecord": "62b6f4f4-d88f-4769-8449-ca132b95a036",
@@ -14565,19 +14573,27 @@
         },
         {
           "blueprintRecord": "deac8e25-1872-4bc2-94e1-f5c9ac871e07",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "5905acf9-e338-4737-8b16-73fc43d0ba9c",
+          "name": "Model-K2 \"Adder Camo\" Rifle"
         },
         {
           "blueprintRecord": "83c88ff5-eff3-4e65-9ae6-382149a41525",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "94266e97-02ed-43b1-a69d-c38a61d0373f",
+          "name": "Model-K2 \"Urban Camo\" Rifle"
         },
         {
           "blueprintRecord": "5fa63ad1-cbb6-4e31-a3c4-2aeaa78dcb63",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "480ba8da-34fe-4df9-b14c-ff05fa4249c8",
+          "name": "Model-K2 \"Dire Camo\" Rifle"
         },
         {
           "blueprintRecord": "b76bf754-5eb2-4ef2-9fa8-acbab425096b",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "77d8ebc1-3eda-4155-b602-18ce51959e75",
+          "name": "Model-K2 \"Copse Camo\" Rifle"
         },
         {
           "blueprintRecord": "abd61602-b3c4-4016-9e2d-4feed7680bdc",
@@ -21930,10 +21946,6 @@
       "MISC Hull A",
       "MISC Prospector",
       "RSI Mantis"
-    ],
-    "f2f6b104ca6a": [
-      "Aegis Idris-M",
-      "Aegis Idris-P"
     ],
     "4e4dd6e126e4": [
       "Aegis Vanguard Harbinger",
@@ -85505,177 +85517,6 @@
       "factionRewardsIndex": 85
     },
     {
-      "id": "1c0a7a17-4748-42a4-9ac6-7797b8ecd6d3",
-      "debugName": "Refueling_Nyx_Both_Captial_Rank5",
-      "category": "career",
-      "missionType": "Refueling",
-      "missionTypeKey": "@refueling_ui_Login_Refuel",
-      "title": "CRITICAL REFUEL REQUEST: [SHIP]",
-      "description": "Hi,\\n\\nAnother day another beacon. There's a <EM4>[SHIP]</EM4> looking to be topped up with [FUELTYPE] at <EM4>[LOCATION]</EM4>.  The client vessel will pay you at the rate of [REFUELREQUEST], and as a United Wayfarers Club contractor, you will also qualify for the UWC service fee listed above upon completion.\\n\\nI can't lie: it's a nasty place to get stuck and a worse place to get caught by surprise. We've lost good people out there - even the ones who got lucky made it home with pieces missing.\\n\\nIf you decide to take the job, do me a favor and keep everything peeled. If you've got a buddy with time to spare, maybe reach out for a little back-up.\\n\\nMaybe I'm being paranoid, but that doesn't mean they're not out to get you, as Momma Deloit used to say. \\n\\nActually she never said that - but I'm pretty sure she would if she did this for a living.\\n\\nJust do the job and get home safe, okay?\\n\\nDina Deloit\\nDispatch Hub\\nUnited Wayfarers Club\\n\"We’ve got your back\"",
-      "factionGuid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-      "contractorName": "United Wayfarers Club",
-      "contractorNameKey": "@UWC_From",
-      "canBeShared": true,
-      "illegal": false,
-      "timeToComplete": 27.8,
-      "locations": [
-        "2bfaa11ff510",
-        "09d6ce156e8f",
-        "9542fdb52c04",
-        "698deb941a6c",
-        "3ec889190196",
-        "1b514e20ca22"
-      ],
-      "destinations": null,
-      "locationSets": null,
-      "prerequisites": {
-        "completedContractTags": {
-          "requiredCountValue": 1,
-          "tags": [
-            "aa0afe9f-bf9e-4115-88b7-5057e2f4ba73"
-          ]
-        },
-        "locality": [
-          {
-            "name": "Nyx"
-          }
-        ]
-      },
-      "pyroRegion": null,
-      "rewardUEC": 145250,
-      "buyIn": null,
-      "minStanding": {
-        "guid": "1f7f050b-2bed-4f1e-806b-1988c5f09017",
-        "name": "Head Contractor",
-        "minReputation": 10250,
-        "nameKey": "RepScope_Contractor_Rank5",
-        "scopeName": "FactionReputation",
-        "scopeDisplayName": "Standing",
-        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
-        "includeWhenSharing": false,
-        "factions": [
-          {
-            "guid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-            "name": "United Wayfarers Club"
-          }
-        ]
-      },
-      "maxStanding": {
-        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
-        "name": "Elite Contractor",
-        "minReputation": 21150,
-        "nameKey": "RepScope_Contractor_Rank6",
-        "scopeName": "FactionReputation",
-        "scopeDisplayName": "Standing",
-        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
-        "includeWhenSharing": false,
-        "factions": [
-          {
-            "guid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-            "name": "United Wayfarers Club"
-          }
-        ]
-      },
-      "shipEncounters": {
-        "spawnConfig": {
-          "groups": [
-            {
-              "role": "RecipientShip",
-              "poolId": "f2f6b104ca6a",
-              "waves": [
-                {
-                  "name": "RecipientShip",
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "f2f6b104ca6a",
-                      "minCount": 1,
-                      "maxCount": 1
-                    }
-                  ]
-                }
-              ],
-              "classification": "civilian"
-            },
-            {
-              "role": "TargetSpawnDescriptions",
-              "poolId": "4e4dd6e126e4",
-              "waves": [
-                {
-                  "name": null,
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "4e4dd6e126e4",
-                      "minCount": 1,
-                      "maxCount": 1,
-                      "cargoManifest": "mixedcargo_generic_lowvalue_minimalcargo"
-                    }
-                  ]
-                }
-              ],
-              "spawnChance": 15.0,
-              "classification": "criminal"
-            }
-          ],
-          "waveDelay": null,
-          "numberOfWaves": null,
-          "totalMinShips": 2,
-          "totalMaxShips": 2
-        }
-      },
-      "propertyValues": {
-        "FuelRate": 960,
-        "QTFuelRate": 2160,
-        "QTFuel": 30,
-        "HydrogenFuel": 60
-      },
-      "subContractIds": null,
-      "parentDebugName": null,
-      "parentId": null,
-      "subContractIndex": null,
-      "titleKey": "@UWC_Refueling_high_title_001",
-      "descriptionKey": "@UWC_Refueling_high_desc_001",
-      "availableSystems": [
-        "Nyx"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "819a9851-9c2e-4a24-872b-b860331d32d0",
-          "chance": 1,
-          "poolName": "BP_REWARDS_FuelNozzle",
-          "trigger": "complete"
-        }
-      ],
-      "haulingOrders": null,
-      "tokenSubstitutions": {
-        "FuelType": "@FuelType_Both",
-        "RefuelRequest": "@RefuelRequest_Both",
-        "ReputationRank": "@RepScope_Contractor_Rank5"
-      },
-      "descriptionLocKey": "UWC_Refueling_high_desc_001",
-      "titleLocKey": "UWC_Refueling_high_title_001",
-      "onceOnly": false,
-      "maxPlayersPerInstance": 1,
-      "availableInPrison": false,
-      "canReacceptAfterAbandoning": false,
-      "canReacceptAfterFailing": false,
-      "hasPersonalCooldown": false,
-      "personalCooldownTime": 1,
-      "abandonedCooldownTime": 1,
-      "hideInMobiGlas": false,
-      "systems": [
-        "Nyx"
-      ],
-      "partialRewardPayoutIndex": 0,
-      "availabilityIndex": 0,
-      "factionRewardsIndex": 85
-    },
-    {
       "id": "3ddfed2f-1c73-43dd-832b-66e683d553db",
       "debugName": "Refueling_Nyx_Hydrogen_2XL_Rank5",
       "category": "career",
@@ -85860,523 +85701,6 @@
       "hideInMobiGlas": false,
       "systems": [
         "Nyx"
-      ],
-      "partialRewardPayoutIndex": 0,
-      "availabilityIndex": 0,
-      "factionRewardsIndex": 85
-    },
-    {
-      "id": "9262cdc6-6033-4364-a0f4-103713494a05",
-      "debugName": "Refueling_Pyro_Both_Captial_Rank5",
-      "category": "career",
-      "missionType": "Refueling",
-      "missionTypeKey": "@refueling_ui_Login_Refuel",
-      "title": "CRITICAL REFUEL REQUEST: [SHIP]",
-      "description": "Hi,\\n\\nAnother day another beacon. There's a <EM4>[SHIP]</EM4> looking to be topped up with [FUELTYPE] at <EM4>[LOCATION]</EM4>.  The client vessel will pay you at the rate of [REFUELREQUEST], and as a United Wayfarers Club contractor, you will also qualify for the UWC service fee listed above upon completion.\\n\\nI can't lie: it's a nasty place to get stuck and a worse place to get caught by surprise. We've lost good people out there - even the ones who got lucky made it home with pieces missing.\\n\\nIf you decide to take the job, do me a favor and keep everything peeled. If you've got a buddy with time to spare, maybe reach out for a little back-up.\\n\\nMaybe I'm being paranoid, but that doesn't mean they're not out to get you, as Momma Deloit used to say. \\n\\nActually she never said that - but I'm pretty sure she would if she did this for a living.\\n\\nJust do the job and get home safe, okay?\\n\\nDina Deloit\\nDispatch Hub\\nUnited Wayfarers Club\\n\"We’ve got your back\"",
-      "factionGuid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-      "contractorName": "United Wayfarers Club",
-      "contractorNameKey": "@UWC_From",
-      "canBeShared": true,
-      "illegal": false,
-      "timeToComplete": 34.8,
-      "locations": [
-        "d98be76a2d65",
-        "e3613b0e03ea",
-        "ae943691e11e",
-        "fdf2dd62b6ce",
-        "2095e9ce55be",
-        "dd1d9574988c",
-        "8a6be4a948fa",
-        "f2dd5bcb3e31",
-        "1031d1c3fd1c",
-        "e1cc9206c90b",
-        "2560c0692324",
-        "70bbcb834007",
-        "e865decfb890",
-        "6e9983a50bf5",
-        "0a35ab4f2f9c",
-        "654572d92820",
-        "671881bc5e5f",
-        "734187a92356",
-        "61ff5d4d940c",
-        "3bea8dfc6df9",
-        "82dd6905d19f",
-        "ffce094ee02b",
-        "36bd61c4de03",
-        "2b0a9130bf2d",
-        "e2576e1c954b",
-        "bb2b2ec487c7",
-        "aaf8326871d5",
-        "99625b28af25",
-        "0b601241629d",
-        "8c8acae1dfba",
-        "799f719e00eb",
-        "4003afc3ae50",
-        "9b2f41b36fc1",
-        "5794e71a2b5c",
-        "75262d3421ac",
-        "1e5c0943e6aa",
-        "14dd6512bd79",
-        "87df153e357d",
-        "14f068c4cf1e",
-        "8d294dbba0c1",
-        "c6cc3775bece",
-        "df3877362402",
-        "739a414c9317",
-        "b645314e875f",
-        "6eb60cc29dc8",
-        "1f69f43be34a",
-        "ab9e3c73b7c1",
-        "1a3241d984d1",
-        "47a1178da466",
-        "f34aa4a6727f",
-        "434b73881761",
-        "ec09d2d5fa60",
-        "15a8ecd9c021",
-        "4a2110ddf91a",
-        "6f26f5f7e6f8",
-        "597a715ad376",
-        "f7f544c852fe",
-        "6b08cae86484",
-        "8a1f3c5254df",
-        "6e602a962d63",
-        "91ba1294f0c7",
-        "db6dc2b41642",
-        "f97502750aaa",
-        "dada1e5e9bac",
-        "d52bf94f2aa5",
-        "17dbbaa0dc4c",
-        "7885cd7dee7b",
-        "a5fb0455296a",
-        "a8f7a331db69",
-        "fa4736059d3a",
-        "c15b0d309d71",
-        "0b029b4a145d",
-        "f54ea4197aaf",
-        "2b1e0a1809ca",
-        "e61e33d946be",
-        "a58611e13eb0",
-        "fe5dbd786e80",
-        "37642e018fbc",
-        "4431dffef72e",
-        "30242d67418a",
-        "146ef7e3c5d7",
-        "01d7d67aabc1",
-        "923414978cb1",
-        "974709d7189f",
-        "1f27fb0c91ac",
-        "dfdcc01fa632",
-        "4c18ab0273c6",
-        "94b733610862",
-        "faeeb9fd0d25",
-        "4ade8d4cea83"
-      ],
-      "destinations": null,
-      "locationSets": null,
-      "prerequisites": {
-        "completedContractTags": {
-          "requiredCountValue": 1,
-          "tags": [
-            "aa0afe9f-bf9e-4115-88b7-5057e2f4ba73"
-          ]
-        },
-        "locality": [
-          {
-            "name": "Pyro"
-          },
-          {
-            "name": "RegionA"
-          },
-          {
-            "name": "RegionB"
-          },
-          {
-            "name": "RegionC"
-          },
-          {
-            "name": "RegionD"
-          }
-        ]
-      },
-      "pyroRegion": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "rewardUEC": 182000,
-      "buyIn": null,
-      "minStanding": {
-        "guid": "1f7f050b-2bed-4f1e-806b-1988c5f09017",
-        "name": "Head Contractor",
-        "minReputation": 10250,
-        "nameKey": "RepScope_Contractor_Rank5",
-        "scopeName": "FactionReputation",
-        "scopeDisplayName": "Standing",
-        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
-        "includeWhenSharing": false,
-        "factions": [
-          {
-            "guid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-            "name": "United Wayfarers Club"
-          }
-        ]
-      },
-      "maxStanding": {
-        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
-        "name": "Elite Contractor",
-        "minReputation": 21150,
-        "nameKey": "RepScope_Contractor_Rank6",
-        "scopeName": "FactionReputation",
-        "scopeDisplayName": "Standing",
-        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
-        "includeWhenSharing": false,
-        "factions": [
-          {
-            "guid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-            "name": "United Wayfarers Club"
-          }
-        ]
-      },
-      "shipEncounters": {
-        "spawnConfig": {
-          "groups": [
-            {
-              "role": "RecipientShip",
-              "poolId": "f2f6b104ca6a",
-              "waves": [
-                {
-                  "name": "RecipientShip",
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "f2f6b104ca6a",
-                      "minCount": 1,
-                      "maxCount": 1
-                    }
-                  ]
-                }
-              ],
-              "classification": "civilian"
-            },
-            {
-              "role": "TargetSpawnDescriptions",
-              "poolId": "4e4dd6e126e4",
-              "waves": [
-                {
-                  "name": null,
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "4e4dd6e126e4",
-                      "minCount": 1,
-                      "maxCount": 1,
-                      "cargoManifest": "mixedcargo_generic_lowvalue_minimalcargo"
-                    }
-                  ]
-                }
-              ],
-              "spawnChance": 15.0,
-              "classification": "criminal"
-            }
-          ],
-          "waveDelay": null,
-          "numberOfWaves": null,
-          "totalMinShips": 2,
-          "totalMaxShips": 2
-        }
-      },
-      "propertyValues": {
-        "FuelRate": 960,
-        "QTFuelRate": 2160,
-        "QTFuel": 30,
-        "HydrogenFuel": 60
-      },
-      "subContractIds": [
-        "745456b3-b157-49bb-8c86-3e056bf11f22",
-        "dfd66391-7aa0-4206-ab19-d819233e45f3",
-        "b7b8f5b2-52cd-4dd9-a662-69a8d25b34db"
-      ],
-      "parentDebugName": null,
-      "parentId": null,
-      "subContractIndex": null,
-      "titleKey": "@UWC_Refueling_high_title_001",
-      "descriptionKey": "@UWC_Refueling_high_desc_001",
-      "availableSystems": [
-        "Pyro"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "819a9851-9c2e-4a24-872b-b860331d32d0",
-          "chance": 1,
-          "poolName": "BP_REWARDS_FuelNozzle",
-          "trigger": "complete"
-        }
-      ],
-      "haulingOrders": null,
-      "tokenSubstitutions": {
-        "FuelType": "@FuelType_Both",
-        "RefuelRequest": "@RefuelRequest_Both",
-        "ReputationRank": "@RepScope_Contractor_Rank5"
-      },
-      "descriptionLocKey": "UWC_Refueling_high_desc_001",
-      "titleLocKey": "UWC_Refueling_high_title_001",
-      "debugNames": [
-        "Refueling_Pyro_Both_Captial_Rank5",
-        "Refueling_Pyro_Both_Captial_Rank5_0",
-        "Refueling_Pyro_Both_Captial_Rank5_1",
-        "Refueling_Pyro_Both_Captial_Rank5_2"
-      ],
-      "contractDefinitionIds": [
-        "9262cdc6-6033-4364-a0f4-103713494a05",
-        "745456b3-b157-49bb-8c86-3e056bf11f22",
-        "dfd66391-7aa0-4206-ab19-d819233e45f3",
-        "b7b8f5b2-52cd-4dd9-a662-69a8d25b34db"
-      ],
-      "onceOnly": false,
-      "maxPlayersPerInstance": 1,
-      "availableInPrison": false,
-      "canReacceptAfterAbandoning": false,
-      "canReacceptAfterFailing": false,
-      "hasPersonalCooldown": false,
-      "personalCooldownTime": 1,
-      "abandonedCooldownTime": 1,
-      "hideInMobiGlas": false,
-      "systems": [
-        "Pyro"
-      ],
-      "partialRewardPayoutIndex": 0,
-      "availabilityIndex": 0,
-      "factionRewardsIndex": 85
-    },
-    {
-      "id": "422acb7c-0666-452a-b259-29941012370e",
-      "debugName": "Refueling_Stanton_Both_Captial_Rank5",
-      "category": "career",
-      "missionType": "Refueling",
-      "missionTypeKey": "@refueling_ui_Login_Refuel",
-      "title": "CRITICAL REFUEL REQUEST: [SHIP]",
-      "description": "Hi,\\n\\nAnother day another beacon. There's a <EM4>[SHIP]</EM4> looking to be topped up with [FUELTYPE] at <EM4>[LOCATION]</EM4>.  The client vessel will pay you at the rate of [REFUELREQUEST], and as a United Wayfarers Club contractor, you will also qualify for the UWC service fee listed above upon completion.\\n\\nI can't lie: it's a nasty place to get stuck and a worse place to get caught by surprise. We've lost good people out there - even the ones who got lucky made it home with pieces missing.\\n\\nIf you decide to take the job, do me a favor and keep everything peeled. If you've got a buddy with time to spare, maybe reach out for a little back-up.\\n\\nMaybe I'm being paranoid, but that doesn't mean they're not out to get you, as Momma Deloit used to say. \\n\\nActually she never said that - but I'm pretty sure she would if she did this for a living.\\n\\nJust do the job and get home safe, okay?\\n\\nDina Deloit\\nDispatch Hub\\nUnited Wayfarers Club\\n\"We’ve got your back\"",
-      "factionGuid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-      "contractorName": "United Wayfarers Club",
-      "contractorNameKey": "@UWC_From",
-      "canBeShared": true,
-      "illegal": false,
-      "timeToComplete": 18.4,
-      "locations": [
-        "0220fb9c67d4",
-        "0a75393be9ca",
-        "35c3ed47bd36",
-        "11a4696ac43c",
-        "e2c9d59de95f",
-        "15a181728888",
-        "99c43e1e85bd",
-        "648636bf0041",
-        "bced3e1d984f",
-        "c72718053d50",
-        "c664d65bf1a8",
-        "dc082238a5f2",
-        "b5224145ba6b",
-        "7376a9a337a5",
-        "46e296ad90af",
-        "55dbe3c9968f",
-        "00ba64989794",
-        "4eb4aebdcc37",
-        "6e5b52f73ed4",
-        "ca4a689496af",
-        "71259e487239",
-        "71cd00a8ecf3",
-        "51333e9154e0",
-        "b1572c3ed9f8",
-        "b912c365e93a",
-        "a80b025c0a8d",
-        "982f0ea2ac70",
-        "7fcf0a839ccf",
-        "960c8cc0f396",
-        "a04622ab97b4",
-        "25aa2c378538",
-        "675b12c67264",
-        "e5f28a5b940d",
-        "57af51fd4c53",
-        "705704694b60",
-        "2926c9ad408c"
-      ],
-      "destinations": null,
-      "locationSets": null,
-      "prerequisites": {
-        "completedContractTags": {
-          "requiredCountValue": 1,
-          "tags": [
-            "aa0afe9f-bf9e-4115-88b7-5057e2f4ba73"
-          ]
-        },
-        "locality": [
-          {
-            "name": "Stanton"
-          },
-          {
-            "name": "Stanton1"
-          },
-          {
-            "name": "Stanton2"
-          },
-          {
-            "name": "Stanton3"
-          },
-          {
-            "name": "Stanton4"
-          }
-        ]
-      },
-      "pyroRegion": null,
-      "rewardUEC": 96250,
-      "buyIn": null,
-      "minStanding": {
-        "guid": "1f7f050b-2bed-4f1e-806b-1988c5f09017",
-        "name": "Head Contractor",
-        "minReputation": 10250,
-        "nameKey": "RepScope_Contractor_Rank5",
-        "scopeName": "FactionReputation",
-        "scopeDisplayName": "Standing",
-        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
-        "includeWhenSharing": false,
-        "factions": [
-          {
-            "guid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-            "name": "United Wayfarers Club"
-          }
-        ]
-      },
-      "maxStanding": {
-        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
-        "name": "Elite Contractor",
-        "minReputation": 21150,
-        "nameKey": "RepScope_Contractor_Rank6",
-        "scopeName": "FactionReputation",
-        "scopeDisplayName": "Standing",
-        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
-        "includeWhenSharing": false,
-        "factions": [
-          {
-            "guid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-            "name": "United Wayfarers Club"
-          }
-        ]
-      },
-      "shipEncounters": {
-        "spawnConfig": {
-          "groups": [
-            {
-              "role": "RecipientShip",
-              "poolId": "f2f6b104ca6a",
-              "waves": [
-                {
-                  "name": "RecipientShip",
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "f2f6b104ca6a",
-                      "minCount": 1,
-                      "maxCount": 1
-                    }
-                  ]
-                }
-              ],
-              "classification": "civilian"
-            },
-            {
-              "role": "TargetSpawnDescriptions",
-              "poolId": "4e4dd6e126e4",
-              "waves": [
-                {
-                  "name": null,
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "4e4dd6e126e4",
-                      "minCount": 1,
-                      "maxCount": 1,
-                      "cargoManifest": "mixedcargo_generic_lowvalue_minimalcargo"
-                    }
-                  ]
-                }
-              ],
-              "spawnChance": 15.0,
-              "classification": "criminal"
-            }
-          ],
-          "waveDelay": null,
-          "numberOfWaves": null,
-          "totalMinShips": 2,
-          "totalMaxShips": 2
-        }
-      },
-      "propertyValues": {
-        "FuelRate": 960,
-        "QTFuelRate": 2160,
-        "QTFuel": 30,
-        "HydrogenFuel": 60
-      },
-      "subContractIds": [
-        "8e79271c-6ac5-4be8-9b3a-530fae9dc524",
-        "ee9b1d53-f356-499f-83ab-b02eed9461c7",
-        "192e34a7-a02e-4f26-b5d0-244cfa6c43ce"
-      ],
-      "parentDebugName": null,
-      "parentId": null,
-      "subContractIndex": null,
-      "titleKey": "@UWC_Refueling_high_title_001",
-      "descriptionKey": "@UWC_Refueling_high_desc_001",
-      "availableSystems": [
-        "Stanton"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "819a9851-9c2e-4a24-872b-b860331d32d0",
-          "chance": 1,
-          "poolName": "BP_REWARDS_FuelNozzle",
-          "trigger": "complete"
-        }
-      ],
-      "haulingOrders": null,
-      "tokenSubstitutions": {
-        "FuelType": "@FuelType_Both",
-        "RefuelRequest": "@RefuelRequest_Both",
-        "ReputationRank": "@RepScope_Contractor_Rank5"
-      },
-      "descriptionLocKey": "UWC_Refueling_high_desc_001",
-      "titleLocKey": "UWC_Refueling_high_title_001",
-      "debugNames": [
-        "Refueling_Stanton_Both_Captial_Rank5",
-        "Refueling_Stanton_Both_Captial_Rank5_0",
-        "Refueling_Stanton_Both_Captial_Rank5_1",
-        "Refueling_Stanton_Both_Captial_Rank5_2"
-      ],
-      "contractDefinitionIds": [
-        "422acb7c-0666-452a-b259-29941012370e",
-        "8e79271c-6ac5-4be8-9b3a-530fae9dc524",
-        "ee9b1d53-f356-499f-83ab-b02eed9461c7",
-        "192e34a7-a02e-4f26-b5d0-244cfa6c43ce"
-      ],
-      "onceOnly": false,
-      "maxPlayersPerInstance": 1,
-      "availableInPrison": false,
-      "canReacceptAfterAbandoning": false,
-      "canReacceptAfterFailing": false,
-      "hasPersonalCooldown": false,
-      "personalCooldownTime": 1,
-      "abandonedCooldownTime": 1,
-      "hideInMobiGlas": false,
-      "systems": [
-        "Stanton"
       ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
@@ -139083,7 +138407,14 @@
       "canBeShared": true,
       "illegal": false,
       "timeToComplete": 25,
-      "locations": null,
+      "locations": [
+        "2bfaa11ff510",
+        "09d6ce156e8f",
+        "9542fdb52c04",
+        "698deb941a6c",
+        "3ec889190196",
+        "1b514e20ca22"
+      ],
       "destinations": null,
       "locationSets": null,
       "prerequisites": {
@@ -139096,7 +138427,12 @@
           "excludedTags": [
             "ab960018-6478-4e5d-9c74-175662c57129"
           ]
-        }
+        },
+        "locality": [
+          {
+            "name": "Nyx"
+          }
+        ]
       },
       "pyroRegion": null,
       "rewardUEC": 86500,
@@ -139143,7 +138479,9 @@
       "subContractIndex": null,
       "titleKey": "@RAIN_intro_name_01",
       "descriptionKey": "@RAIN_intro_desc_01",
-      "availableSystems": null,
+      "availableSystems": [
+        "Nyx"
+      ],
       "completionTags": [
         {
           "count": 1,
@@ -139177,7 +138515,10 @@
       "hasPersonalCooldown": false,
       "personalCooldownTime": 60,
       "abandonedCooldownTime": 1,
-      "hideInMobiGlas": true,
+      "hideInMobiGlas": false,
+      "systems": [
+        "Nyx"
+      ],
       "partialRewardPayoutIndex": 0,
       "availabilityIndex": 0,
       "factionRewardsIndex": 17
@@ -139197,13 +138538,8 @@
       "illegal": false,
       "timeToComplete": 30,
       "locations": [
-        "89a008e35ed9",
-        "e69a2518b584",
-        "57d5a7e2054f",
-        "d51d9286b7ea",
-        "89f756053640",
-        "f5d285444203",
-        "8a9af4c27255"
+        "0220fb9c67d4",
+        "d98be76a2d65"
       ],
       "destinations": [
         "ef0e5e890240",
@@ -139226,34 +138562,9 @@
             "ab960018-6478-4e5d-9c74-175662c57129"
           ]
         },
-        "tagSearchLocations": [
+        "locality": [
           {
-            "system": "Stanton",
-            "planet": "Calliope"
-          },
-          {
-            "system": "Stanton",
-            "planet": "Calliope"
-          },
-          {
-            "system": "Stanton",
-            "planet": "Clio"
-          },
-          {
-            "system": "Stanton",
-            "planet": "microTech"
-          },
-          {
-            "system": "Stanton",
-            "planet": "Cellin"
-          },
-          {
-            "system": "Stanton",
-            "planet": "Yela"
-          },
-          {
-            "system": "Stanton",
-            "planet": "Clio"
+            "name": "StantonAndPyro"
           }
         ]
       },
@@ -139303,6 +138614,7 @@
       "titleKey": "@RAIN_intro_name_01",
       "descriptionKey": "@RAIN_intro_desc_01",
       "availableSystems": [
+        "Pyro",
         "Stanton"
       ],
       "completionTags": [
@@ -139334,6 +138646,7 @@
       "abandonedCooldownTime": 1,
       "hideInMobiGlas": false,
       "systems": [
+        "Pyro",
         "Stanton"
       ],
       "partialRewardPayoutIndex": 0,
@@ -349912,6 +349225,104 @@
       "factionRewardsIndex": 223
     },
     {
+      "id": "a60e8977-931c-4347-92c2-2235ba16d93f",
+      "debugName": "CB_MG_S_Hockrow_RecoverItem_TeachVehicle _VH",
+      "category": "career",
+      "missionType": "Delivery",
+      "missionTypeKey": "@mobiGlas_ui_MissionType_Delivery",
+      "title": "Tools Stolen from Teach's",
+      "description": "Hockrow Agency \\nCase File #RO4E57ES\\nLead Investigator: Arken Mallor\\n\\nCase Summary: \\nThe lead mechanic at Teach's Ship Shop, brother-to-the-owner Clarence Cleever, had to let a mechanic go a few weeks back, and the disgruntled ex-employee made off with his <EM4>personalized set of tools</EM4>. He's had them for decades and is very eager to see their return. That's why he has offered an extra incentive to speed their recovery - a <EM4>MISC PELICAN</EM4>. It's seems the original buyer was a no-show so their loss has become your gain.\\n\\nContract Investigator Actions:\\nRoute to <EM4>[LOCATION]</EM4>, recover the <EM4>missing tool set</EM4> and return them to <EM4>a delivery locker at Teach's Ship Shop</EM4>.\\n\\nAdditional Notes:\\nIt's unclear what hostilities you might encounter while investigating, so I leave it to you to ensure your own safety.",
+      "factionGuid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
+      "contractorName": "Hockrow Agency",
+      "contractorNameKey": "@HockrowAgency_RepUI_Name",
+      "canBeShared": true,
+      "illegal": false,
+      "timeToComplete": 20,
+      "locations": null,
+      "destinations": null,
+      "locationSets": null,
+      "prerequisites": {},
+      "pyroRegion": null,
+      "rewardUEC": 24750,
+      "buyIn": null,
+      "minStanding": {
+        "guid": "a8f635c5-7fc0-4d27-8a08-27bb3476bfb8",
+        "name": "Applicant",
+        "minReputation": 0,
+        "nameKey": "RepScope_Contractor_Rank0",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false,
+        "factions": [
+          {
+            "guid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
+            "name": "Mercenary Guild"
+          }
+        ]
+      },
+      "maxStanding": {
+        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
+        "name": "Elite Contractor",
+        "minReputation": 21150,
+        "nameKey": "RepScope_Contractor_Rank6",
+        "scopeName": "FactionReputation",
+        "scopeDisplayName": "Standing",
+        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
+        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
+        "includeWhenSharing": false,
+        "factions": [
+          {
+            "guid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
+            "name": "Mercenary Guild"
+          }
+        ]
+      },
+      "shipEncounters": null,
+      "propertyValues": null,
+      "subContractIds": null,
+      "parentDebugName": null,
+      "parentId": null,
+      "subContractIndex": null,
+      "titleKey": "@Hockrow_RecoverItem_Teachs_Title_001",
+      "descriptionKey": "@Hockrow_RecoverItem_Teachs_Desc_001",
+      "availableSystems": null,
+      "itemRewards": [
+        {
+          "entityClass": "28eea708-89dd-4a24-8be7-5dd58aabbe70",
+          "name": null,
+          "amount": 1,
+          "sendToPlayerHomeLocation": true,
+          "awardOnlyToMissionOwner": true
+        }
+      ],
+      "haulingOrders": null,
+      "tokenSubstitutions": {
+        "ReputationRank": "@RepScope_Contractor_Rank0"
+      },
+      "descriptionLocKey": "Hockrow_RecoverItem_Teachs_Desc_001",
+      "titleLocKey": "Hockrow_RecoverItem_Teachs_Title_001",
+      "board": {
+        "id": "24e8a749-9629-4190-816d-c8238f18939a",
+        "scope": "SolarSystem",
+        "reach": "Intra-System",
+        "reachKey": "@ContractScope_SolarSystem"
+      },
+      "onceOnly": false,
+      "maxPlayersPerInstance": 1,
+      "availableInPrison": false,
+      "canReacceptAfterAbandoning": false,
+      "canReacceptAfterFailing": false,
+      "hasPersonalCooldown": false,
+      "personalCooldownTime": 1,
+      "abandonedCooldownTime": 1,
+      "hideInMobiGlas": true,
+      "partialRewardPayoutIndex": 0,
+      "availabilityIndex": 0,
+      "factionRewardsIndex": 121
+    },
+    {
       "id": "511b35e2-8dd8-46d7-9ee3-3bb173db4bb3",
       "debugName": "EckhartSecurity_EscortShips_Nyx_Super",
       "category": "career",
@@ -360895,530 +360306,6 @@
       "availabilityIndex": 0
     },
     {
-      "id": "9f22600f-aae7-4470-8f79-a614bb866b2b",
-      "debugName": "Refueling_PyroNyx_Both_CapitalBattle_Rank6",
-      "category": "career",
-      "missionType": "Refueling",
-      "missionTypeKey": "@refueling_ui_Login_Refuel",
-      "title": "URGENT CAPITAL FLEET REFUEL",
-      "description": "DD here - I've got something special for you,\\n\\nI just received a ping from <EM4>[LOCATION]</EM4>. A strike force led by a [SHIP] just dropped into the system and are looking for a fast refuel before heading back out. \\n\\nThey  need [FUELTYPE] asap and will pay [REFUELREQUEST] for it. As a United Wayfarers Club contractor, you will also qualify for the UWC service fee listed above upon completion.\\n\\nI won't lie - I'm more than a little jealous. Getting up close and personal to a ship that big? Should be one to tell the grandkids about.\\n\\nDina Deloit\\nDispatch Hub\\nUnited Wayfarers Club\\n\"We’ve got your back\"",
-      "factionGuid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-      "contractorName": "United Wayfarers Club",
-      "contractorNameKey": "@UWC_From",
-      "canBeShared": true,
-      "illegal": false,
-      "timeToComplete": 49.5,
-      "locations": [
-        "d98be76a2d65",
-        "e3613b0e03ea",
-        "ae943691e11e",
-        "fdf2dd62b6ce",
-        "2095e9ce55be",
-        "dd1d9574988c",
-        "8a6be4a948fa",
-        "f2dd5bcb3e31"
-      ],
-      "destinations": null,
-      "locationSets": null,
-      "prerequisites": {
-        "completedContractTags": {
-          "requiredCountValue": 1,
-          "tags": [
-            "aa0afe9f-bf9e-4115-88b7-5057e2f4ba73"
-          ]
-        },
-        "locality": [
-          {
-            "name": "Pyro"
-          }
-        ]
-      },
-      "pyroRegion": null,
-      "rewardUEC": 401750,
-      "buyIn": null,
-      "minStanding": {
-        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
-        "name": "Elite Contractor",
-        "minReputation": 21150,
-        "nameKey": "RepScope_Contractor_Rank6",
-        "scopeName": "FactionReputation",
-        "scopeDisplayName": "Standing",
-        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
-        "includeWhenSharing": false,
-        "factions": [
-          {
-            "guid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-            "name": "United Wayfarers Club"
-          }
-        ]
-      },
-      "maxStanding": {
-        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
-        "name": "Elite Contractor",
-        "minReputation": 21150,
-        "nameKey": "RepScope_Contractor_Rank6",
-        "scopeName": "FactionReputation",
-        "scopeDisplayName": "Standing",
-        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
-        "includeWhenSharing": false,
-        "factions": [
-          {
-            "guid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-            "name": "United Wayfarers Club"
-          }
-        ]
-      },
-      "shipEncounters": {
-        "spawnConfig": {
-          "groups": [
-            {
-              "role": "RecipientShip",
-              "poolId": "f2f6b104ca6a",
-              "waves": [
-                {
-                  "name": "RecipientShip",
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "f2f6b104ca6a",
-                      "minCount": 1,
-                      "maxCount": 1
-                    }
-                  ]
-                }
-              ],
-              "classification": "civilian"
-            },
-            {
-              "role": "TargetSpawnDescriptions",
-              "poolId": "4e4dd6e126e4",
-              "waves": [
-                {
-                  "name": null,
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "4e4dd6e126e4",
-                      "minCount": 1,
-                      "maxCount": 1,
-                      "cargoManifest": "mixedcargo_generic_lowvalue_minimalcargo"
-                    }
-                  ]
-                }
-              ],
-              "spawnChance": 1.0,
-              "classification": "criminal"
-            },
-            {
-              "role": "RecipientShip2",
-              "poolId": "6071f192b996",
-              "waves": [
-                {
-                  "name": "RecipientShip",
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "6071f192b996",
-                      "minCount": 1,
-                      "maxCount": 1
-                    }
-                  ]
-                }
-              ],
-              "classification": "civilian"
-            },
-            {
-              "role": "RecipientShip3",
-              "poolId": "45a4fd6ab55c",
-              "waves": [
-                {
-                  "name": "RecipientShip",
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "45a4fd6ab55c",
-                      "minCount": 1,
-                      "maxCount": 1
-                    }
-                  ]
-                }
-              ],
-              "classification": "civilian"
-            },
-            {
-              "role": "RecipientShip4",
-              "poolId": "45a4fd6ab55c",
-              "waves": [
-                {
-                  "name": "RecipientShip",
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "45a4fd6ab55c",
-                      "minCount": 1,
-                      "maxCount": 1
-                    }
-                  ]
-                }
-              ],
-              "classification": "civilian"
-            },
-            {
-              "role": "RecipientShip5",
-              "poolId": "45a4fd6ab55c",
-              "waves": [
-                {
-                  "name": "RecipientShip",
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "45a4fd6ab55c",
-                      "minCount": 1,
-                      "maxCount": 1
-                    }
-                  ]
-                }
-              ],
-              "classification": "civilian"
-            }
-          ],
-          "waveDelay": null,
-          "numberOfWaves": null,
-          "totalMinShips": 6,
-          "totalMaxShips": 6
-        }
-      },
-      "propertyValues": {
-        "FuelRate": 960,
-        "QTFuelRate": 2160,
-        "QTFuel": 65,
-        "HydrogenFuel": 116
-      },
-      "subContractIds": [
-        "9799a6e9-456e-45fc-9cb8-b42f7a7b5c69"
-      ],
-      "parentDebugName": null,
-      "parentId": null,
-      "subContractIndex": null,
-      "titleKey": "@UWC_Refuelling_BespokeCapital_Title",
-      "descriptionKey": "@UWC_Refuelling_BespokeCapital_Desc",
-      "availableSystems": [
-        "Pyro"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "819a9851-9c2e-4a24-872b-b860331d32d0",
-          "chance": 1,
-          "poolName": "BP_REWARDS_FuelNozzle",
-          "trigger": "complete"
-        }
-      ],
-      "haulingOrders": null,
-      "tokenSubstitutions": {
-        "FuelType": "@FuelType_Both",
-        "RefuelRequest": "@RefuelRequest_Both",
-        "ReputationRank": "@RepScope_Contractor_Rank6"
-      },
-      "descriptionLocKey": "UWC_Refuelling_BespokeCapital_Desc",
-      "titleLocKey": "UWC_Refuelling_BespokeCapital_Title",
-      "debugNames": [
-        "Refueling_PyroNyx_Both_CapitalBattle_Rank6",
-        "Refueling_PyroNyx_Both_CapitalBattle_Rank6_0"
-      ],
-      "contractDefinitionIds": [
-        "9f22600f-aae7-4470-8f79-a614bb866b2b",
-        "9799a6e9-456e-45fc-9cb8-b42f7a7b5c69"
-      ],
-      "onceOnly": false,
-      "maxPlayersPerInstance": 1,
-      "availableInPrison": false,
-      "canReacceptAfterAbandoning": false,
-      "canReacceptAfterFailing": false,
-      "hasPersonalCooldown": false,
-      "personalCooldownTime": 1,
-      "abandonedCooldownTime": 1,
-      "hideInMobiGlas": false,
-      "systems": [
-        "Pyro"
-      ],
-      "partialRewardPayoutIndex": 0,
-      "availabilityIndex": 0,
-      "factionRewardsIndex": 85
-    },
-    {
-      "id": "ab8e2944-d6cd-425e-a6e4-6a8e1abe61cd",
-      "debugName": "Refueling_Stanton_Both_CaptialReturnToSystem_Rank6",
-      "category": "career",
-      "missionType": "Refueling",
-      "missionTypeKey": "@refueling_ui_Login_Refuel",
-      "title": "URGENT CAPITAL FLEET REFUEL",
-      "description": "DD here - I've got something special for you,\\n\\nI just received a ping from <EM4>[LOCATION]</EM4>. A strike force led by a [SHIP] just dropped into the system and are looking for a fast refuel before heading back out. \\n\\nThey  need [FUELTYPE] asap and will pay [REFUELREQUEST] for it. As a United Wayfarers Club contractor, you will also qualify for the UWC service fee listed above upon completion.\\n\\nI won't lie - I'm more than a little jealous. Getting up close and personal to a ship that big? Should be one to tell the grandkids about.\\n\\nDina Deloit\\nDispatch Hub\\nUnited Wayfarers Club\\n\"We’ve got your back\"",
-      "factionGuid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-      "contractorName": "United Wayfarers Club",
-      "contractorNameKey": "@UWC_From",
-      "canBeShared": true,
-      "illegal": false,
-      "timeToComplete": 25.6,
-      "locations": [
-        "0220fb9c67d4",
-        "0a75393be9ca",
-        "35c3ed47bd36",
-        "11a4696ac43c",
-        "e2c9d59de95f",
-        "15a181728888",
-        "99c43e1e85bd",
-        "648636bf0041",
-        "bced3e1d984f",
-        "c72718053d50",
-        "c664d65bf1a8",
-        "dc082238a5f2",
-        "b5224145ba6b",
-        "7376a9a337a5",
-        "46e296ad90af",
-        "55dbe3c9968f",
-        "00ba64989794",
-        "4eb4aebdcc37",
-        "6e5b52f73ed4",
-        "ca4a689496af",
-        "71259e487239",
-        "71cd00a8ecf3",
-        "51333e9154e0",
-        "b1572c3ed9f8",
-        "b912c365e93a",
-        "a80b025c0a8d",
-        "982f0ea2ac70",
-        "7fcf0a839ccf",
-        "960c8cc0f396",
-        "a04622ab97b4",
-        "25aa2c378538",
-        "675b12c67264",
-        "e5f28a5b940d",
-        "57af51fd4c53",
-        "705704694b60",
-        "2926c9ad408c"
-      ],
-      "destinations": null,
-      "locationSets": null,
-      "prerequisites": {
-        "completedContractTags": {
-          "requiredCountValue": 1,
-          "tags": [
-            "aa0afe9f-bf9e-4115-88b7-5057e2f4ba73"
-          ]
-        },
-        "locality": [
-          {
-            "name": "Stanton"
-          },
-          {
-            "name": "Stanton1"
-          },
-          {
-            "name": "Stanton2"
-          },
-          {
-            "name": "Stanton3"
-          },
-          {
-            "name": "Stanton4"
-          }
-        ]
-      },
-      "pyroRegion": null,
-      "rewardUEC": 175250,
-      "buyIn": null,
-      "minStanding": {
-        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
-        "name": "Elite Contractor",
-        "minReputation": 21150,
-        "nameKey": "RepScope_Contractor_Rank6",
-        "scopeName": "FactionReputation",
-        "scopeDisplayName": "Standing",
-        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
-        "includeWhenSharing": false,
-        "factions": [
-          {
-            "guid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-            "name": "United Wayfarers Club"
-          }
-        ]
-      },
-      "maxStanding": {
-        "guid": "426da095-27b1-4ac3-8722-af57a973c79c",
-        "name": "Elite Contractor",
-        "minReputation": 21150,
-        "nameKey": "RepScope_Contractor_Rank6",
-        "scopeName": "FactionReputation",
-        "scopeDisplayName": "Standing",
-        "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
-        "scopeGuid": "d31bd373-35ab-4ea4-b0a7-0ccc867ef082",
-        "includeWhenSharing": false,
-        "factions": [
-          {
-            "guid": "f9a36b95-12b8-4fe3-a465-cec1d548c94b",
-            "name": "United Wayfarers Club"
-          }
-        ]
-      },
-      "shipEncounters": {
-        "spawnConfig": {
-          "groups": [
-            {
-              "role": "RecipientShip",
-              "poolId": "f2f6b104ca6a",
-              "waves": [
-                {
-                  "name": "RecipientShip",
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "f2f6b104ca6a",
-                      "minCount": 1,
-                      "maxCount": 1
-                    }
-                  ]
-                }
-              ],
-              "classification": "civilian"
-            },
-            {
-              "role": "RecipientShip2",
-              "poolId": "6071f192b996",
-              "waves": [
-                {
-                  "name": "RecipientShip",
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "6071f192b996",
-                      "minCount": 1,
-                      "maxCount": 1
-                    }
-                  ]
-                }
-              ],
-              "classification": "civilian"
-            },
-            {
-              "role": "RecipientShip3",
-              "poolId": "45a4fd6ab55c",
-              "waves": [
-                {
-                  "name": "RecipientShip",
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "45a4fd6ab55c",
-                      "minCount": 1,
-                      "maxCount": 1
-                    }
-                  ]
-                }
-              ],
-              "classification": "civilian"
-            },
-            {
-              "role": "RecipientShip4",
-              "poolId": "45a4fd6ab55c",
-              "waves": [
-                {
-                  "name": "RecipientShip",
-                  "minShips": 1,
-                  "maxShips": 1,
-                  "slots": [
-                    {
-                      "poolId": "45a4fd6ab55c",
-                      "minCount": 1,
-                      "maxCount": 1
-                    }
-                  ]
-                }
-              ],
-              "classification": "civilian"
-            }
-          ],
-          "waveDelay": null,
-          "numberOfWaves": null,
-          "totalMinShips": 4,
-          "totalMaxShips": 4
-        }
-      },
-      "propertyValues": {
-        "FuelRate": 960,
-        "QTFuelRate": 2160,
-        "QTFuel": 57,
-        "HydrogenFuel": 105
-      },
-      "subContractIds": [
-        "bf7d8d89-66e4-434f-ba6d-96f5e8db2ea5",
-        "e9571cec-624c-46be-8137-ecf21457e4db",
-        "62d63749-832e-49b0-bd95-27c1f346bbeb"
-      ],
-      "parentDebugName": null,
-      "parentId": null,
-      "subContractIndex": null,
-      "titleKey": "@UWC_Refuelling_BespokeCapital_Title",
-      "descriptionKey": "@UWC_Refuelling_BespokeCapital_Desc",
-      "availableSystems": [
-        "Stanton"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "819a9851-9c2e-4a24-872b-b860331d32d0",
-          "chance": 1,
-          "poolName": "BP_REWARDS_FuelNozzle",
-          "trigger": "complete"
-        }
-      ],
-      "haulingOrders": null,
-      "tokenSubstitutions": {
-        "FuelType": "@FuelType_Both",
-        "RefuelRequest": "@RefuelRequest_Both",
-        "ReputationRank": "@RepScope_Contractor_Rank6"
-      },
-      "descriptionLocKey": "UWC_Refuelling_BespokeCapital_Desc",
-      "titleLocKey": "UWC_Refuelling_BespokeCapital_Title",
-      "debugNames": [
-        "Refueling_Stanton_Both_CaptialReturnToSystem_Rank6",
-        "Refueling_Stanton_Both_CaptialReturnToSystem_Rank6_0",
-        "Refueling_Stanton_Both_CaptialReturnToSystem_Rank6_1",
-        "Refueling_Stanton_Both_CaptialReturnToSystem_Rank6_2"
-      ],
-      "contractDefinitionIds": [
-        "ab8e2944-d6cd-425e-a6e4-6a8e1abe61cd",
-        "bf7d8d89-66e4-434f-ba6d-96f5e8db2ea5",
-        "e9571cec-624c-46be-8137-ecf21457e4db",
-        "62d63749-832e-49b0-bd95-27c1f346bbeb"
-      ],
-      "onceOnly": false,
-      "maxPlayersPerInstance": 1,
-      "availableInPrison": false,
-      "canReacceptAfterAbandoning": false,
-      "canReacceptAfterFailing": false,
-      "hasPersonalCooldown": false,
-      "personalCooldownTime": 1,
-      "abandonedCooldownTime": 1,
-      "hideInMobiGlas": false,
-      "systems": [
-        "Stanton"
-      ],
-      "partialRewardPayoutIndex": 0,
-      "availabilityIndex": 0,
-      "factionRewardsIndex": 85
-    },
-    {
       "id": "dfc22b0a-2e02-447b-baaa-b67d97712a53",
       "debugName": "Refueling_Nyx_Both_2M_1L_Rank3",
       "category": "career",
@@ -368846,14 +367733,6 @@
       "availableSystems": [
         "Nyx"
       ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "Danger": "@hurston_danger_005",
@@ -369001,14 +367880,6 @@
       "availableSystems": [
         "Nyx"
       ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "Danger": "@hurston_danger_007",
@@ -369150,14 +368021,6 @@
       "descriptionKey": "@bhg_bounty_desc_ShatteredBlade_001",
       "availableSystems": [
         "Nyx"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
       ],
       "haulingOrders": null,
       "tokenSubstitutions": {
@@ -369311,14 +368174,6 @@
       "availableSystems": [
         "Nyx"
       ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "Danger": "@hurston_danger_009",
@@ -369455,14 +368310,6 @@
       "descriptionKey": "@bhg_bounty_desc_ShatteredBlade_001",
       "availableSystems": [
         "Nyx"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
       ],
       "haulingOrders": null,
       "tokenSubstitutions": {
@@ -369615,14 +368462,6 @@
       "descriptionKey": "@bhg_bounty_desc_ShatteredBlade_001",
       "availableSystems": [
         "Nyx"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
       ],
       "haulingOrders": null,
       "tokenSubstitutions": {
@@ -371010,14 +369849,6 @@
       "availableSystems": [
         "Nyx"
       ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "Danger": "@hurston_danger_009",
@@ -371383,14 +370214,6 @@
       "availableSystems": [
         "Nyx"
       ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "Danger": "@hurston_danger_009",
@@ -371556,14 +370379,6 @@
       "descriptionKey": "@bhg_bounty_desc_gen_001",
       "availableSystems": [
         "Nyx"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
       ],
       "haulingOrders": null,
       "tokenSubstitutions": {
@@ -374086,14 +372901,6 @@
       "availableSystems": [
         "Nyx"
       ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "Danger": "@hurston_danger_007",
@@ -375892,14 +374699,6 @@
       "availableSystems": [
         "Nyx"
       ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "Danger": "@hurston_danger_005",
@@ -377030,14 +375829,6 @@
       "availableSystems": [
         "Nyx"
       ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "Danger": "@hurston_danger_005",
@@ -377193,14 +375984,6 @@
       "descriptionKey": "@bhg_bounty_desc_gen_001",
       "availableSystems": [
         "Nyx"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
       ],
       "haulingOrders": null,
       "tokenSubstitutions": {
@@ -377359,14 +376142,6 @@
       "descriptionKey": "@bhg_bounty_desc_gen_001",
       "availableSystems": [
         "Nyx"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
       ],
       "haulingOrders": null,
       "tokenSubstitutions": {
@@ -378510,14 +377285,6 @@
       "availableSystems": [
         "Nyx"
       ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "Danger": "@hurston_danger_006",
@@ -378673,14 +377440,6 @@
       "descriptionKey": "@bhg_bounty_desc_gen_001",
       "availableSystems": [
         "Nyx"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
       ],
       "haulingOrders": null,
       "tokenSubstitutions": {
@@ -378849,14 +377608,6 @@
       "descriptionKey": "@bhg_bounty_desc_gen_001",
       "availableSystems": [
         "Nyx"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
       ],
       "haulingOrders": null,
       "tokenSubstitutions": {
@@ -379555,14 +378306,6 @@
       "availableSystems": [
         "Nyx"
       ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "Danger": "@hurston_danger_008",
@@ -379721,14 +378464,6 @@
       "availableSystems": [
         "Nyx"
       ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "Danger": "@hurston_danger_008",
@@ -379871,14 +378606,6 @@
       "descriptionKey": "@bhg_bounty_desc_gen_001",
       "availableSystems": [
         "Nyx"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
       ],
       "haulingOrders": null,
       "tokenSubstitutions": {
@@ -381010,14 +379737,6 @@
       "availableSystems": [
         "Nyx"
       ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
-      ],
       "haulingOrders": null,
       "tokenSubstitutions": {
         "Danger": "@hurston_danger_004",
@@ -381168,14 +379887,6 @@
       "descriptionKey": "@bhg_bounty_desc_gen_001",
       "availableSystems": [
         "Nyx"
-      ],
-      "blueprintRewards": [
-        {
-          "blueprintPool": "e52bf354-8918-474d-987e-55c01bfecdd3",
-          "chance": 1,
-          "poolName": "BP_MISSIONREWARD_RDC_Generic",
-          "trigger": "complete"
-        }
       ],
       "haulingOrders": null,
       "tokenSubstitutions": {

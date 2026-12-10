@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.0.93",
+    "date": "2026-12-11T00:00:00Z",
+    "changes": [
+      {
+        "type": "data",
+        "text": "New PTU data. The United Wayfarers Club refuel missions (CRITICAL REFUEL REQUEST and URGENT CAPITAL FLEET REFUEL) are gone. New is Tools Stolen from Teach's from Hockrow Agency, which according to its text also hands out a MISC Pelican; it doesn't seem to show up on the contract board. Interested in Building a Better Future? from Rayari now seems to be offered in Nyx. 22 of the Verified Bounty missions no longer reward the R97 and Monde blueprints. Eight blueprints that showed up as \"Unknown Item\" now have names: the Adder, Urban, Dire and Copse Camo variants of the Hellion pistol and the Model-K2 rifle. On Nyx I, Aphorite for hand mining now only seems to appear in loose rock, not in rock fields or solid rock."
+      }
+    ]
+  },
+  {
     "version": "1.0.92",
     "date": "2026-12-10T00:00:00Z",
     "changes": [

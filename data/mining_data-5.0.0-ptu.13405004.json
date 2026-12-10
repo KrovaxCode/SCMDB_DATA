@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0-ptu.13392454",
+  "version": "5.0.0-ptu.13405004",
   "meta": {
     "totalLocations": 50,
     "totalTerrainLocations": 1,
@@ -11652,44 +11652,6 @@
           "name": "LooseRock",
           "kind": "tagset",
           "biomeMask": 524288,
-          "totalDensity": 0.007958,
-          "deposits": [
-            {
-              "compositionGuid": "cd0d31e5-4858-4ad5-824f-9b58936120ef",
-              "miningGroup": "FPS_Mineables",
-              "density": 0.00795775,
-              "share": 1.0,
-              "assetSizeRange": [
-                1.0,
-                1.5
-              ]
-            }
-          ]
-        },
-        {
-          "layerGuid": null,
-          "name": "RockField",
-          "kind": "tagset",
-          "biomeMask": 262144,
-          "totalDensity": 0.007958,
-          "deposits": [
-            {
-              "compositionGuid": "cd0d31e5-4858-4ad5-824f-9b58936120ef",
-              "miningGroup": "FPS_Mineables",
-              "density": 0.00795775,
-              "share": 1.0,
-              "assetSizeRange": [
-                1.0,
-                1.5
-              ]
-            }
-          ]
-        },
-        {
-          "layerGuid": null,
-          "name": "SolidRock",
-          "kind": "tagset",
-          "biomeMask": 1048576,
           "totalDensity": 0.007958,
           "deposits": [
             {

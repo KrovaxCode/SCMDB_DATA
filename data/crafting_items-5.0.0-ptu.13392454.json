@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0-ptu.13381898",
+  "version": "5.0.0-ptu.13392454",
   "meta": {
     "totalItems": 1703,
     "weapons": 294,
@@ -38027,8 +38027,8 @@
       "sensitivity": 0.75,
       "piercing": 0.25,
       "pingCooldown": 2.5,
-      "minAimAssistRange": 585.0,
-      "maxAimAssistRange": 643.5,
+      "minAimAssistRange": 918.0,
+      "maxAimAssistRange": 1577.0,
       "name": "Agure",
       "cgItemType": "Radar"
     },
@@ -39301,8 +39301,8 @@
       "sensitivity": 0.75,
       "piercing": 0.25,
       "pingCooldown": 2.5,
-      "minAimAssistRange": 585.0,
-      "maxAimAssistRange": 695.75,
+      "minAimAssistRange": 918.0,
+      "maxAimAssistRange": 1705.0,
       "name": "BroadSpec-Go",
       "cgItemType": "Radar"
     },
@@ -40395,8 +40395,8 @@
       "sensitivity": 0.75,
       "piercing": 0.25,
       "pingCooldown": 2.5,
-      "minAimAssistRange": 540.0,
-      "maxAimAssistRange": 632.5,
+      "minAimAssistRange": 847.0,
+      "maxAimAssistRange": 1551.0,
       "name": "Denning",
       "cgItemType": "Radar"
     },
@@ -41351,8 +41351,8 @@
       "sensitivity": 0.75,
       "piercing": 0.25,
       "pingCooldown": 2.5,
-      "minAimAssistRange": 540.0,
-      "maxAimAssistRange": 759.0,
+      "minAimAssistRange": 847.0,
+      "maxAimAssistRange": 1861.0,
       "name": "Fabian",
       "cgItemType": "Radar"
     },
@@ -42151,8 +42151,8 @@
       "sensitivity": 0.75,
       "piercing": 0.25,
       "pingCooldown": 2.5,
-      "minAimAssistRange": 585.0,
-      "maxAimAssistRange": 759.0,
+      "minAimAssistRange": 918.0,
+      "maxAimAssistRange": 1861.0,
       "name": "FullSpec-Go",
       "cgItemType": "Radar"
     },
@@ -45013,8 +45013,8 @@
       "sensitivity": 0.75,
       "piercing": 0.25,
       "pingCooldown": 2.5,
-      "minAimAssistRange": 585.0,
-      "maxAimAssistRange": 569.25,
+      "minAimAssistRange": 918.0,
+      "maxAimAssistRange": 1492.0,
       "name": "Observer-Go",
       "cgItemType": "Radar"
     },
@@ -45680,8 +45680,8 @@
       "sensitivity": 0.75,
       "piercing": 0.25,
       "pingCooldown": 2.5,
-      "minAimAssistRange": 585.0,
-      "maxAimAssistRange": 715.0,
+      "minAimAssistRange": 918.0,
+      "maxAimAssistRange": 1753.0,
       "name": "Prevenir",
       "cgItemType": "Radar"
     },
@@ -46993,8 +46993,8 @@
       "sensitivity": 0.75,
       "piercing": 0.25,
       "pingCooldown": 2.5,
-      "minAimAssistRange": 585.0,
-      "maxAimAssistRange": 786.5,
+      "minAimAssistRange": 918.0,
+      "maxAimAssistRange": 1928.0,
       "name": "Sens",
       "cgItemType": "Radar"
     },
@@ -48400,8 +48400,8 @@
       "sensitivity": 0.75,
       "piercing": 0.25,
       "pingCooldown": 2.5,
-      "minAimAssistRange": 585.0,
-      "maxAimAssistRange": 632.5,
+      "minAimAssistRange": 918.0,
+      "maxAimAssistRange": 1551.0,
       "name": "Surveyor-Go",
       "cgItemType": "Radar"
     },
@@ -49168,8 +49168,8 @@
       "sensitivity": 0.75,
       "piercing": 0.25,
       "pingCooldown": 2.5,
-      "minAimAssistRange": 585.0,
-      "maxAimAssistRange": 858.0,
+      "minAimAssistRange": 918.0,
+      "maxAimAssistRange": 2103.0,
       "name": "V60-26",
       "cgItemType": "Radar"
     },
@@ -49561,8 +49561,8 @@
       "sensitivity": 0.75,
       "piercing": 0.25,
       "pingCooldown": 2.5,
-      "minAimAssistRange": 540.0,
-      "maxAimAssistRange": 695.75,
+      "minAimAssistRange": 847.0,
+      "maxAimAssistRange": 1705.0,
       "name": "Vogel",
       "cgItemType": "Radar"
     },

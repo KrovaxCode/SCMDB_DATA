@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0-ptu.13381898",
+  "version": "5.0.0-ptu.13392454",
   "scopes": {
     "d31bd373-35ab-4ea4-b0a7-0ccc867ef082": {
       "scopeName": "FactionReputation",
@@ -475,24 +475,8 @@
           "name": "Veteran Contractor",
           "nameKey": "@RepScope_Contractor_Rank4",
           "minReputation": 3750,
-          "rangeXP": 1300,
-          "rankIndex": 4
-        },
-        {
-          "guid": "8f2cb02e-4472-4331-a074-a7843d5612b9",
-          "name": "Head Contractor",
-          "nameKey": "@RepScope_Contractor_Rank5",
-          "minReputation": 5050,
-          "rangeXP": 13411,
-          "rankIndex": 5
-        },
-        {
-          "guid": "ac1c0bc0-f379-4b61-9214-ee31c0972cec",
-          "name": "Elite Contractor",
-          "nameKey": "@RepScope_Contractor_Rank6",
-          "minReputation": 18461,
           "rangeXP": null,
-          "rankIndex": 6
+          "rankIndex": 4
         }
       ]
     }
@@ -8160,8 +8144,9 @@
       "name": "Iodine",
       "nameKey": "items_commodities_iodine"
     },
-    "8b56ce670c00": {
-      "name": "de9f4d03-6b60-429d-9b26-9f2308bae973"
+    "b1e6f847e239": {
+      "name": "Hydrogen Fuel",
+      "nameKey": "items_commodities_type_plasmaFuel"
     },
     "c5ab7d0672fd": {
       "name": "Scrap",
@@ -31240,7 +31225,7 @@
       "missionType": "Mercenary",
       "missionTypeKey": "@mobiglas_ui_Mercenary",
       "title": "[TARGET] Can't Escape",
-      "description": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Threat Elimination \\nAPPROVAL CODE = NB-98\\n\\nFOR IMMEDIATE PROCESSING\\n\\nAfter shooting up a client's place a few days ago, we've managed to track down <EM4>[TARGET]</EM4> to where they're holed up nearby at <EM4>[LOCATION]</EM4>. \\n\\nI want you to go there, find a way into their \"\"safe space\"\" and make sure they can't hurt our client again.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
+      "description": "ECKHART SECURITY, LLC.\\nCONTRACTS & DISPATCH\\n\\nCONTRACT TYPE: Threat Elimination \\nAPPROVAL CODE = NB-98\\n\\nFOR IMMEDIATE PROCESSING\\n\\nAfter shooting up a client's place a few days ago, we've managed to track down <EM4>[TARGET]</EM4> to where they're holed up nearby at <EM4>[LOCATION]</EM4>. \\n\\nI want you to go there, find a way into their \"safe space\" and make sure they can't hurt our client again.\\n\\nThis contract is non-negotiable.\\n\\nThis message may contain confidential, proprietary, privileged and/or private information. The information is intended to be for the use of the individual or entity designated above.",
       "factionGuid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
       "contractorName": "Eckhart Security",
       "contractorNameKey": "@EckhartSecurity_RepUI_Name",
@@ -174985,7 +174970,7 @@
           "minSCU": 168,
           "maxSCU": 0,
           "maxContainerSize": 24,
-          "resource": "8b56ce670c00"
+          "resource": "b1e6f847e239"
         },
         {
           "minSCU": 48,
@@ -175127,7 +175112,7 @@
           "minSCU": 192,
           "maxSCU": 0,
           "maxContainerSize": 24,
-          "resource": "8b56ce670c00"
+          "resource": "b1e6f847e239"
         },
         {
           "minSCU": 80,
@@ -175394,7 +175379,7 @@
           "minSCU": 288,
           "maxSCU": 288,
           "maxContainerSize": 24,
-          "resource": "8b56ce670c00"
+          "resource": "b1e6f847e239"
         },
         {
           "minSCU": 96,
@@ -175527,7 +175512,7 @@
           "minSCU": 288,
           "maxSCU": 0,
           "maxContainerSize": 24,
-          "resource": "8b56ce670c00"
+          "resource": "b1e6f847e239"
         },
         {
           "minSCU": 96,
@@ -175661,7 +175646,7 @@
           "minSCU": 168,
           "maxSCU": 0,
           "maxContainerSize": 24,
-          "resource": "8b56ce670c00"
+          "resource": "b1e6f847e239"
         },
         {
           "minSCU": 72,
@@ -175802,7 +175787,7 @@
           "minSCU": 168,
           "maxSCU": 0,
           "maxContainerSize": 24,
-          "resource": "8b56ce670c00"
+          "resource": "b1e6f847e239"
         },
         {
           "minSCU": 72,
@@ -282439,7 +282424,7 @@
           "minSCU": 168,
           "maxSCU": 0,
           "maxContainerSize": 24,
-          "resource": "8b56ce670c00"
+          "resource": "b1e6f847e239"
         },
         {
           "minSCU": 48,
@@ -282794,7 +282779,7 @@
           "minSCU": 288,
           "maxSCU": 288,
           "maxContainerSize": 24,
-          "resource": "8b56ce670c00"
+          "resource": "b1e6f847e239"
         },
         {
           "minSCU": 96,
@@ -410494,7 +410479,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 81,
           "maxSCU": 144,
           "maxContainerSize": 16
@@ -410922,7 +410907,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 81,
           "maxSCU": 144,
           "maxContainerSize": 16
@@ -411166,7 +411151,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 81,
           "maxSCU": 144,
           "maxContainerSize": 16
@@ -411306,7 +411291,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 81,
           "maxSCU": 144,
           "maxContainerSize": 16
@@ -411444,7 +411429,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 81,
           "maxSCU": 144,
           "maxContainerSize": 16
@@ -411520,7 +411505,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 81,
           "maxSCU": 144,
           "maxContainerSize": 16
@@ -412588,7 +412573,7 @@
       "rewardIsDynamic": false,
       "haulingOrders": [
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 41,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -412606,7 +412591,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 40,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -412839,7 +412824,7 @@
       "rewardIsDynamic": false,
       "haulingOrders": [
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 41,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -412857,7 +412842,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 40,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -412986,7 +412971,7 @@
       "rewardIsDynamic": false,
       "haulingOrders": [
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 41,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -413004,7 +412989,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 40,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -413131,7 +413116,7 @@
       "rewardIsDynamic": false,
       "haulingOrders": [
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 41,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -413149,7 +413134,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 40,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -413214,7 +413199,7 @@
       "rewardIsDynamic": false,
       "haulingOrders": [
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 41,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -413232,7 +413217,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 40,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -414073,7 +414058,7 @@
           "maxContainerSize": 4
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 5,
           "maxSCU": 11,
           "maxContainerSize": 4
@@ -414085,7 +414070,7 @@
           "maxContainerSize": 4
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 2,
           "maxSCU": 5,
           "maxContainerSize": 4
@@ -414733,7 +414718,7 @@
       "rewardIsDynamic": false,
       "haulingOrders": [
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 3,
           "maxSCU": 6,
           "maxContainerSize": 4
@@ -414751,7 +414736,7 @@
           "maxContainerSize": 4
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 2,
           "maxSCU": 5,
           "maxContainerSize": 4
@@ -418488,7 +418473,7 @@
           "maxContainerSize": 4
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 5,
           "maxSCU": 11,
           "maxContainerSize": 4
@@ -422713,7 +422698,7 @@
       "rewardIsDynamic": false,
       "haulingOrders": [
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 3,
           "maxSCU": 6,
           "maxContainerSize": 4
@@ -422731,7 +422716,7 @@
           "maxContainerSize": 4
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 2,
           "maxSCU": 5,
           "maxContainerSize": 4
@@ -422842,7 +422827,7 @@
       "rewardIsDynamic": false,
       "haulingOrders": [
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 3,
           "maxSCU": 6,
           "maxContainerSize": 4
@@ -422860,7 +422845,7 @@
           "maxContainerSize": 4
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 2,
           "maxSCU": 5,
           "maxContainerSize": 4
@@ -423572,7 +423557,7 @@
       "rewardIsDynamic": false,
       "haulingOrders": [
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 41,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -423590,7 +423575,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 40,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -423823,7 +423808,7 @@
       "rewardIsDynamic": false,
       "haulingOrders": [
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 41,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -423841,7 +423826,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 40,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -427936,7 +427921,7 @@
       "rewardIsDynamic": false,
       "haulingOrders": [
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 3,
           "maxSCU": 6,
           "maxContainerSize": 4
@@ -427954,7 +427939,7 @@
           "maxContainerSize": 4
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 2,
           "maxSCU": 5,
           "maxContainerSize": 4
@@ -437657,7 +437642,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 81,
           "maxSCU": 144,
           "maxContainerSize": 16
@@ -437669,7 +437654,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 40,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -437908,7 +437893,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 81,
           "maxSCU": 144,
           "maxContainerSize": 16
@@ -437920,7 +437905,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 40,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -438055,7 +438040,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 81,
           "maxSCU": 144,
           "maxContainerSize": 16
@@ -438067,7 +438052,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 40,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -438200,7 +438185,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 81,
           "maxSCU": 144,
           "maxContainerSize": 16
@@ -438212,7 +438197,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 40,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -438283,7 +438268,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 81,
           "maxSCU": 144,
           "maxContainerSize": 16
@@ -438295,7 +438280,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 40,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -439668,7 +439653,7 @@
       "rewardIsDynamic": false,
       "haulingOrders": [
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 41,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -439686,7 +439671,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 40,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -439815,7 +439800,7 @@
       "rewardIsDynamic": false,
       "haulingOrders": [
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 41,
           "maxSCU": 72,
           "maxContainerSize": 16
@@ -439833,7 +439818,7 @@
           "maxContainerSize": 16
         },
         {
-          "resource": null,
+          "resource": "b1e6f847e239",
           "minSCU": 40,
           "maxSCU": 72,
           "maxContainerSize": 16

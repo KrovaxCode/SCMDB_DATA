@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.0.92",
+    "date": "2026-12-10T00:00:00Z",
+    "changes": [
+      {
+        "type": "data",
+        "text": "New PTU data. Hauling contracts that listed a cargo without a name now show Hydrogen Fuel there. Eleven radars, including the Agure, Sens, V60-26 and the Surveyor-Go, seem to have a much longer aim assist range, roughly 1.5 times at the near end and up to 2.5 times at the far end."
+      },
+      {
+        "type": "feat",
+        "text": "🛠 A banner now announces planned maintenance ahead of time and shows while it is running. The first one: Friday, December 11, 07:00 to 09:00 UTC. Sign-in and saving will be paused for part of that window. Missions, crafting and resources keep working."
+      }
+    ]
+  },
+  {
     "version": "1.0.91",
     "date": "2026-12-09T00:00:00Z",
     "changes": [

@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0-ptu.13405004",
+  "version": "5.0.0-ptu.13416434",
   "scopes": {
     "d31bd373-35ab-4ea4-b0a7-0ccc867ef082": {
       "scopeName": "FactionReputation",
@@ -475,8 +475,16 @@
           "name": "Veteran Contractor",
           "nameKey": "@RepScope_Contractor_Rank4",
           "minReputation": 3750,
-          "rangeXP": null,
+          "rangeXP": 1300,
           "rankIndex": 4
+        },
+        {
+          "guid": "8f2cb02e-4472-4331-a074-a7843d5612b9",
+          "name": "Head Contractor",
+          "nameKey": "@RepScope_Contractor_Rank5",
+          "minReputation": 5050,
+          "rangeXP": null,
+          "rankIndex": 5
         }
       ]
     }
@@ -8061,10 +8069,6 @@
     "45a5ac0bc1fb": {
       "name": "Metamaterial Test #188"
     },
-    "279f95eb0a1d": {
-      "name": "Marok Gem",
-      "nameKey": "items_commodities_marokgem"
-    },
     "cbd033bb21f6": {
       "name": "Gatala Fungi",
       "nameKey": "items_commodities_gatalafungi"
@@ -8072,6 +8076,10 @@
     "3ac5a8d439b0": {
       "name": "Pouchweed",
       "nameKey": "items_commodities_pouchweed"
+    },
+    "279f95eb0a1d": {
+      "name": "Marok Gem",
+      "nameKey": "items_commodities_marokgem"
     },
     "58316cb2bfad": {
       "name": "Desert Quasi Grazer Egg",
@@ -14633,23 +14641,33 @@
         },
         {
           "blueprintRecord": "5b721cdc-3dd3-4c41-b62f-fde876c5f157",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "5b30c456-cea4-4204-80b5-2e1052497d04",
+          "name": "Verdict \"Adder Camo\" LMG"
         },
         {
           "blueprintRecord": "29307895-203a-44d3-9779-d08da0cd7d62",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "74d98577-d563-466a-aaf9-9b372c70c4f6",
+          "name": "Verdict \"Urban Camo\" LMG"
         },
         {
           "blueprintRecord": "6d8fac86-eec1-48bc-873e-b12e2ab5593d",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "ac1b29ed-d6ac-4fb1-8288-0c013f4dbc92",
+          "name": "Verdict \"Dire Camo\" LMG"
         },
         {
           "blueprintRecord": "e75454ce-e448-45f0-abc3-d5c7cff972c9",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "4d7d9ca1-0977-48bb-9b42-5c4f3dcf574d",
+          "name": "Verdict \"Copse Camo\" LMG"
         },
         {
           "blueprintRecord": "40b1687c-fe05-404a-8d39-b4dd06732a1b",
-          "weight": 1
+          "weight": 1,
+          "entityClass": "fab2b1de-a030-4abb-822b-2303b3c3f860",
+          "name": "Verdict \"Derivation\" LMG"
         },
         {
           "blueprintRecord": "00a9ef92-74ff-495a-b1ce-183572802882",
@@ -24135,6 +24153,12 @@
         "reputationMultipliers": [
           {
             "reputationRewardMultiplier": 0
+          },
+          {
+            "reputationRewardMultiplier": 0
+          },
+          {
+            "reputationRewardMultiplier": 0
           }
         ]
       },
@@ -24143,6 +24167,12 @@
         "maxPercentage": 50,
         "currencyRewardMultiplier": 0.15,
         "reputationMultipliers": [
+          {
+            "reputationRewardMultiplier": 0
+          },
+          {
+            "reputationRewardMultiplier": 0
+          },
           {
             "reputationRewardMultiplier": 0
           }
@@ -24155,6 +24185,12 @@
         "reputationMultipliers": [
           {
             "reputationRewardMultiplier": 0.25
+          },
+          {
+            "reputationRewardMultiplier": 0.25
+          },
+          {
+            "reputationRewardMultiplier": 0.25
           }
         ]
       },
@@ -24163,6 +24199,12 @@
         "maxPercentage": 99,
         "currencyRewardMultiplier": 0.76,
         "reputationMultipliers": [
+          {
+            "reputationRewardMultiplier": 0.8
+          },
+          {
+            "reputationRewardMultiplier": 0.8
+          },
           {
             "reputationRewardMultiplier": 0.8
           }
@@ -138493,7 +138535,7 @@
         {
           "minAmount": 5,
           "maxAmount": 0,
-          "resource": "279f95eb0a1d"
+          "resource": "cbd033bb21f6"
         }
       ],
       "tokenSubstitutions": {
@@ -349235,7 +349277,7 @@
       "factionGuid": "16d81efa-0cd7-4153-a06e-e75fed3ead02",
       "contractorName": "Hockrow Agency",
       "contractorNameKey": "@HockrowAgency_RepUI_Name",
-      "canBeShared": true,
+      "canBeShared": false,
       "illegal": false,
       "timeToComplete": 20,
       "locations": null,
@@ -349246,10 +349288,10 @@
       "rewardUEC": 24750,
       "buyIn": null,
       "minStanding": {
-        "guid": "a8f635c5-7fc0-4d27-8a08-27bb3476bfb8",
-        "name": "Applicant",
-        "minReputation": 0,
-        "nameKey": "RepScope_Contractor_Rank0",
+        "guid": "f97544c1-66a4-4aff-af1a-4da20f114f72",
+        "name": "Veteran Contractor",
+        "minReputation": 4800,
+        "nameKey": "RepScope_Contractor_Rank4",
         "scopeName": "FactionReputation",
         "scopeDisplayName": "Standing",
         "scopeDisplayNameKey": "@mobiGlas_Reputation_Standing",
@@ -349299,7 +349341,7 @@
       ],
       "haulingOrders": null,
       "tokenSubstitutions": {
-        "ReputationRank": "@RepScope_Contractor_Rank0"
+        "ReputationRank": "@RepScope_Contractor_Rank4"
       },
       "descriptionLocKey": "Hockrow_RecoverItem_Teachs_Desc_001",
       "titleLocKey": "Hockrow_RecoverItem_Teachs_Title_001",
@@ -349309,7 +349351,7 @@
         "reach": "Intra-System",
         "reachKey": "@ContractScope_SolarSystem"
       },
-      "onceOnly": false,
+      "onceOnly": true,
       "maxPlayersPerInstance": 1,
       "availableInPrison": false,
       "canReacceptAfterAbandoning": false,

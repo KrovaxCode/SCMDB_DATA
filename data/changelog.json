@@ -5,7 +5,7 @@
     "changes": [
       {
         "type": "data",
-        "text": "New PTU data. The United Wayfarers Club refuel missions (CRITICAL REFUEL REQUEST and URGENT CAPITAL FLEET REFUEL) are gone. New is Tools Stolen from Teach's from Hockrow Agency, which according to its text also hands out a MISC Pelican; it doesn't seem to show up on the contract board. Interested in Building a Better Future? from Rayari now seems to be offered in Nyx. 22 of the Verified Bounty missions no longer reward the R97 and Monde blueprints. Eight blueprints that showed up as \"Unknown Item\" now have names: the Adder, Urban, Dire and Copse Camo variants of the Hellion pistol and the Model-K2 rifle. On Nyx I, Aphorite for hand mining now only seems to appear in loose rock, not in rock fields or solid rock."
+        "text": "New PTU data. The United Wayfarers Club refuel missions (CRITICAL REFUEL REQUEST and URGENT CAPITAL FLEET REFUEL) are gone. New is Tools Stolen from Teach's from Hockrow Agency, which according to its text also hands out a MISC Pelican; it doesn't seem to show up on the contract board. Interested in Building a Better Future? from Rayari now seems to be offered in Nyx. 22 of the Verified Bounty missions no longer reward the R97 and Monde blueprints. Eight blueprints that showed up as \"Unknown Item\" now have names: the Adder, Urban, Dire and Copse Camo variants of the Hellion pistol and the Model-K2 rifle. On Nyx I, Aphorite for hand mining now only seems to appear in loose rock, not in rock fields or solid rock. A second PTU update followed in the evening: Tools Stolen from Teach's now seems to need Veteran Contractor standing with the Mercenary Guild, can only be done once and can no longer be shared. Interested in Building a Better Future? now asks for Gatala Fungi instead of Marok Gem. The Verdict LMG has five new blueprint variants (Adder, Urban, Dire and Copse Camo plus Derivation), from the same United Resource Workers mission in Nyx that hands out the other Verdict blueprints. Guild standing now seems to go up to Head Contractor."
       },
       {
         "type": "fix",
@@ -18,6 +18,14 @@
       {
         "type": "fix",
         "text": "🔄 Updates: after a new version went live, “Reload now” sometimes had to be clicked twice before it showed up. One click should be enough from the next update on."
+      },
+      {
+        "type": "fix",
+        "text": "🧭 Rank Path Planner: one-time missions that rule each other out (for example the same intro offered in several systems) now count only once, so the planned repeat runs should be more realistic. Thanks Oshida."
+      },
+      {
+        "type": "fix",
+        "text": "🏪 Item Catalog and search: Wikelo trades that reward a full set (for example the Geist armor) show up again in the Wikelo tab and are found by the mission search."
       }
     ]
   },

@@ -1,8 +1,12 @@
 {
-  "version": "5.0.0-ptu.13405004",
+  "version": "5.0.0-ptu.13416434",
   "meta": {
     "totalLocations": 50,
     "totalTerrainLocations": 1,
+    "terrainUnits": {
+      "density": "deposits per km2 of matching ground",
+      "assetSizeRange": "carrier rock size in m (min, max)"
+    },
     "totalElements": 39,
     "totalCompositions": 65,
     "totalClusteringPresets": 23,

@@ -1,13 +1,13 @@
 {
-  "version": "5.0.0-ptu.13405004",
+  "version": "5.0.0-ptu.13416434",
   "meta": {
-    "totalItems": 1711,
-    "weapons": 302,
+    "totalItems": 1716,
+    "weapons": 307,
     "armor": 938,
     "shipcomponents": 380,
     "unknown": 91,
     "unresolved": 1,
-    "withLootSources": 306
+    "withLootSources": 311
   },
   "damageResistancePools": [
     {
@@ -14541,6 +14541,29 @@
       "magazineIndex": 55
     },
     {
+      "entityClass": "5b30c456-cea4-4204-80b5-2e1052497d04",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Medium",
+      "size": 4,
+      "grade": 1,
+      "tags": "stocked lmg ksar_lmg_energy_01",
+      "manufacturer": "Kastak Arms",
+      "manufacturerCode": "KSAR",
+      "componentClass": "Energy",
+      "mass": 10.0,
+      "combatRange": {
+        "ideal": 30.0,
+        "max": 40.0,
+        "category": "Medium"
+      },
+      "name": "Verdict \"Adder Camo\" LMG",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 92,
+      "ammoIndex": 129,
+      "magazineIndex": 28
+    },
+    {
       "entityClass": "ca3e2306-ecb6-4eae-a6f6-42bc7224c839",
       "itemType": "weapon",
       "attachType": "WeaponPersonal",
@@ -14558,6 +14581,75 @@
         "category": "Medium"
       },
       "name": "Verdict \"Barricade\" LMG",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 92,
+      "ammoIndex": 129,
+      "magazineIndex": 28
+    },
+    {
+      "entityClass": "4d7d9ca1-0977-48bb-9b42-5c4f3dcf574d",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Medium",
+      "size": 4,
+      "grade": 1,
+      "tags": "stocked lmg ksar_lmg_energy_01",
+      "manufacturer": "Kastak Arms",
+      "manufacturerCode": "KSAR",
+      "componentClass": "Energy",
+      "mass": 10.0,
+      "combatRange": {
+        "ideal": 30.0,
+        "max": 40.0,
+        "category": "Medium"
+      },
+      "name": "Verdict \"Copse Camo\" LMG",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 92,
+      "ammoIndex": 129,
+      "magazineIndex": 28
+    },
+    {
+      "entityClass": "fab2b1de-a030-4abb-822b-2303b3c3f860",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Medium",
+      "size": 4,
+      "grade": 1,
+      "tags": "stocked lmg ksar_lmg_energy_01",
+      "manufacturer": "Kastak Arms",
+      "manufacturerCode": "KSAR",
+      "componentClass": "Energy",
+      "mass": 10.0,
+      "combatRange": {
+        "ideal": 30.0,
+        "max": 40.0,
+        "category": "Medium"
+      },
+      "name": "Verdict \"Derivation\" LMG",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 92,
+      "ammoIndex": 129,
+      "magazineIndex": 28
+    },
+    {
+      "entityClass": "ac1b29ed-d6ac-4fb1-8288-0c013f4dbc92",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Medium",
+      "size": 4,
+      "grade": 1,
+      "tags": "stocked lmg ksar_lmg_energy_01",
+      "manufacturer": "Kastak Arms",
+      "manufacturerCode": "KSAR",
+      "componentClass": "Energy",
+      "mass": 10.0,
+      "combatRange": {
+        "ideal": 30.0,
+        "max": 40.0,
+        "category": "Medium"
+      },
+      "name": "Verdict \"Dire Camo\" LMG",
       "cgItemType": "WeaponPersonal",
       "fireModesIndex": 92,
       "ammoIndex": 129,
@@ -14604,6 +14696,29 @@
         "category": "Medium"
       },
       "name": "Verdict \"Rancor\" LMG",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 92,
+      "ammoIndex": 129,
+      "magazineIndex": 28
+    },
+    {
+      "entityClass": "74d98577-d563-466a-aaf9-9b372c70c4f6",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Medium",
+      "size": 4,
+      "grade": 1,
+      "tags": "stocked lmg ksar_lmg_energy_01",
+      "manufacturer": "Kastak Arms",
+      "manufacturerCode": "KSAR",
+      "componentClass": "Energy",
+      "mass": 10.0,
+      "combatRange": {
+        "ideal": 30.0,
+        "max": 40.0,
+        "category": "Medium"
+      },
+      "name": "Verdict \"Urban Camo\" LMG",
       "cgItemType": "WeaponPersonal",
       "fireModesIndex": 92,
       "ammoIndex": 129,

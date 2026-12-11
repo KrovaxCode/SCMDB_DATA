@@ -14,6 +14,10 @@
       {
         "type": "improve",
         "text": "💾 Saving got an extra safety net in case the connection ever acts up. If a change can’t be saved, SCMDB now tells you right away so you can simply try again. While its server is out of reach, the header shows “Saving paused”; missions, crafting and resources keep working as usual. Blueprints the Log Watcher reports in the meantime are kept on your device and saved automatically once the connection is back."
+      },
+      {
+        "type": "fix",
+        "text": "🔄 Updates: after a new version went live, “Reload now” sometimes had to be clicked twice before it showed up. One click should be enough from the next update on."
       }
     ]
   },

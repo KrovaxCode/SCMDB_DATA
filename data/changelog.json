@@ -1,11 +1,49 @@
 [
   {
+    "version": "1.0.94",
+    "date": "2026-12-14T00:00:00Z",
+    "changes": [
+      {
+        "type": "data",
+        "text": "New PTU data. Seven InterSec bounty missions in Nyx seem to use different ships now: Eliminate Vanduul Ship can bring a Mauler Destroyer and Scythes, Neutralize Vanduul Target seems to have five ships instead of four, and Preemptive Strike On [TARGET] now seems to go after a Redeemer, Paladin, Corsair or Constellation. Tools Stolen from Teach's no longer seems to pay aUEC or reputation, its text still mentions the MISC Pelican. Four new blueprints: the Skarnov Rifle and its Ferrite, Relay and Sparkplug variants; no mission seems to hand them out yet. On Nyx I, loose rock now also seems to hold Feynmaline and Glacosite (ROC or GEO) as well as Beryl, and Dolivine now seems to show up in grassland. Wikelo's Zeus Mk II CL now goes by the name Wikelo Work Special."
+      },
+      {
+        "type": "feat",
+        "text": "🎖 Missions that seem to need more than one rank now list all of them, for example a guild rank on top of the contractor's own. The rank shown for guild board missions now also names the right faction. PTU only for now, LIVE follows with its next data update. Thanks Oshida."
+      },
+      {
+        "type": "improve",
+        "text": "🧭 Rank Path Planner: guild paths now include the guild board missions, count only the reputation that goes to the guild and show which other ranks a mission needs."
+      },
+      {
+        "type": "improve",
+        "text": "⛏ Resources: Carinite now comes as Large (ROC or GEO) and Small (FPS multitool or GEO), and the location card shows both. Plants go by their in-game names, for example Degnous Root. Thanks DarkRod."
+      },
+      {
+        "type": "improve",
+        "text": "🔗 Clicking a material in a recipe now opens Resources with fresh filters, so its locations show up right away. This also works for Pressurized Ice, Saldynium and Degnous Root."
+      },
+      {
+        "type": "improve",
+        "text": "🎯 Resources and Fabricator: the material chips now stay put when you select one, so you can quickly switch them on and off. Quality and Match are always visible and dimmed while they have no effect."
+      },
+      {
+        "type": "improve",
+        "text": "🔔 What's New now also lights up when more is added to the same day's entry. Thanks DarkRod."
+      },
+      {
+        "type": "improve",
+        "text": "🪐 Resources: Nyx I now has its own row in the table view instead of a link above it. With a material selected, it shows the share in the best ground or rock layer. It is part of the CSV export too."
+      }
+    ]
+  },
+  {
     "version": "1.0.93",
     "date": "2026-12-11T00:00:00Z",
     "changes": [
       {
         "type": "data",
-        "text": "New PTU data. The United Wayfarers Club refuel missions (CRITICAL REFUEL REQUEST and URGENT CAPITAL FLEET REFUEL) are gone. New is Tools Stolen from Teach's from Hockrow Agency, which according to its text also hands out a MISC Pelican; it doesn't seem to show up on the contract board. Interested in Building a Better Future? from Rayari now seems to be offered in Nyx. 22 of the Verified Bounty missions no longer reward the R97 and Monde blueprints. Eight blueprints that showed up as \"Unknown Item\" now have names: the Adder, Urban, Dire and Copse Camo variants of the Hellion pistol and the Model-K2 rifle. On Nyx I, Aphorite for hand mining now only seems to appear in loose rock, not in rock fields or solid rock. A second PTU update followed in the evening: Tools Stolen from Teach's now seems to need Veteran Contractor standing with the Mercenary Guild, can only be done once and can no longer be shared. Interested in Building a Better Future? now asks for Gatala Fungi instead of Marok Gem. The Verdict LMG has five new blueprint variants (Adder, Urban, Dire and Copse Camo plus Derivation), from the same United Resource Workers mission in Nyx that hands out the other Verdict blueprints. Guild standing now seems to go up to Head Contractor."
+        "text": "New PTU data. The United Wayfarers Club refuel missions (CRITICAL REFUEL REQUEST and URGENT CAPITAL FLEET REFUEL) are gone. New is Tools Stolen from Teach's from Hockrow Agency, which according to its text also hands out a MISC Pelican; it doesn't seem to show up on the contract board. Interested in Building a Better Future? from Rayari now seems to be offered in Nyx. 22 of the Verified Bounty missions no longer reward the R97 and Monde blueprints. Eight blueprints that showed up as \"Unknown Item\" now have names: the Adder, Urban, Dire and Copse Camo variants of the Hellion pistol and the Model-K2 rifle. On Nyx I, Aphorite for hand mining now only seems to appear in loose rock, not in rock fields or solid rock. A second PTU update followed in the evening: Tools Stolen from Teach's now seems to need Veteran Contractor standing with Hockrow Agency, can only be done once and can no longer be shared. Interested in Building a Better Future? now asks for Gatala Fungi instead of Marok Gem. The Verdict LMG has five new blueprint variants (Adder, Urban, Dire and Copse Camo plus Derivation), from the same United Resource Workers mission in Nyx that hands out the other Verdict blueprints. Guild standing now seems to go up to Head Contractor."
       },
       {
         "type": "fix",

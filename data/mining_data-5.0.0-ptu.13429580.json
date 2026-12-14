@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0-ptu.13416434",
+  "version": "5.0.0-ptu.13429580",
   "meta": {
     "totalLocations": 50,
     "totalTerrainLocations": 1,
@@ -11653,19 +11653,87 @@
         },
         {
           "layerGuid": null,
-          "name": "LooseRock",
+          "name": "Grass_High",
           "kind": "tagset",
-          "biomeMask": 524288,
-          "totalDensity": 0.007958,
+          "biomeMask": 4,
+          "totalDensity": 0.020631,
           "deposits": [
             {
-              "compositionGuid": "cd0d31e5-4858-4ad5-824f-9b58936120ef",
+              "compositionGuid": "426dcee4-3bd9-4064-a415-0184b92191e6",
               "miningGroup": "FPS_Mineables",
-              "density": 0.00795775,
+              "density": 0.0206312,
               "share": 1.0,
               "assetSizeRange": [
                 1.0,
                 1.5
+              ]
+            }
+          ]
+        },
+        {
+          "layerGuid": null,
+          "name": "Grass_Low",
+          "kind": "tagset",
+          "biomeMask": 2,
+          "totalDensity": 0.020631,
+          "deposits": [
+            {
+              "compositionGuid": "426dcee4-3bd9-4064-a415-0184b92191e6",
+              "miningGroup": "FPS_Mineables",
+              "density": 0.0206312,
+              "share": 1.0,
+              "assetSizeRange": [
+                1.0,
+                1.5
+              ]
+            }
+          ]
+        },
+        {
+          "layerGuid": null,
+          "name": "LooseRock",
+          "kind": "tagset",
+          "biomeMask": 524288,
+          "totalDensity": 1.014324,
+          "deposits": [
+            {
+              "compositionGuid": "27ca5eac-b98f-4eb0-ab50-82e81490c7ab",
+              "miningGroup": "GroundVehicle_Mineables",
+              "density": 0.5,
+              "share": 0.4929,
+              "assetSizeRange": [
+                1.5,
+                6.0
+              ]
+            },
+            {
+              "compositionGuid": "841a9a3e-cce6-4144-b22c-b0445579fa47",
+              "miningGroup": "GroundVehicle_Mineables",
+              "density": 0.5,
+              "share": 0.4929,
+              "assetSizeRange": [
+                1.5,
+                6.0
+              ]
+            },
+            {
+              "compositionGuid": "cd0d31e5-4858-4ad5-824f-9b58936120ef",
+              "miningGroup": "FPS_Mineables",
+              "density": 0.00795775,
+              "share": 0.0078,
+              "assetSizeRange": [
+                1.0,
+                1.5
+              ]
+            },
+            {
+              "compositionGuid": "2c7237f3-4061-4379-a050-55f372dbbe00",
+              "miningGroup": "SpaceShip_Mineables",
+              "density": 0.0063662,
+              "share": 0.0063,
+              "assetSizeRange": [
+                5.0,
+                100.0
               ]
             }
           ]

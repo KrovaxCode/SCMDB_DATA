@@ -1,13 +1,13 @@
 {
-  "version": "5.0.0-ptu.13416434",
+  "version": "5.0.0-ptu.13429580",
   "meta": {
-    "totalItems": 1716,
-    "weapons": 307,
+    "totalItems": 1720,
+    "weapons": 311,
     "armor": 938,
     "shipcomponents": 380,
     "unknown": 91,
     "unresolved": 1,
-    "withLootSources": 311
+    "withLootSources": 315
   },
   "damageResistancePools": [
     {
@@ -14186,6 +14186,29 @@
       "magazineIndex": 7
     },
     {
+      "entityClass": "bf4cba71-35cd-4933-b5f1-c3da2479d985",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Medium",
+      "size": 2,
+      "grade": 1,
+      "tags": "stocked lbco_rifle_energy_01 rifle",
+      "manufacturer": "LBCO",
+      "manufacturerCode": "LBCO",
+      "componentClass": "Electron",
+      "mass": 2.9,
+      "combatRange": {
+        "ideal": 35.0,
+        "max": 60.0,
+        "category": "Medium"
+      },
+      "name": "Skarnov \"Ferrite\" Rifle",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 82,
+      "ammoIndex": 115,
+      "magazineIndex": 8
+    },
+    {
       "entityClass": "ce5baed0-3269-495e-b38b-f7af7b3bd9c6",
       "itemType": "weapon",
       "attachType": "WeaponPersonal",
@@ -14203,6 +14226,75 @@
         "category": "Medium"
       },
       "name": "Skarnov \"Raider Camo\" Rifle",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 82,
+      "ammoIndex": 115,
+      "magazineIndex": 8
+    },
+    {
+      "entityClass": "b279764d-2ac4-4aa5-8cae-efc72eff4c9e",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Medium",
+      "size": 2,
+      "grade": 1,
+      "tags": "stocked lbco_rifle_energy_01 rifle",
+      "manufacturer": "LBCO",
+      "manufacturerCode": "LBCO",
+      "componentClass": "Electron",
+      "mass": 2.9,
+      "combatRange": {
+        "ideal": 35.0,
+        "max": 60.0,
+        "category": "Medium"
+      },
+      "name": "Skarnov \"Relay\" Rifle",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 82,
+      "ammoIndex": 115,
+      "magazineIndex": 8
+    },
+    {
+      "entityClass": "317e3453-e798-4d57-b36e-adc4bdd26a22",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Medium",
+      "size": 2,
+      "grade": 1,
+      "tags": "stocked lbco_rifle_energy_01 rifle",
+      "manufacturer": "LBCO",
+      "manufacturerCode": "LBCO",
+      "componentClass": "Electron",
+      "mass": 2.9,
+      "combatRange": {
+        "ideal": 35.0,
+        "max": 60.0,
+        "category": "Medium"
+      },
+      "name": "Skarnov \"Sparkplug\" Rifle",
+      "cgItemType": "WeaponPersonal",
+      "fireModesIndex": 82,
+      "ammoIndex": 115,
+      "magazineIndex": 8
+    },
+    {
+      "entityClass": "84f56d17-9a02-4c3b-98b9-ac4d3b082078",
+      "itemType": "weapon",
+      "attachType": "WeaponPersonal",
+      "attachSubType": "Medium",
+      "size": 2,
+      "grade": 1,
+      "tags": "stocked lbco_rifle_energy_01 rifle",
+      "manufacturer": "LBCO",
+      "manufacturerCode": "LBCO",
+      "componentClass": "Electron",
+      "mass": 2.9,
+      "combatRange": {
+        "ideal": 35.0,
+        "max": 60.0,
+        "category": "Medium"
+      },
+      "name": "Skarnov Rifle",
       "cgItemType": "WeaponPersonal",
       "fireModesIndex": 82,
       "ammoIndex": 115,

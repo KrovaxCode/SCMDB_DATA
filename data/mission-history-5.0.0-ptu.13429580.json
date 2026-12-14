@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "ptu",
-  "current_version": "5.0.0-ptu.13416434",
-  "generated_at": "2026-12-11T22:14:12Z",
+  "current_version": "5.0.0-ptu.13429580",
+  "generated_at": "2026-12-14T22:29:04Z",
   "versions_seen": [
     "4.10.0",
     "4.10.1",

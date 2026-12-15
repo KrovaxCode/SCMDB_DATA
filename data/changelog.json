@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.0.95",
+    "date": "2026-12-16T00:00:00Z",
+    "changes": [
+      {
+        "type": "data",
+        "text": "New PTU data, mostly for the Bounty Hunters Guild. The tracker certifications and Verified Bounty missions now seem to allow up to ten players, have a 15-minute personal cooldown and can no longer be taken again after abandoning them. Very Low-Risk Verified Bounties are now open from the first rank in all three systems. Verified Bounty missions in Nyx now seem to hand out the R97 and Monde blueprints. The targets seem to have changed as well: the low-risk ones now tend to fly smaller ships like the Aurora, Mustang or Cutter, and the Extreme-Risk ones can bring a Reclaimer, Perseus or Polaris."
+      },
+      {
+        "type": "fix",
+        "text": "⛏ Resources: the location count above the list now matches the locations shown. With a single resource selected, it sometimes counted one too many."
+      }
+    ]
+  },
+  {
     "version": "1.0.94",
     "date": "2026-12-14T00:00:00Z",
     "changes": [

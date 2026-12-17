@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "ptu",
-  "current_version": "5.0.0-ptu.13441759",
-  "generated_at": "2026-12-15T23:00:04Z",
+  "current_version": "5.0.0-ptu.13459838",
+  "generated_at": "2026-12-17T21:55:50Z",
   "versions_seen": [
     "4.10.0",
     "4.10.1",
@@ -7708,6 +7708,22 @@
       "last_seen": "5.0.0"
     },
     "ea15b45a-acfa-4ac0-995b-6a7194d0697b": {
+      "first_seen": "5.0.0",
+      "last_seen": "5.0.0"
+    },
+    "8f751098-fb7a-480a-a361-5bcaac2b433a": {
+      "first_seen": "5.0.0",
+      "last_seen": "5.0.0"
+    },
+    "c6ee2abb-440d-4d99-b06d-fee3e605739e": {
+      "first_seen": "5.0.0",
+      "last_seen": "5.0.0"
+    },
+    "a18683ee-145c-4b3d-802a-ce103505e9c3": {
+      "first_seen": "5.0.0",
+      "last_seen": "5.0.0"
+    },
+    "875c0590-ada7-4841-a36c-80dfb495a893": {
       "first_seen": "5.0.0",
       "last_seen": "5.0.0"
     }

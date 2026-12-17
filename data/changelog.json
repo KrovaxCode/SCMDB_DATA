@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.0.96",
+    "date": "2026-12-17T00:00:00Z",
+    "changes": [
+      {
+        "type": "data",
+        "text": "New PTU data with a bigger clean-up. The ship escort missions from Headhunters, Eckhart Security and Foxwell Enforcement seem to be gone, as do the asteroid base sabotage missions from Citizens for Prosperity and Headhunters in Pyro and the Beer Run delivery. In Nyx, the Verified Bounties on the Mercenary Guild board now seem to be space bounties instead of planet ones, and the board's copies of the tracker certifications are gone; the certifications themselves are still offered. The Very High-Risk space bounty in Nyx now also hands out the ORC-mkV Arms Red blueprint. Interested in Building a Better Future? from Rayari now takes three Pouchweed, Sunset Berries or Heart of the Woods, or one Gatala Fungi, instead of five Gatala Fungi."
+      }
+    ]
+  },
+  {
     "version": "1.0.95",
     "date": "2026-12-16T00:00:00Z",
     "changes": [

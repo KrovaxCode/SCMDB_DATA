@@ -1,5 +1,39 @@
 [
   {
+    "version": "1.0.97",
+    "date": "2026-12-18T00:00:00Z",
+    "changes": [
+      {
+        "type": "feat",
+        "text": "🎖 My Ranks: enter the ranks you have in-game for each faction and guild, under Missions → Access. Missions that seem to need a higher rank move to a collapsed group at the end of the list, dimmed and with the rank they need; missions you seem to have outgrown are hidden. You can switch single ranks or the whole filter off at any time. Saved in your browser, or in your profile when you are signed in, and part of the profile export. Thanks patholo, akumetsu and everyone else who asked for it."
+      },
+      {
+        "type": "feat",
+        "text": "🎖 My Ranks: optionally count every faction and guild you haven't entered as its first rank, so the list comes close to what a new character is offered. Then only enter the ones where you are higher."
+      },
+      {
+        "type": "improve",
+        "text": "🎖 My Ranks works like a setting: while it is on, a chip next to the mission count shows it, and Clear all leaves it alone. Click the chip to edit your ranks, or its ✕ to switch it off."
+      },
+      {
+        "type": "improve",
+        "text": "🧭 Missions: My Ranks, Rank Index and the Rank Path Planner now sit together in the Access section. Hide community-flagged moved to the end."
+      },
+      {
+        "type": "improve",
+        "text": "📡 Sync Sinks: new Ranks category, so your connected tools can receive your ranks too (LIVE only, like the other categories)."
+      },
+      {
+        "type": "improve",
+        "text": "⛏ Signature Identifier: numbers are easier to read, with a 0 that no longer looks like an 8. The match stands out with a bigger, glowing pill in its own colour. The new A+ button switches to larger text and numbers for reading at a glance, and your browser remembers it."
+      },
+      {
+        "type": "improve",
+        "text": "🔧 Fabricator: with a blueprint or the comparison open, Back to list now also sits at the top left, before Back to SCMDB, so you don't leave the Fabricator by accident."
+      }
+    ]
+  },
+  {
     "version": "1.0.96",
     "date": "2026-12-17T00:00:00Z",
     "changes": [

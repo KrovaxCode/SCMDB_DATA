@@ -30,6 +30,10 @@
       {
         "type": "improve",
         "text": "🔧 Fabricator: with a blueprint or the comparison open, Back to list now also sits at the top left, before Back to SCMDB, so you don't leave the Fabricator by accident."
+      },
+      {
+        "type": "data",
+        "text": "📦 New PTU build; missions, blueprints and resources seem to be unchanged from the previous one."
       }
     ]
   },

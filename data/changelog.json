@@ -1,5 +1,19 @@
 [
   {
+    "version": "1.0.98",
+    "date": "2026-12-19T00:00:00Z",
+    "changes": [
+      {
+        "type": "data",
+        "text": "📦 5.0 is now on LIVE and matches the last PTU build. It brings over 330 new missions: the United Resource Workers, the Mercenary Guild and the Interstellar Transport Guild account for more than 250 of them, from mining and deliveries to Verified Bounties and mercenary work, and around 50 new story jobs from individual contacts join them. Luminalia Present Delivery missions are on the board for the holidays, and Wikelo has five new trades. 87 new blueprints come along, among them the Hellion pistol, the Model-K2 rifle, the GP-33 MOD grenade launcher and the FSK-8 knife in several finishes. The escort and protection contracts and the outlaw-base missions we saw disappear on PTU seem to be gone on LIVE as well."
+      },
+      {
+        "type": "improve",
+        "text": "🧪 The PTU is closed for now, so the LIVE/PTU switch is hidden until the next PTU build arrives."
+      }
+    ]
+  },
+  {
     "version": "1.0.97",
     "date": "2026-12-18T00:00:00Z",
     "changes": [

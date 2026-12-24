@@ -3,8 +3,8 @@
   "blueprints_enabled": true,
   "require_rsi_for_entries": false,
   "updated_by": null,
-  "updated_at": "2026-11-12T23:04:58.651+00:00",
-  "ptu_enabled": true,
+  "updated_at": "2026-12-19T09:37:09.799+00:00",
+  "ptu_enabled": false,
   "scenario_overrides": {
     "ptu": {
       "ORS_Scenario": false,
@@ -25,5 +25,5 @@
   },
   "mema_enabled": true,
   "mema_cache_interval_hours": 12,
-  "mema_cache_last_refreshed": "2026-12-19T04:41:18Z"
+  "mema_cache_last_refreshed": "2026-12-24T00:04:47Z"
 }

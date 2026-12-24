@@ -1,5 +1,35 @@
 [
   {
+    "version": "1.0.99",
+    "date": "2026-12-24T00:00:00Z",
+    "changes": [
+      {
+        "type": "data",
+        "text": "📦 New LIVE build — 5.0.0-live.13468618 → 5.0.0-live.13486822, a hotfix. No changes to missions, blueprints or mining in the data."
+      },
+      {
+        "type": "fix",
+        "text": "🧭 Rank Path Planner: Cornerstone Developments and the Academy of Science are now in the list. For firms that work with a guild, like Shubin, Adagio or Hockrow, the planner now also counts the guild missions that give them reputation, so many paths need fewer runs. It shows which guild rank those missions need. Thanks Abev."
+      },
+      {
+        "type": "fix",
+        "text": "📡 Log Watcher 0.1.11: missions another player shared with you no longer stay active after you leave to the main menu, so their timers don't keep coming back. Get the new version from the Watcher panel. Thanks Kjasi and Oshida."
+      },
+      {
+        "type": "improve",
+        "text": "🔑 Sign-in: when signing in doesn't work, SCMDB now tells you why and what you can try, for example if an ad blocker or DNS filter seems to be blocking the sign-in server. Until now you simply ended up signed out without a message. Thanks Raf0013."
+      },
+      {
+        "type": "improve",
+        "text": "🌐 Community translation reaches more of the Fabricator: damage per shot, crafting slots, bonus stats and the dismantle notes can now be translated. They stay in English until your language file includes them. Thanks WalkerTian."
+      },
+      {
+        "type": "improve",
+        "text": "⛏ Mining Solver: the Hyun laser that doesn't seem to have an in-game name yet now shows up as \"GAMA Hyun (placeholder)\" instead of a long technical name."
+      }
+    ]
+  },
+  {
     "version": "1.0.98",
     "date": "2026-12-19T00:00:00Z",
     "changes": [

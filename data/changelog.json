@@ -1,5 +1,31 @@
 [
   {
+    "version": "1.0.100",
+    "date": "2026-12-29T00:00:00Z",
+    "changes": [
+      {
+        "type": "feat",
+        "text": "⛏ Mining Solver: save loadouts under a name. The new Loadouts menu next to Share keeps up to 20 setups with ship, lasers, modules, crafted values and gadget, and loads one back with a click while the rock stays as it is. Signed in, they are kept in your account and show up on every device; signed out, they stay in this browser. They are also part of the profile export, each with a link that opens it in the Solver."
+      },
+      {
+        "type": "feat",
+        "text": "📡 Log Watcher: when a blueprint name isn't recognised, for example because it is translated or renamed, SCMDB now asks which blueprint it was and offers the reward pool of the mission it most likely came from. Blueprints you skip, or that can't be tied to a mission, wait in the Watcher panel until you pick or dismiss them. Picking only ever adds a blueprint, it never removes one you already own. Thanks TBBle."
+      },
+      {
+        "type": "feat",
+        "text": "📡 Log Watcher 0.1.12: works with a translated or community global.ini. The watcher reads the language file your game uses, recognises accepted missions and received blueprints in that language, and tells SCMDB which item a blueprint name belongs to, so it can be marked without asking. Blueprint names with a colon are no longer cut short. Thanks TBBle."
+      },
+      {
+        "type": "feat",
+        "text": "🧮 Calculator: the rank tables now mark the rank you entered under My Ranks with a \"My rank\" chip, for the mission's standing, the rank needed to accept it and the guild ladder. Thanks Perkipent."
+      },
+      {
+        "type": "fix",
+        "text": "📦 Missions where you haul one of several cargo options now show the size of a single option in the SCU and Box columns, instead of all options added together. Thanks TBBle."
+      }
+    ]
+  },
+  {
     "version": "1.0.99",
     "date": "2026-12-24T00:00:00Z",
     "changes": [

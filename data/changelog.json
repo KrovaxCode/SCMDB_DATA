@@ -22,6 +22,10 @@
       {
         "type": "fix",
         "text": "📦 Missions where you haul one of several cargo options now show the size of a single option in the SCU and Box columns, instead of all options added together. Thanks TBBle."
+      },
+      {
+        "type": "fix",
+        "text": "🔧 Fabricator: the Base and 50% presets now work for power plants, where Base used to land in the range that costs a power pip. With Snap on, Base and 50% no longer snap below the point without a penalty. Quality sliders now start at Base, the lowest quality without a penalty, instead of 750 for every slot. Thanks TBBle."
       }
     ]
   },

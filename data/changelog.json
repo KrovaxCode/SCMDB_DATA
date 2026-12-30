@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.0.101",
+    "date": "2026-12-30T00:00:00Z",
+    "changes": [
+      {
+        "type": "feat",
+        "text": "🎖 My Ranks: missions locked by your standing with a rival faction, such as Headhunters missions while you have Citizens For Prosperity standing, now move to the collapsed group at the end of the list, with the reason shown. Thanks TBBle."
+      }
+    ]
+  },
+  {
     "version": "1.0.100",
     "date": "2026-12-29T00:00:00Z",
     "changes": [

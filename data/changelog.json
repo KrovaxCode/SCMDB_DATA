@@ -6,6 +6,10 @@
       {
         "type": "feat",
         "text": "🔗 Filters: new bookmark link (🔖) next to Share on Missions and the Fabricator. It also restores your personal settings, such as My Ranks, Blueprint collection and favorites, so you can switch between your own filter sets. Share links still leave these out, and now tell you which ones. Thanks TBBle."
+      },
+      {
+        "type": "feat",
+        "text": "🎖 Mission details: the Requirements tab now shows your own rank from My Ranks next to each required standing and reputation lockout, and whether it fits. Thanks patholo."
       }
     ]
   },
